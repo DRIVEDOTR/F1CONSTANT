@@ -1,24 +1,175 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-11-28T08:10:15.979738+00:00",
+  "collectedAt": "2026-11-28T20:23:48.728374+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-11-28T08:10:15.979738+00:00"
+      "checkedAt": "2026-11-28T20:23:48.728374+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 48,
-      "checkedAt": "2026-11-28T08:10:15.979738+00:00"
+      "count": 47,
+      "checkedAt": "2026-11-28T20:23:48.728374+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "a9da234dee316118cca0",
+      "title": "Pourquoi Mercedes a mécontenté Kimi Antonelli en Q3",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-mercedes-mecontente-kimi-antonelli-qualifications/10878767/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T20:13:45+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
+      "summaryAttemptAt": "2026-11-28T20:23:49.790519+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Mercedes contredit les attentes de Kimi Antonelli en Q3",
+      "summaryFr": "Toto Wolff a expliqué que l'équipe a choisi de ne pas suivre les souhaits de Kimi Antonelli lors des qualifications au Qatar. Le pilote est relégué à 0\"128 derrière George Russell, qui occupe la pole position. L'équipe a ainsi maintenu une ligne de départ dominante.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-28T20:24:28.823924+00:00"
+    },
+    {
+      "id": "8f367b189c21274d2774",
+      "title": "Russell beats champion Antonelli to Qatar pole",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ckz74rr521xpo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-11-28T19:17:57+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
+      "summaryAttemptAt": "2026-11-28T20:24:28.823948+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Russell devance Antonelli pour la pole position au Qatar",
+      "summaryFr": "George Russell a battu Kimi Antonelli pour la pole position au Qatar Grand Prix, dans un qualifying dominé par Mercedes. Le duo de pilotes a réalisé un one-two pour l'écureuil.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-28T20:25:00.135037+00:00"
+    },
+    {
+      "id": "512acce4c47c4820f944",
+      "title": "Russell devance Antonelli et décroche la pole à Lusail",
+      "url": "https://fr.motorsport.com/f1/news/george-russell-devance-kimi-antonelli-decroche-pole-lusail/10878741/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T19:17:29+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
+      "summaryAttemptAt": "2026-11-28T20:25:00.135062+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Russell devance Antonelli pour la pole à Lusail",
+      "summaryFr": "George Russell a décroché la pole position à Lusail, devançant son coéquipier Kimi Antonelli. Mercedes a dominé la séance de qualification, profitant de son avantage aérodynamique sur le circuit exigeant. Le groupe propulseur et l'aileron avant ont joué un rôle clé dans cette victoire.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-28T20:25:39.947105+00:00"
+    },
+    {
+      "id": "351cfc75ae396103bfc7",
+      "title": "Antonelli signe un sans-faute en essais, Mercedes domine",
+      "url": "https://fr.motorsport.com/f1/news/kimi-antonelli-signe-sans-faute-essais-mercedes-domine/10878660/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T15:43:47+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
+      "summaryAttemptAt": "2026-11-28T20:25:39.947129+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli réalise un sans-faute en essais, Mercedes en tête",
+      "summaryFr": "Kimi Antonelli a enregistré le meilleur temps des trois séances d'essais du GP du Qatar pour Mercedes. George Russell a dominé les premières simulations avec les pneus tendres. Les Flèches d'argent affichent une avance importante avant les qualifications.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-28T20:26:17.067843+00:00"
+    },
+    {
+      "id": "b356a37f1f0064b4f100",
+      "title": "La FIA réfléchit au retour du DRS en complément d'un push-to-pass en 2030",
+      "url": "https://fr.motorsport.com/f1/news/fia-reflechit-associer-drs-push-to-pass-2030/10878591/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T13:10:07+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
+      "summaryAttemptAt": "2026-11-28T20:26:17.067864+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "La FIA évoque un retour du DRS en 2030 pour faciliter les passes",
+      "summaryFr": "La FIA réfléchit à un retour du DRS en 2030, en complément d'un push-to-pass, pour faciliter les passes entre les pilotes. Ce sujet reste une rumeur, sans engagement réglementaire définitif.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-28T20:26:54.158128+00:00"
+    },
+    {
+      "id": "67035894520be31a2522",
+      "title": "Pourquoi Williams a dépassé le plafond budgétaire en 2025",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-williams-depasse-plafond-budgetaire-2025/10878571/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T11:27:51+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
+      "summaryAttemptAt": "2026-11-28T20:26:54.158155+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Williams dépasse le plafond budgétaire en 2025",
+      "summaryFr": "Williams aurait dépassé le plafond budgétaire de la Formule 1 en 2025 en raison d'une divergence d'interprétation entre son département financier et la FIA. La restructuration de l'écurie, incluant le transfert d'actifs vers une société en commandite à responsabilité limitée, est au cœur de l'infraction.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-28T20:27:33.749444+00:00"
+    },
+    {
+      "id": "80501c6ff7a791f82305",
+      "title": "Des pneus usés à 100% en 15 tours : nouveau casse-tête pour Pirelli à Losail",
+      "url": "https://fr.motorsport.com/f1/news/usure-totale-pneus-pirelli-casse-tete-losail/10878507/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T08:52:29+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
+      "summaryAttemptAt": "2026-11-28T20:27:33.749470+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Pirelli confrontée à un casse-tête à Losail avec des pneus usés à 100% en 15 tours",
+      "summaryFr": "Le circuit de Losail pose un nouveau défi pour Pirelli, qui voit ses pneus atteindre 100 % d'usure en seulement 15 tours. Une limite de 27 tours par train de pneus a été imposée, basée sur des simulations préalables.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-28T20:28:14.283082+00:00"
+    },
     {
       "id": "28c9e3aad581f0f842f2",
       "title": "Hankook devrait concurrencer Pirelli pour le prochain appel d'offres en F1",
@@ -27,8 +178,6 @@
       "language": "fr",
       "publishedAt": "2026-11-28T08:00:41+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
         "competition"
       ],
       "firstSeenAt": "2026-11-28T08:10:15.979738+00:00",
@@ -50,8 +199,7 @@
       "publishedAt": "2026-11-28T07:07:30+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-28T08:10:15.979738+00:00",
       "summaryAttemptAt": "2026-11-28T08:11:04.512485+00:00",
@@ -1256,8 +1404,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-22T07:09:56.059368+00:00",
-      "summaryAttemptAt": "2026-11-22T07:11:44.099930+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-11-28T20:28:14.363708+00:00",
+      "summaryAttempts": 2,
       "summaryError": "source_unavailable"
     },
     {
@@ -4734,8 +4882,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-04T06:45:00.593523+00:00",
-      "summaryAttemptAt": "2026-11-21T19:39:55.101859+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-11-28T20:28:14.283115+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -6588,8 +6736,8 @@
         "voitures"
       ],
       "firstSeenAt": "2026-10-28T13:16:29.017748+00:00",
-      "summaryAttemptAt": "2026-11-21T19:39:55.121227+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-11-28T20:28:14.346050+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -12198,8 +12346,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-24T18:37:29.896120+00:00",
-      "summaryAttemptAt": "2026-11-22T07:12:23.758786+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-11-28T20:28:14.421781+00:00",
+      "summaryAttempts": 24,
       "summaryError": "unsupported_number"
     },
     {
@@ -12334,8 +12482,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-23T18:37:25.131118+00:00",
-      "summaryAttemptAt": "2026-11-22T07:12:58.771847+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-11-28T20:28:50.042175+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -14837,10 +14985,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 2,
-    "failed": 10,
+    "created": 7,
+    "failed": 5,
     "pending": 100,
-    "checkedAt": "2026-11-28T08:13:17.621654+00:00"
+    "checkedAt": "2026-11-28T20:28:50.137676+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
