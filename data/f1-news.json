@@ -1,24 +1,272 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-11-29T07:45:02.884420+00:00",
+  "collectedAt": "2026-11-29T20:45:10.833111+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-11-29T07:45:02.884420+00:00"
+      "checkedAt": "2026-11-29T20:45:10.833111+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 47,
-      "checkedAt": "2026-11-29T07:45:02.884420+00:00"
+      "checkedAt": "2026-11-29T20:45:10.833111+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "d99ad2730570d7f61419",
+      "title": "What more could Russell have done? Driver ratings",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cvrlg2800jewo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-11-29T20:36:52+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:45:11.635979+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Harry Benjamin évalue les performances des pilotes au Grand Prix de Qatar",
+      "summaryFr": "Harry Benjamin, commentateur de BBC Radio 5 Live, évalue les performances des pilotes lors du Grand Prix de Qatar. Il ne donne pas de notes officielles, mais analyse les actions en lien avec les aspects techniques et stratégiques de la course.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:45:46.331371+00:00"
+    },
+    {
+      "id": "29eaf0170e75cbdf63ce",
+      "title": "Red Bull révèle l'ampleur des dégâts subis par Verstappen au GP du Qatar",
+      "url": "https://fr.motorsport.com/f1/news/red-bull-revele-ampleur-degats-verstappen-losail/10879244/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T20:29:23+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:45:46.331401+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen révèle des dégâts importants sur le GP du Qatar",
+      "summaryFr": "Max Verstappen a indiqué qu'il a roulé avec des dégâts importants tout au long du GP du Qatar, malgré une quatrième place. Le problème aurait commencé dès le premier tour après un incident avec Isack. Aucune information sur les composants ou les réglages du groupe propulseur.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:46:27.916140+00:00"
+    },
+    {
+      "id": "9d1cd99291799faf4d2a",
+      "title": "Les tops et les flops d'un Grand Prix du Qatar décevant",
+      "url": "https://fr.motorsport.com/f1/news/tops-flops-grand-prix-qatar-2026-decevant/10879240/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T20:20:36+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:46:27.916172+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Un Grand Prix du Qatar sans animation ni dépassements",
+      "summaryFr": "Le Grand Prix du Qatar à Losail a été critiqué pour son manque de possibilités de dépassement. Le circuit, mal adapté à la Formule 1, a offert peu d'action sur la piste. L'essentiel de l'animation vient du gravier, pas des performances des voitures.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:47:08.225818+00:00"
+    },
+    {
+      "id": "1f20f32556400384563b",
+      "title": "Russell juge \"inacceptable\" l'absence de VSC pour les débris à Losail",
+      "url": "https://fr.motorsport.com/f1/news/russell-juge-inacceptable-absence-vsc-debris-qatar/10879205/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T19:21:02+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:47:08.225849+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Russell critique l'absence de VSC pour les débris à Losail",
+      "summaryFr": "George Russell juge l'absence de système de détection des débris sur la piste inacceptable lors du Grand Prix du Qatar. Parti en pole, il n'a pas pu convertir son avantage en victoire, tandis que son coéquipier Kimi Antonelli s'est imposé pour la dixième fois cette saison.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:47:50.024867+00:00"
+    },
+    {
+      "id": "a3588fbbc6962ad8b94e",
+      "title": "Antonelli wins in Qatar despite offering victory to Russell",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3pw4v8z9p2yo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-11-29T18:40:36+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:47:50.024899+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli remporte le GP de Qatar malgré une victoire offerte à Russell",
+      "summaryFr": "Kimi Antonelli l'emporte au Qatar après une confrontation privée avec George Russell. Le britannique est retardé par une défaillance de son véhicule. Aucune information sur les ailerons, fond plat ou groupe propulseur.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:48:25.120272+00:00"
+    },
+    {
+      "id": "283833670e9ed55d8da0",
+      "title": "5 choses à retenir du Grand Prix du Qatar",
+      "url": "https://fr.motorsport.com/f1/news/cinq-choses-retenir-grand-prix-qatar-2026/10879122/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T17:46:11+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:48:25.120302+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli songe à 2027 après la fin de sa mission en 2026",
+      "summaryFr": "Kimi Antonelli, qui a remporté le titre mondial en 2026, envisage déjà la saison suivante. Il souhaite éviter une inversion de dynamique similaire à celle de 2015-2016 avec George Russell.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:49:04.557051+00:00"
+    },
+    {
+      "id": "b828957cccae34d80f40",
+      "title": "Tous les résultats et classements du Grand Prix du Qatar F1 2026",
+      "url": "https://fr.motorsport.com/f1/news/grand-prix-qatar-2026-resultats-classement/10879073/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T17:44:14+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:49:04.557083+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "source_unavailable"
+    },
+    {
+      "id": "e48d55e40c4c0ffcdc3b",
+      "title": "Antonelli vainqueur en champion à Losail, Russell encore maudit",
+      "url": "https://fr.motorsport.com/f1/news/antonelli-vainqueur-gp-qatar-russell-maudit/10879130/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T17:39:49+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:49:04.585445+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli remporte la course au Qatar, Russell ralenti par des dégâts",
+      "summaryFr": "Kimi Antonelli a remporté sa 10e victoire de la saison au Qatar, en devançant son coéquipier George Russell, affecté par des dégâts sur sa monoplace. Le duo de pilotes a été testé en phase de arrêt aux stands, où Antonelli a profité d'une avance décisive. Max Verstappen termine deuxième.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:49:48.495223+00:00"
+    },
+    {
+      "id": "4be47617292e82210aca",
+      "title": "Retraite de Marc Márquez : Fernando Alonso a d'abord cru à une fake news",
+      "url": "https://fr.motorsport.com/f1/news/retraite-marc-marquez-fernando-alonso-cru-fake-news-ia/10879057/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T14:36:55+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:49:48.495251+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Alonso croit à une fake news sur la retraite de Márquez",
+      "summaryFr": "Fernando Alonso a d'abord cru que l'annonce de la retraite de Marc Márquez en MotoGP était une fausse information produite par l'intelligence artificielle. Le pilote de Formule 1 a été surpris par l'annonce soudaine, faite par Márquez lui-même, qui prévoit de quitter le championnat après la finale de la saison 2026 à Valence.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:50:33.517486+00:00"
+    },
+    {
+      "id": "3a44de8f61f033be3e28",
+      "title": "McLaren réclame des \"consignes claires\" à Pirelli pour le Grand Prix du Qatar",
+      "url": "https://fr.motorsport.com/f1/news/mclaren-reclame-consignes-claires-pirelli-qatar/10878975/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T11:29:14+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:50:33.517516+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "McLaren demande des \"consignes claires\" à Pirelli pour le GP du Qatar",
+      "summaryFr": "Andrea Stella, directeur de McLaren, exige des instructions claires de Pirelli après que le manufacturier a confirmé qu'il ne réduira pas la limite de 27 tours par relais au Grand Prix du Qatar.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:51:12.544404+00:00"
+    },
+    {
+      "id": "ba665243643ac64e211b",
+      "title": "Russell doit transformer sa pole en victoire après des courses \"plutôt médiocres\"",
+      "url": "https://fr.motorsport.com/f1/news/george-russell-transformer-pole-victoire-qatar-courses-mediocres/10878957/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T10:47:04+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:51:12.544434+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Russell doit transformer sa pole en victoire après des courses \"plutôt médiocres\"",
+      "summaryFr": "George Russell doit passer de sa pole position au Grand Prix du Qatar à une victoire pour retrouver une dynamique positive, après des performances \"plutôt médiocres\" en course. Le pilote Mercedes reconnaît qu'il doit s'adapter pour conclure la saison sur une note positive.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:51:52.056856+00:00"
+    },
+    {
+      "id": "96e4534151e5e7927184",
+      "title": "Mercedes impressionne au Qatar : \"Un message adressé au paddock\" selon McLaren",
+      "url": "https://fr.motorsport.com/f1/news/mercedes-impressionne-qatar-message-adresse-paddock-selon-mclaren/10878897/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T07:49:14+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
+      "summaryAttemptAt": "2026-11-29T20:51:52.056887+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Mercedes impressionne au Qatar avec une domination sans équivoque",
+      "summaryFr": "Mercedes a dominé le week-end au Qatar, avec Kimi Antonelli et George Russell réalisant des performances remarquables. Le circuit de Losail a semblé particulièrement adapté à leur groupe propulseur. McLaren, son concurrent le plus proche, a été impressionné par l'ampleur de la domination.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T20:52:31.838688+00:00"
+    },
     {
       "id": "bdb4728766794c4d49c8",
       "title": "Qualifications F1 2026 : les face-à-face entre équipiers - GP du Qatar",
@@ -27,8 +275,6 @@
       "language": "fr",
       "publishedAt": "2026-11-29T07:34:11+00:00",
       "topics": [
-        "ecuries",
-        "pilotes",
         "competition"
       ],
       "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
@@ -49,8 +295,6 @@
       "language": "fr",
       "publishedAt": "2026-11-29T07:12:57+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
         "competition"
       ],
       "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
@@ -107,8 +351,7 @@
       "publishedAt": "2026-11-28T21:29:05+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
       "summaryAttemptAt": "2026-11-29T07:46:47.015363+00:00",
@@ -129,8 +372,7 @@
       "publishedAt": "2026-11-28T21:04:37+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
       "summaryAttemptAt": "2026-11-29T07:47:14.451166+00:00",
@@ -150,9 +392,7 @@
       "language": "fr",
       "publishedAt": "2026-11-28T20:47:08+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
       "summaryAttemptAt": "2026-11-29T07:47:42.940234+00:00",
@@ -172,9 +412,7 @@
       "language": "fr",
       "publishedAt": "2026-11-28T20:30:47+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
       "summaryAttemptAt": "2026-11-29T07:48:11.480442+00:00",
@@ -15143,10 +15381,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 7,
-    "failed": 5,
-    "pending": 101,
-    "checkedAt": "2026-11-29T07:49:13.612671+00:00"
+    "created": 11,
+    "failed": 1,
+    "pending": 102,
+    "checkedAt": "2026-11-29T20:52:31.838905+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
