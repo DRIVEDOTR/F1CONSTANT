@@ -1,24 +1,191 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-11-28T20:23:48.728374+00:00",
+  "collectedAt": "2026-11-29T07:45:02.884420+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-11-28T20:23:48.728374+00:00"
+      "checkedAt": "2026-11-29T07:45:02.884420+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 47,
-      "checkedAt": "2026-11-28T20:23:48.728374+00:00"
+      "checkedAt": "2026-11-29T07:45:02.884420+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "bdb4728766794c4d49c8",
+      "title": "Qualifications F1 2026 : les face-à-face entre équipiers - GP du Qatar",
+      "url": "https://fr.motorsport.com/f1/news/face-a-face-qualifications-2026-gp-qatar/10878890/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T07:34:11+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
+      "summaryAttemptAt": "2026-11-29T07:45:03.321842+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Qualifications F1 2026 : les face-à-face entre équipiers au GP du Qatar",
+      "summaryFr": "Après chaque séance de qualifications, Motorsport.com analyse le bilan interne des écuries entre leurs deux pilotes. Ces données s'appuient uniquement sur les résultats des qualifications. Aucune pénalité sur la grille n'est prise en compte.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T07:45:31.151062+00:00"
+    },
+    {
+      "id": "fdf280b6ca07cf548bf4",
+      "title": "La grille de départ du Grand Prix du Qatar F1 2026",
+      "url": "https://fr.motorsport.com/f1/news/grille-depart-grand-prix-qatar-2026/10878886/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-29T07:12:57+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
+      "summaryAttemptAt": "2026-11-29T07:45:31.151092+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Grille de départ du Grand Prix du Qatar F1 2026",
+      "summaryFr": "George Russell part en pole position pour Mercedes, suivi de Kimi Antonelli, également de l'écurie Mercedes. Lando Norris occupe la troisième position avec McLaren. Les classements restent à vérifier pour les autres positions.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T07:45:56.133415+00:00"
+    },
+    {
+      "id": "7d0321c2ebd807bbcce4",
+      "title": "Russell looks to change 'rubbish' race performances",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gn96zpv81o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-11-28T22:13:20+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
+      "summaryAttemptAt": "2026-11-29T07:45:56.133440+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Russell cherche à améliorer ses performances en course",
+      "summaryFr": "George Russell reconnaît que ses performances en course ont été \"très mauvaises\" et affirme qu'il doit \"essayer de transformer\" sa pole position du Grand Prix de Qatar en victoire.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T07:46:18.778766+00:00"
+    },
+    {
+      "id": "85238d78a529071d38ae",
+      "title": "Ferrari abasourdie par son manque de rythme au Qatar : \"Plus proches de Racing Bulls que de Red Bull\"",
+      "url": "https://fr.motorsport.com/f1/news/ferrari-abasourdie-manque-rythme-qatar/10878860/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T22:06:18+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
+      "summaryAttemptAt": "2026-11-29T07:46:18.778792+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "daaaacb0b7d544187b27",
+      "title": "Verstappen évoque l'atout de Mercedes au Qatar : \"Si j'essaie de faire pareil, je pars en tête-à-queue immédiatement !\"",
+      "url": "https://fr.motorsport.com/f1/news/max-verstappen-evoque-atout-mercedes-qatar/10878844/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T21:29:05+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
+      "summaryAttemptAt": "2026-11-29T07:46:47.015363+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen reconnaît l'avantage de Mercedes au Qatar",
+      "summaryFr": "Max Verstappen estime que Red Bull ne peut pas rivaliser avec Mercedes en performance au Qatar, après avoir enregistré le sixième temps des qualifications. Il souligne l'ampleur de la domination mercedesienne sur le circuit de Lusail.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T07:47:14.451141+00:00"
+    },
+    {
+      "id": "d1b91c45fc5ee0840673",
+      "title": "Norris \"choqué\" par la domination de Mercedes au Qatar",
+      "url": "https://fr.motorsport.com/f1/news/lando-norris-choque-domination-mercedes-qatar/10878829/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T21:04:37+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
+      "summaryAttemptAt": "2026-11-29T07:47:14.451166+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Norris \"choqué\" par la domination de Mercedes au Qatar",
+      "summaryFr": "Lando Norris exprime son étonnement face à la performance de Mercedes au Grand Prix du Qatar. Le duo de pilotes de l'écurie des Flèches d'argent a dominé toutes les séances, George Russell en pole position. Ce résultat donne une indication claire sur le niveau que McLaren devra atteindre en 2027.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T07:47:42.940208+00:00"
+    },
+    {
+      "id": "63d9d74e9548e8f82c3f",
+      "title": "Câmara écope de trois places de pénalité sur la grille pour avoir gêné Bortoleto en qualifications",
+      "url": "https://fr.motorsport.com/f1/news/rafael-camara-ecope-trois-places-penalite-gene-gabriel-bortoleto-qualifications/10878817/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T20:47:08+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
+      "summaryAttemptAt": "2026-11-29T07:47:42.940234+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Câmara sanctionné de trois places pour avoir gêné Bortoleto en qualifications",
+      "summaryFr": "Rafael Câmara, rookie de Haas, reçoit trois places de pénalité sur la grille après avoir gêné Gabriel Bortoleto lors des qualifications au Qatar. L'incident se produit à l'approche du dernier virage de Lusail, pendant la première tentative en Q2.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T07:48:11.480413+00:00"
+    },
+    {
+      "id": "8d97fa706b2279fe7951",
+      "title": "Antonelli explique sa frustration après les qualifications : \"Je voulais être le dernier en piste\"",
+      "url": "https://fr.motorsport.com/f1/news/kimi-antonelli-explique-frustration-apres-qualifications/10878804/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-28T20:30:47+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
+      "summaryAttemptAt": "2026-11-29T07:48:11.480442+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli dénonce la frustration après les qualifications au Qatar",
+      "summaryFr": "Kimi Antonelli accuse Mercedes de ne pas avoir respecté ses souhaits lors des qualifications au Qatar, affirmant que cela a eu un impact sur son résultat. Son coéquipier George Russell a remporté sa sixième pole position de la saison, en dominant le deuxième secteur du circuit de Lusail.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-29T07:48:39.231549+00:00"
+    },
     {
       "id": "a9da234dee316118cca0",
       "title": "Pourquoi Mercedes a mécontenté Kimi Antonelli en Q3",
@@ -28,8 +195,7 @@
       "publishedAt": "2026-11-28T20:13:45+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
       "summaryAttemptAt": "2026-11-28T20:23:49.790519+00:00",
@@ -49,9 +215,7 @@
       "language": "en",
       "publishedAt": "2026-11-28T19:17:57+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
       "summaryAttemptAt": "2026-11-28T20:24:28.823948+00:00",
@@ -71,9 +235,7 @@
       "language": "fr",
       "publishedAt": "2026-11-28T19:17:29+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
       "summaryAttemptAt": "2026-11-28T20:25:00.135062+00:00",
@@ -94,8 +256,7 @@
       "publishedAt": "2026-11-28T15:43:47+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
       "summaryAttemptAt": "2026-11-28T20:25:39.947129+00:00",
@@ -115,7 +276,6 @@
       "language": "fr",
       "publishedAt": "2026-11-28T13:10:07+00:00",
       "topics": [
-        "ecuries",
         "competition"
       ],
       "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
@@ -156,9 +316,7 @@
       "language": "fr",
       "publishedAt": "2026-11-28T08:52:29+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "voitures"
       ],
       "firstSeenAt": "2026-11-28T20:23:48.728374+00:00",
       "summaryAttemptAt": "2026-11-28T20:27:33.749470+00:00",
@@ -9807,8 +9965,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-08T23:28:33.585133+00:00",
-      "summaryAttemptAt": "2026-11-22T07:13:22.228655+00:00",
-      "summaryAttempts": 18,
+      "summaryAttemptAt": "2026-11-29T07:48:56.485903+00:00",
+      "summaryAttempts": 19,
       "summaryError": "invalid_length"
     },
     {
@@ -12557,8 +12715,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-23T18:37:25.131118+00:00",
-      "summaryAttemptAt": "2026-11-22T07:12:58.853153+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-11-29T07:48:39.231573+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -12856,8 +13014,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-22T12:39:18.482909+00:00",
-      "summaryAttemptAt": "2026-11-22T07:12:58.915704+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-11-29T07:48:39.263112+00:00",
+      "summaryAttempts": 24,
       "summaryError": "invalid_length"
     },
     {
@@ -12891,8 +13049,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-11-22T07:13:22.131030+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-11-29T07:48:56.378708+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -14987,8 +15145,8 @@
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
     "created": 7,
     "failed": 5,
-    "pending": 100,
-    "checkedAt": "2026-11-28T20:28:50.137676+00:00"
+    "pending": 101,
+    "checkedAt": "2026-11-29T07:49:13.612671+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
