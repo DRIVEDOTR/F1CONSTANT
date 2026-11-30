@@ -1,24 +1,124 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-11-29T20:45:10.833111+00:00",
+  "collectedAt": "2026-11-30T08:46:09.028827+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-11-29T20:45:10.833111+00:00"
+      "checkedAt": "2026-11-30T08:46:09.028827+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 47,
-      "checkedAt": "2026-11-29T20:45:10.833111+00:00"
+      "count": 48,
+      "checkedAt": "2026-11-30T08:46:09.028827+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "85329f9fb60c4d1d2f85",
+      "title": "\"Je vais devoir payer beaucoup de pizzas\" : le pari perdu du patron de McLaren",
+      "url": "https://fr.motorsport.com/f1/news/pari-perdu-stella-mclaren-losail-pizzas/10879302/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-30T08:07:32+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
+      "summaryAttemptAt": "2026-11-30T08:46:09.384081+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "McLaren aurait pu mieux faire au Qatar",
+      "summaryFr": "McLaren a repris des points contre Red Bull, mais le week-end au Qatar aurait pu être meilleur. Le constructeur reste à égalité avec son rival pour la troisième place du championnat constructeurs.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-30T08:46:37.929279+00:00"
+    },
+    {
+      "id": "2f550b42c75ed1f02b50",
+      "title": "\"Il aurait fallu une tronçonneuse\" pour retirer le débris sous la Mercedes de Russell",
+      "url": "https://fr.motorsport.com/f1/news/mercedes-besoin-tronconneuse-retirer-debris-russell-qatar/10879297/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-30T07:40:49+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
+      "summaryAttemptAt": "2026-11-30T08:46:37.929309+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Un accrochage entre Lawson et Lindblad provoque un amas de débris sous la Mercedes de Russell",
+      "summaryFr": "Un accident entre Liam Lawson et Arvid Lindblad au premier tour a laissé un amas de débris, notamment l'extrémité de l'aileron avant, sous la voiture de George Russell. Le pilote a toutefois conservé la tête de la course après avoir démarré en pole position.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-30T08:47:08.849896+00:00"
+    },
+    {
+      "id": "735f67d2e00c25adac02",
+      "title": "Un bug \"complètement fou\" a coûté huit secondes à Hamilton au Qatar",
+      "url": "https://fr.motorsport.com/f1/news/bug-volant-hamilton-coute-huit-secondes-qatar-ferrari/10879294/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-30T07:16:37+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
+      "summaryAttemptAt": "2026-11-30T08:47:08.849921+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari deuxième au Qatar, mais course sans satisfaction",
+      "summaryFr": "Ferrari occupe la deuxième place du championnat constructeurs au Qatar, mais la course ne procure pas de satisfaction à l'écurie de Maranello. Hamilton et Leclerc terminent respectivement sixième et septième, sans que les derniers tours ne soient marqués par de grands échanges.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-30T08:47:37.106517+00:00"
+    },
+    {
+      "id": "50b910a59357946c1387",
+      "title": "Russell's bad luck continues as Ferrari suffer 'painful' end to season",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cwe85zdmgzjeo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-11-29T21:39:57+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
+      "summaryAttemptAt": "2026-11-30T08:47:37.106545+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Le malheur de Russell persiste alors que Ferrari connaissent une fin 'douloureuse' de saison",
+      "summaryFr": "Le sort semble tourner contre George Russell au moment où il semblait enfin progresser. La fin de saison pour Ferrari reste marquée par des difficultés aérodynamiques et une mauvaise séquence de résultats.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-11-30T08:48:03.587777+00:00"
+    },
+    {
+      "id": "61c0a654b483c3f85ae7",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-11-29T20:50:07+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
+      "summaryAttemptAt": "2026-11-30T08:48:03.587806+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
     {
       "id": "d99ad2730570d7f61419",
       "title": "What more could Russell have done? Driver ratings",
@@ -27,8 +127,7 @@
       "language": "en",
       "publishedAt": "2026-11-29T20:36:52+00:00",
       "topics": [
-        "pilotes",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:45:11.635979+00:00",
@@ -49,7 +148,7 @@
       "publishedAt": "2026-11-29T20:29:23+00:00",
       "topics": [
         "pilotes",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:45:46.331401+00:00",
@@ -89,9 +188,7 @@
       "language": "fr",
       "publishedAt": "2026-11-29T19:21:02+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:47:08.225849+00:00",
@@ -111,9 +208,7 @@
       "language": "en",
       "publishedAt": "2026-11-29T18:40:36+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:47:50.024899+00:00",
@@ -133,7 +228,7 @@
       "language": "fr",
       "publishedAt": "2026-11-29T17:46:11+00:00",
       "topics": [
-        "pilotes"
+        "competition"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:48:25.120302+00:00",
@@ -169,8 +264,7 @@
       "publishedAt": "2026-11-29T17:39:49+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:49:04.585445+00:00",
@@ -190,8 +284,7 @@
       "language": "fr",
       "publishedAt": "2026-11-29T14:36:55+00:00",
       "topics": [
-        "pilotes",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:49:48.495251+00:00",
@@ -211,8 +304,7 @@
       "language": "fr",
       "publishedAt": "2026-11-29T11:29:14+00:00",
       "topics": [
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:50:33.517516+00:00",
@@ -232,8 +324,7 @@
       "language": "fr",
       "publishedAt": "2026-11-29T10:47:04+00:00",
       "topics": [
-        "pilotes",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:51:12.544434+00:00",
@@ -253,9 +344,7 @@
       "language": "fr",
       "publishedAt": "2026-11-29T07:49:14+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
       "summaryAttemptAt": "2026-11-29T20:51:52.056887+00:00",
@@ -638,8 +727,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-22T19:52:49.456541+00:00",
-      "summaryAttemptAt": "2026-11-22T19:55:44.363895+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-11-30T08:48:22.761984+00:00",
+      "summaryAttempts": 2,
       "summaryError": "invalid_length"
     },
     {
@@ -3409,8 +3498,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-11-23T08:01:36.595815+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-11-30T08:49:00.154233+00:00",
+      "summaryAttempts": 4,
       "summaryError": "unsupported_number"
     },
     {
@@ -3424,8 +3513,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-11-23T08:02:09.873497+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-11-30T08:49:23.497050+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -3480,8 +3569,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-11-23T08:02:09.987900+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-11-30T08:49:23.577433+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -5356,8 +5445,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-03T19:40:29.251985+00:00",
-      "summaryAttemptAt": "2026-11-23T08:01:11.420891+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-11-30T08:48:40.860529+00:00",
+      "summaryAttempts": 6,
       "summaryError": "invalid_length"
     },
     {
@@ -9233,8 +9322,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-13T14:25:50.947353+00:00",
-      "summaryAttemptAt": "2026-11-22T07:13:45.600527+00:00",
-      "summaryAttempts": 16,
+      "summaryAttemptAt": "2026-11-30T08:48:22.650841+00:00",
+      "summaryAttempts": 17,
       "summaryError": "source_unavailable"
     },
     {
@@ -13302,8 +13391,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-11-23T08:02:10.088421+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-11-30T08:49:23.677429+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -15381,10 +15470,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 11,
-    "failed": 1,
-    "pending": 102,
-    "checkedAt": "2026-11-29T20:52:31.838905+00:00"
+    "created": 4,
+    "failed": 8,
+    "pending": 103,
+    "checkedAt": "2026-11-30T08:49:23.761440+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
