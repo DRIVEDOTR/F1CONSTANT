@@ -1,24 +1,127 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-11-30T08:46:09.028827+00:00",
+  "collectedAt": "2026-12-01T02:45:35.663303+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-11-30T08:46:09.028827+00:00"
+      "checkedAt": "2026-12-01T02:45:35.663303+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 48,
-      "checkedAt": "2026-11-30T08:46:09.028827+00:00"
+      "checkedAt": "2026-12-01T02:45:35.663303+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "29594db32f9ce0e7a1c7",
+      "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
+      "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-30T16:00:05+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-01T02:45:35.663303+00:00",
+      "summaryAttemptAt": "2026-12-01T02:45:36.489563+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Programme du Grand Prix d'Abu Dhabi 2026 : dates, horaires et infos",
+      "summaryFr": "Le Grand Prix d'Abu Dhabi est la 23e et dernière manche de la saison 2026 de F1, disputée sur le circuit de Yas Marina. Le décalage horaire avec Paris est de trois heures, mais le GP est semi-nocturne, avec des séances en matinée ou début de journée.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-01T02:46:23.717294+00:00"
+    },
+    {
+      "id": "efbbba6dd9b6a0f15dbe",
+      "title": "Wolff a \"peu de sympathie\" pour Cadillac : \"Du spectacle sans aucun fond\"",
+      "url": "https://fr.motorsport.com/f1/news/wolff-peu-sympathie-pour-cadillac-critique-spectacle-sans-fond/10879409/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-30T15:07:14+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-01T02:45:35.663303+00:00",
+      "summaryAttemptAt": "2026-12-01T02:46:23.717324+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Wolff dénonce le manque de fond de Cadillac",
+      "summaryFr": "Toto Wolff exprime peu de sympathie envers Cadillac, qualifiant son projet de \"seulement du spectacle\". Il estime que la vente rapide des parts de TWG Global, un an après l'arrivée de l'écurie, serait contraire aux attentes de la F1. Le duo de pilotes n'est pas mentionné.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-01T02:47:06.552248+00:00"
+    },
+    {
+      "id": "32af610db6cb4c922188",
+      "title": "Alonso ironise sur une Aston Martin \"plus fiable\" au Dakar qu'en F1",
+      "url": "https://fr.motorsport.com/f1/news/fernando-alonso-ironise-aston-martin-plus-fiable-dakar/10879434/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-30T14:26:33+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-01T02:45:35.663303+00:00",
+      "summaryAttemptAt": "2026-12-01T02:47:06.552276+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Alonso ironise sur une Aston Martin \"plus fiable\" au Dakar qu'en F1",
+      "summaryFr": "Fernando Alonso a ironisé sur le fait que sa future monture pour le Dakar soit plus fiable que son Aston Martin en Formule 1. Le double champion du monde a abandonné après 34 tours au Qatar en raison d'un problème de batterie sur son groupe propulseur Honda.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-01T02:47:50.566186+00:00"
+    },
+    {
+      "id": "b74aa97d159c2dda557f",
+      "title": "Ferrari : Hamilton évoque un déficit de 40 ch, Vasseur revoit la copie pour 2027",
+      "url": "https://fr.motorsport.com/f1/news/hamilton-deficit-puissance-ferrari-vasseur-changements-2027/10879360/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-30T12:16:35+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-01T02:45:35.663303+00:00",
+      "summaryAttemptAt": "2026-12-01T02:47:50.566214+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari deuxième au Qatar, mais travail à faire pour 2027",
+      "summaryFr": "Ferrari occupe la deuxième place au classement constructeurs au Qatar, mais les Grands Prix de Las Vegas et de Losail révèlent encore un manque de vitesse de pointe. La Scuderia doit encore améliorer son aileron avant et son aileron arrière pour concurrencer l'an prochain.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-01T02:48:34.016290+00:00"
+    },
+    {
+      "id": "2f897e2e7ea5c97a9872",
+      "title": "Lance Stroll incertain pour le Grand Prix d'Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/lance-stroll-incertain-grand-prix-abu-dhabi-2026/10879388/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-11-30T11:07:06+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-01T02:45:35.663303+00:00",
+      "summaryAttemptAt": "2026-12-01T02:48:34.016319+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Lance Stroll douteux pour le Grand Prix d'Abu Dhabi",
+      "summaryFr": "Lance Stroll pourrait ne pas participer au Grand Prix d'Abu Dhabi en raison de douleurs au dos survenus lors du Grand Prix du Qatar. Il a abandonné après 25 tours sur 57, ce qui a mis en doute sa disponibilité pour la dernière course de la saison.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-01T02:49:17.141657+00:00"
+    },
     {
       "id": "85329f9fb60c4d1d2f85",
       "title": "\"Je vais devoir payer beaucoup de pizzas\" : le pari perdu du patron de McLaren",
@@ -27,8 +130,7 @@
       "language": "fr",
       "publishedAt": "2026-11-30T08:07:32+00:00",
       "topics": [
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
       "summaryAttemptAt": "2026-11-30T08:46:09.384081+00:00",
@@ -49,8 +151,7 @@
       "publishedAt": "2026-11-30T07:40:49+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
       "summaryAttemptAt": "2026-11-30T08:46:37.929309+00:00",
@@ -70,8 +171,7 @@
       "language": "fr",
       "publishedAt": "2026-11-30T07:16:37+00:00",
       "topics": [
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
       "summaryAttemptAt": "2026-11-30T08:47:08.849921+00:00",
@@ -1378,9 +1478,9 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-11-24T00:09:01.549027+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-01T02:49:17.141685+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "5c0c12dc17eed97176ec",
@@ -1414,9 +1514,9 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-11-24T00:10:44.567920+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-01T02:49:17.233943+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "d6e67b385c1b95672917",
@@ -1429,9 +1529,9 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-11-24T00:11:31.839188+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "unsupported_number"
+      "summaryAttemptAt": "2026-12-01T02:49:17.354457+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "ee9feb24ca9ab2ed0c59",
@@ -4280,8 +4380,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-08T13:44:59.085711+00:00",
-      "summaryAttemptAt": "2026-11-24T00:14:03.062538+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-01T02:49:17.438769+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -13406,8 +13506,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-11-24T00:14:03.116567+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-12-01T02:49:17.535516+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -13422,8 +13522,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-21T12:36:52.398333+00:00",
-      "summaryAttemptAt": "2026-11-24T00:14:03.137125+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-12-01T02:49:17.673905+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -13438,8 +13538,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-21T12:36:52.398333+00:00",
-      "summaryAttemptAt": "2026-11-24T00:14:03.165278+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-12-01T02:49:17.721072+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -15470,10 +15570,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 4,
-    "failed": 8,
+    "created": 5,
+    "failed": 7,
     "pending": 103,
-    "checkedAt": "2026-11-30T08:49:23.761440+00:00"
+    "checkedAt": "2026-12-01T02:49:17.849331+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
