@@ -1,24 +1,170 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-02T03:11:13.822906+00:00",
+  "collectedAt": "2026-12-03T07:55:44.836478+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-02T03:11:13.822906+00:00"
+      "checkedAt": "2026-12-03T07:55:44.836478+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 48,
-      "checkedAt": "2026-12-02T03:11:13.822906+00:00"
+      "count": 45,
+      "checkedAt": "2026-12-03T07:55:44.836478+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "3c42ac0620b3a51552ae",
+      "title": "5 choses à suivre au Grand Prix d'Abu Dhabi de Formule 1",
+      "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-f1-2026-5-choses-a-suivre/10879944/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T07:51:32+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T07:55:45.455382+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Le Grand Prix d'Abu Dhabi marque la fin d'une saison record",
+      "summaryFr": "Le Grand Prix d'Abu Dhabi constitue la 23e manche de la saison 2026, qui est la deuxième la plus longue de l'histoire de la Formule 1, derrière les campagnes 2024 et 2025. Le circuit de Yas Marina accueille toutes les finales depuis son inauguration.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-03T07:56:27.002403+00:00"
+    },
+    {
+      "id": "31d991725556d2a13003",
+      "title": "F1 quiz: How well do you remember the 2026 season?",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c5rmg7dxklmjo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-03T06:42:14+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T07:56:27.002432+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Quiz F1 : Combien savez-vous du programme 2026 ?",
+      "summaryFr": "La saison 2026 de Formule 1 s'achève, un quiz permet de tester ses connaissances avant le dernier Grand Prix d'Abu Dhabi. Aucune information précise sur les pilotes, écuries ou résultats n'est fournie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-03T07:57:01.014534+00:00"
+    },
+    {
+      "id": "940eaf9b5b76fc5417d0",
+      "title": "Verstappen to make debut at Daytona 24-hour race",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cv4gn9yjxwdro",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-02T17:31:31+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T07:57:01.014565+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen prêt à faire son débuts au Daytona 24 heures",
+      "summaryFr": "Le quatre fois champion du monde de Formule 1, Max Verstappen, tentera de remporter l'un des grands événements du motorsport américain pendant la période d'arrêt de la F1. Ce départ en compétition ne concerne pas la Formule 1.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-03T07:57:35.015457+00:00"
+    },
+    {
+      "id": "a2addb327c8a3ae0b5e2",
+      "title": "Verstappen confirme sa participation aux 24 Heures de Daytona avec une équipe Mercedes",
+      "url": "https://fr.motorsport.com/imsa/news/verstappen-confirme-participation-24-heures-daytona-mercedes/10879927/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-02T15:05:12+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T07:57:35.015489+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen confirme sa participation aux 24 Heures de Daytona",
+      "summaryFr": "Max Verstappen confirme sa participation aux 24 Heures de Daytona du 28 au 31 janvier 2027. Cette annonce vient après des rumeurs depuis plusieurs mois. Il n'a pas précisé l'équipe ou le type de véhicule.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-03T07:58:13.140723+00:00"
+    },
+    {
+      "id": "7a4976b7d5f033717bdd",
+      "title": "La question que se posent Verstappen et Red Bull face à la domination de Mercedes",
+      "url": "https://fr.motorsport.com/f1/news/question-se-posent-verstappen-red-bull-face-domination-mercedes/10879880/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-02T13:09:33+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T07:58:13.140753+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull face à la domination de Mercedes après un retour à la réalité au Qatar",
+      "summaryFr": "Après quatre victoires sur six dernières courses, Red Bull a connu un retour à la réalité au Grand Prix du Qatar. Max Verstappen a reconnu le fait, mais a affirmé que cela pourrait être positif pour l'écurie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-03T07:58:50.783676+00:00"
+    },
+    {
+      "id": "4a991a5490b8247e96d8",
+      "title": "Antonelli et Verstappen formeront-ils un duo de rêve sur la Nordschleife ? \"Pourquoi pas\"",
+      "url": "https://fr.motorsport.com/f1/news/antonelli-verstappen-formeront-ils-duo-reve-nordeschleife-pourquoi-pas/10879813/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-02T09:32:33+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T07:58:50.783707+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli et Verstappen discuteraient d'un duo sur la Nordschleife ?",
+      "summaryFr": "Toto Wolff a autorisé une éventualité d'association entre Kimi Antonelli et Max Verstappen pour les 24 Heures du Nürburgring. Les deux pilotes, qui entretiennent des relations cordiales, auraient évoqué la possibilité de courir ensemble. Verstappen fera ses débuts dans l'épreuve.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-03T07:59:33.361390+00:00"
+    },
+    {
+      "id": "f145184a2c6e404f0b8b",
+      "title": "Nico Rosberg révèle les réactions de Toto Wolff et Niki Lauda à son départ surprise de la F1",
+      "url": "https://fr.motorsport.com/f1/news/nico-rosberg-revele-reactions-toto-wolff-niki-lauda-depart-surprise-f1/10879812/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-02T09:20:54+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T07:59:33.361418+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Nico Rosberg sans regrets sur son départ de la F1",
+      "summaryFr": "Dix ans après sa retraite, Nico Rosberg affirme n'avoir aucun regret. Il a déclaré avoir dû faire preuve de grande résilience pour battre Lewis Hamilton en 2016. Le champion a confirmé qu'il n'a pas de reproches à formuler sur son parcours.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-03T08:00:12.874133+00:00"
+    },
     {
       "id": "797d3ec8a769fceb7414",
       "title": "Pourquoi Toto Wolff a mis fin à la lutte entre Antonelli et Russell au GP du Qatar",
@@ -27,8 +173,7 @@
       "language": "fr",
       "publishedAt": "2026-12-01T15:34:37+00:00",
       "topics": [
-        "pilotes",
-        "ecuries"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-02T03:11:13.822906+00:00",
       "summaryAttemptAt": "2026-12-02T03:11:14.660090+00:00",
@@ -48,8 +193,7 @@
       "language": "fr",
       "publishedAt": "2026-12-01T13:04:05+00:00",
       "topics": [
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-02T03:11:13.822906+00:00",
       "summaryAttemptAt": "2026-12-02T03:12:00.353222+00:00",
@@ -69,9 +213,7 @@
       "language": "fr",
       "publishedAt": "2026-12-01T09:36:07+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-02T03:11:13.822906+00:00",
       "summaryAttemptAt": "2026-12-02T03:12:43.562302+00:00",
@@ -3080,6 +3222,21 @@
       "summaryAt": "2026-11-18T20:45:54.935103+00:00"
     },
     {
+      "id": "f7dea181c87e4275415e",
+      "title": "How does a Formula 1 helmet get made?",
+      "url": "https://www.bbc.co.uk/sport/formula1/videos/ckreg8vpvd8yo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-11-18T15:22:26+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T08:00:12.874165+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
       "id": "e596bc8d81ec1d199064",
       "title": "\"Il a battu Alpine à lui tout seul\" : Racing Bulls explique pourquoi elle a conservé Lawson",
       "url": "https://fr.motorsport.com/f1/news/racing-bulls-explique-pourquoi-elle-conserve-liam-lawson/10875139/",
@@ -3645,6 +3802,21 @@
       "summaryAt": "2026-11-13T19:58:13.440340+00:00"
     },
     {
+      "id": "6d45f8a76dfa8f067c3a",
+      "title": "The man behind Monaco's missing diamond",
+      "url": "https://www.bbc.co.uk/sport/formula1/videos/cq4gnxkkm5d4o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-11-13T07:28:46+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T08:00:36.695376+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
       "id": "22a6a841b63b7e548357",
       "title": "Whatever happened to the diamond that went missing in F1 crash?",
       "url": "https://www.bbc.co.uk/sport/formula1/articles/c60735md0jrpo",
@@ -3663,6 +3835,26 @@
       "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
       "summaryScope": "introduction",
       "summaryAt": "2026-11-13T06:59:40.440486+00:00"
+    },
+    {
+      "id": "e3888080609bc5c2ef34",
+      "title": "The stories behind the F1 drivers who competed in just one race",
+      "url": "https://www.bbc.co.uk/sport/formula1/videos/ckregj7qx5qpo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-11-12T20:40:57+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
+      "summaryAttemptAt": "2026-12-03T08:01:00.010046+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Les pilotes de F1 ayant disputé seulement un Grand Prix",
+      "summaryFr": "Fernando Alonso, Lewis Hamilton et Kimi Raikkonen sont les trois pilotes les plus actifs en termes de participations à des Grands Prix. Ce qui reste des pilotes ayant seulement une course en Formule 1.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-03T08:01:33.748101+00:00"
     },
     {
       "id": "c3308c184ff18047140f",
@@ -6759,8 +6951,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-31T21:45:47.958537+00:00",
-      "summaryAttemptAt": "2026-11-24T10:11:11.973530+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-03T08:01:33.765836+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -11854,8 +12046,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-30T18:41:19.518325+00:00",
-      "summaryAttemptAt": "2026-11-24T10:11:11.944031+00:00",
-      "summaryAttempts": 22,
+      "summaryAttemptAt": "2026-12-03T08:01:33.748131+00:00",
+      "summaryAttempts": 23,
       "summaryError": "source_unavailable"
     },
     {
@@ -15648,10 +15840,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 3,
-    "failed": 9,
-    "pending": 104,
-    "checkedAt": "2026-12-02T03:14:44.557544+00:00"
+    "created": 8,
+    "failed": 4,
+    "pending": 106,
+    "checkedAt": "2026-12-03T08:01:33.779211+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
