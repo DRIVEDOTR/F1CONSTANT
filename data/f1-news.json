@@ -1,24 +1,244 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-04T08:05:22.514521+00:00",
+  "collectedAt": "2026-12-04T21:02:19.021186+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-04T08:05:22.514521+00:00"
+      "checkedAt": "2026-12-04T21:02:19.021186+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 46,
-      "checkedAt": "2026-12-04T08:05:22.514521+00:00"
+      "count": 45,
+      "checkedAt": "2026-12-04T21:02:19.021186+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "d892d7aa7a5b228c58f6",
+      "title": "Mercedes perplexe devant son retard d'une demi-seconde à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/mercedes-perplexe-retard-demi-seconde-abu-dhabi/10880541/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-04T17:41:52+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
+      "summaryAttemptAt": "2026-12-04T21:02:19.460995+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Mercedes perplexe devant son retard d'une demi-seconde à Abu Dhabi",
+      "summaryFr": "La performance de Mercedes à Losail reste un mystère au Qatar. Les experts ne peuvent pas déterminer si le retard d'une demi-seconde est dû au circuit ou à des évolutions récentes du groupe propulseur. Toto Wolff n'a pas donné de réponse claire.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T21:02:56.546404+00:00"
+    },
+    {
+      "id": "448b433bda7dc6690c47",
+      "title": "Stroll a frôlé le pire avec Piastri à cause du limiteur de vitesse",
+      "url": "https://fr.motorsport.com/f1/news/lance-stroll-frole-pire-oscar-piastri-limiteur-vitesse/10880520/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-04T17:29:18+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
+      "summaryAttemptAt": "2026-12-04T21:02:56.546428+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Stroll frôle le pire avec Piastri à cause d'un problème de puissance",
+      "summaryFr": "Lance Stroll a eu un incident lors d'une séance d'essais libres à Abu Dhabi, après avoir signalé un problème avec sa pédale d'accélération et son groupe propulseur Honda. Oscar Piastri a évité de justesse le choc au virage 2, sans que l'incident ne soit confirmé comme une panne majeure.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T21:03:37.026608+00:00"
+    },
+    {
+      "id": "06459e6903d2fb5bf03c",
+      "title": "Le rythme de McLaren surprend Red Bull à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/rythme-mclaren-surprend-red-bull-abu-dhabi/10880506/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-04T16:32:52+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
+      "summaryAttemptAt": "2026-12-04T21:03:37.026631+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "McLaren dépasse Red Bull en rythme à Abu Dhabi",
+      "summaryFr": "McLaren et Red Bull se disputent la troisième place du championnat constructeurs à Abu Dhabi. Le vainqueur reçoit plus de 10 millions de dollars de primes. L'équipe perdante bénéficiera d'un temps supplémentaire en soufflerie et en CFD.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T21:04:13.289566+00:00"
+    },
+    {
+      "id": "d66ad4e79f9b627a603a",
+      "title": "Norris heads Verstappen in Abu Dhabi practice",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm3vgey1evpxo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-04T15:19:52+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
+      "summaryAttemptAt": "2026-12-04T21:04:13.289586+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Norris devance Verstappen en pratique d'Abu Dhabi",
+      "summaryFr": "Lando Norris de McLaren est le plus rapide en pratique du Grand Prix d'Abu Dhabi, devançant Max Verstappen de Red Bull. Le duo de pilotes s'est classé en tête de la session, sans précision sur les performances des autres écuries.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T21:04:45.948264+00:00"
+    },
+    {
+      "id": "aea83c3bf8dd4bab0ec2",
+      "title": "Vasseur : \"Hamilton n'est ni le chef designer, ni le directeur d'équipe\"",
+      "url": "https://fr.motorsport.com/f1/news/vasseur-hamilton-plan-reponse-consignes-leclerc/10880441/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-04T15:00:15+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
+      "summaryAttemptAt": "2026-12-04T21:04:45.948289+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari demande aux pilotes de cesser de se battre au Qatar",
+      "summaryFr": "Au Grand Prix du Qatar, Ferrari a exigé que ses pilotes cessent de se contredire pour préserver la deuxième place du championnat constructeurs. L'intervention, inhabituelle, a été faite pour sécuriser la position, malgré l'insatisfaction des deux pilotes.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T21:05:21.790261+00:00"
+    },
+    {
+      "id": "61c0a654b483c3f85ae7",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-04T14:49:30+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
+      "summaryAttemptAt": "2026-11-30T08:48:03.587806+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "e04b4166712707d45de8",
+      "title": "Andrew Benson Q&A: Send us your questions",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-04T14:10:57+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-09-19T16:27:22.241264+00:00",
+      "titleFr": "Vos questions F1 à Andrew Benson",
+      "summaryFr": "La BBC invite ses lecteurs à interroger son correspondant Andrew Benson. Cette rubrique organise un échange hebdomadaire autour des sujets de la saison.",
+      "summaryScope": "introduction",
+      "summaryMethod": "prepared",
+      "summaryAt": "2026-09-20T08:26:06.899606+00:00",
+      "authorName": "BBC Sport"
+    },
+    {
+      "id": "0e7015a1ecd263896556",
+      "title": "EL2 - Norris devant Verstappen, Mercedes et Ferrari en retrait",
+      "url": "https://fr.motorsport.com/f1/news/el2-norris-devant-verstappen-abu-dhabi/10880425/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-04T14:06:59+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
+      "summaryAttemptAt": "2026-12-04T21:05:21.790285+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Norris plus rapide que Verstappen lors des essais libres d'Abu Dhabi",
+      "summaryFr": "Lando Norris a battu Max Verstappen de près d'un dixième et demi lors des essais libres du vendredi au Grand Prix d'Abu Dhabi. McLaren et Red Bull se disputent actuellement la troisième place du championnat constructeurs.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T21:05:58.423426+00:00"
+    },
+    {
+      "id": "7a2f32742888e282f276",
+      "title": "Toto Wolff : \"Les pilotes sont des enfants traumatisés\"",
+      "url": "https://fr.motorsport.com/f1/news/toto-wolff-pilotes-sont-enfants-traumatises/10880410/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-04T13:10:23+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
+      "summaryAttemptAt": "2026-12-04T21:05:58.423448+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari : Frédéric Vasseur répète son message sur les ambitions personnelles",
+      "summaryFr": "Frédéric Vasseur insiste sur le fait que les ambitions individuelles ne doivent pas dépasser les intérêts de l'équipe. Il a répété ce message à Charles Leclerc et à Lewis Hamilton. Aucune information sur les tensions internes ou les émotions des pilotes.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T21:06:36.180163+00:00"
+    },
+    {
+      "id": "5bd348d2c1823b92224b",
+      "title": "EL1 - Max Verstappen devance les Ferrari à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/el1-gp-abu-dhabi-verstappen-devance-ferrari/10880346/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-04T10:38:18+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
+      "summaryAttemptAt": "2026-12-04T21:06:36.180191+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen devance les Ferrari à Abu Dhabi",
+      "summaryFr": "Une semaine après Losail, les pilotes ont affronté un tracé plus équilibré à Abu Dhabi. Les essais libres du jour ont permis à Mercedes et Red Bull de tester leurs rookies. Aucune information sur les performances ou les résultats n'est confirmée.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T21:07:11.910179+00:00"
+    },
+    {
+      "id": "16cddff2c56099e98204",
+      "title": "Isack Hadjar dévoile un casque spécial conçu avec l'astronaute Sophie Adenot",
+      "url": "https://fr.motorsport.com/f1/news/isack-hadjar-sophie-adenot-casque-espace-abu-dhabi/6696282/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-04T08:14:03+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
+      "summaryAttemptAt": "2026-12-04T21:07:11.910202+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
     {
       "id": "29594db32f9ce0e7a1c7",
       "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
@@ -48,7 +268,7 @@
       "publishedAt": "2026-12-03T16:44:10+00:00",
       "topics": [
         "pilotes",
-        "competition"
+        "voitures"
       ],
       "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
       "summaryAttemptAt": "2026-12-04T08:05:23.498843+00:00",
@@ -88,9 +308,7 @@
       "language": "fr",
       "publishedAt": "2026-12-03T15:37:44+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
       "summaryAttemptAt": "2026-12-04T08:06:33.202257+00:00",
@@ -125,9 +343,7 @@
       "language": "fr",
       "publishedAt": "2026-12-03T14:58:37+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
       "summaryAttemptAt": "2026-12-04T08:07:51.580687+00:00",
@@ -204,9 +420,7 @@
       "language": "fr",
       "publishedAt": "2026-12-03T12:32:15+00:00",
       "topics": [
-        "ecuries",
-        "pilotes",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
       "summaryAttemptAt": "2026-12-04T08:10:24.813245+00:00",
@@ -239,21 +453,6 @@
       "summaryAt": "2026-12-04T08:11:39.129281+00:00"
     },
     {
-      "id": "61c0a654b483c3f85ae7",
-      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o",
-      "source": "BBC Sport",
-      "language": "en",
-      "publishedAt": "2026-12-03T10:50:01+00:00",
-      "topics": [
-        "competition"
-      ],
-      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
-      "summaryAttemptAt": "2026-11-30T08:48:03.587806+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "invalid_length"
-    },
-    {
       "id": "ac1ad6b8120aac33e0bb",
       "title": "Mercedes utilisera deux spécifications différentes au Grand Prix d'Abu Dhabi",
       "url": "https://fr.motorsport.com/f1/news/mercedes-deux-configurations-differentes-abu-dhabi/10880034/",
@@ -261,9 +460,7 @@
       "language": "fr",
       "publishedAt": "2026-12-03T10:32:14+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "voitures"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
       "summaryAttemptAt": "2026-12-04T08:11:39.129305+00:00",
@@ -283,7 +480,6 @@
       "language": "fr",
       "publishedAt": "2026-12-03T09:23:47+00:00",
       "topics": [
-        "pilotes",
         "ecuries"
       ],
       "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
@@ -306,7 +502,15 @@
       "topics": [
         "ecuries"
       ],
-      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00"
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T21:07:51.035431+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull voit le GP d'Abu Dhabi comme indicateur clé pour le développement de sa monoplace 2027",
+      "summaryFr": "Laurent Mekies, directeur de Red Bull, considère que le Grand Prix d'Abu Dhabi sera un indicateur important pour orienter le développement de la monoplace 2027. La saison 2026 se termine avec un bilan positif, malgré un début de campagne difficile.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T21:08:30.237705+00:00"
     },
     {
       "id": "3c42ac0620b3a51552ae",
@@ -1685,24 +1889,6 @@
       "summaryAt": "2026-11-26T21:52:41.986537+00:00"
     },
     {
-      "id": "e04b4166712707d45de8",
-      "title": "Andrew Benson Q&A: Send us your questions",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o",
-      "source": "BBC Sport",
-      "language": "en",
-      "publishedAt": "2026-11-26T08:21:52+00:00",
-      "topics": [
-        "competition"
-      ],
-      "firstSeenAt": "2026-09-19T16:27:22.241264+00:00",
-      "titleFr": "Vos questions F1 à Andrew Benson",
-      "summaryFr": "La BBC invite ses lecteurs à interroger son correspondant Andrew Benson. Cette rubrique organise un échange hebdomadaire autour des sujets de la saison.",
-      "summaryScope": "introduction",
-      "summaryMethod": "prepared",
-      "summaryAt": "2026-09-20T08:26:06.899606+00:00",
-      "authorName": "BBC Sport"
-    },
-    {
       "id": "cf77d64b4212719b463c",
       "title": "5 choses à suivre au Grand Prix du Qatar de Formule 1",
       "url": "https://fr.motorsport.com/f1/news/gp-qatar-f1-2026-5-choses-a-suivre/10877733/",
@@ -1850,9 +2036,9 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T22:38:38.587450+00:00",
-      "summaryAttemptAt": "2026-11-24T22:40:03.267440+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-04T21:08:30.237727+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "0b69577a7cbc6fbaf416",
@@ -12028,8 +12214,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-02T06:44:23.694624+00:00",
-      "summaryAttemptAt": "2026-11-24T22:41:26.438138+00:00",
-      "summaryAttempts": 21,
+      "summaryAttemptAt": "2026-12-04T21:08:30.325922+00:00",
+      "summaryAttempts": 22,
       "summaryError": "source_unavailable"
     },
     {
@@ -16090,10 +16276,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 10,
-    "failed": 2,
+    "created": 9,
+    "failed": 3,
     "pending": 109,
-    "checkedAt": "2026-12-04T08:12:55.993938+00:00"
+    "checkedAt": "2026-12-04T21:08:30.422343+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
