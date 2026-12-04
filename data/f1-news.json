@@ -1,24 +1,313 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-03T07:55:44.836478+00:00",
+  "collectedAt": "2026-12-04T08:05:22.514521+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-03T07:55:44.836478+00:00"
+      "checkedAt": "2026-12-04T08:05:22.514521+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 45,
-      "checkedAt": "2026-12-03T07:55:44.836478+00:00"
+      "count": 46,
+      "checkedAt": "2026-12-04T08:05:22.514521+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "29594db32f9ce0e7a1c7",
+      "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
+      "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-04T07:10:09+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-01T02:45:35.663303+00:00",
+      "summaryAttemptAt": "2026-12-01T02:45:36.489563+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Programme du Grand Prix d'Abu Dhabi 2026 : dates, horaires et infos",
+      "summaryFr": "Le Grand Prix d'Abu Dhabi est la 23e et dernière manche de la saison 2026 de F1, disputée sur le circuit de Yas Marina. Le décalage horaire avec Paris est de trois heures, mais le GP est semi-nocturne, avec des séances en matinée ou début de journée.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-01T02:46:23.717294+00:00"
+    },
+    {
+      "id": "2b710b5a6a9205e9248b",
+      "title": "\"Je déteste les batteries\" : Norris sait déjà que la F1 2027 sera meilleure",
+      "url": "https://fr.motorsport.com/f1/news/lando-norris-deteste-batterie-2027-meilleur/10880221/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T16:44:10+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:05:23.498843+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Norris affirme qu'il déteste les batteries, mais la F1 2027 reste une rumeur",
+      "summaryFr": "L'ancien pilote Norris exprime son mécontentement à l'égard des batteries, mais la F1 2027 ne connaît pas encore de modifications officielles. La FIA envisage une répartition entre moteur thermique et puissance électrique, mais les évolutions sont encore prévues et non confirmées.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:06:04.308596+00:00"
+    },
+    {
+      "id": "dfa627c1e997dbcca4d1",
+      "title": "I can do better when racing Leclerc, says Hamilton",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cmj4rl8k8g8wo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-03T15:48:27+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:06:04.308620+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hamilton affirme pouvoir faire mieux contre Leclerc",
+      "summaryFr": "Lewis Hamilton déclare qu'il peut améliorer sa performance en évitant les confrontations sur le circuit avec son coéquipier Charles Leclerc.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:06:33.202232+00:00"
+    },
+    {
+      "id": "adff22a897af6c0d616a",
+      "title": "Russell \"au plus bas\" après une saison 2026 très douloureuse",
+      "url": "https://fr.motorsport.com/f1/news/george-russell-plus-bas-cycle-2026/10880198/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T15:37:44+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:06:33.202257+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Russell \"au plus bas\" après une saison 2026 décevante",
+      "summaryFr": "George Russell affirme être \"au plus bas\" après une saison 2026 très douloureuse, où il a perdu le titre face à son coéquipier Kimi Antonelli. Le Britannique, favori au départ, n'a pas réussi à maîtriser le nouveau règlement, malgré les attentes sur son équipe Mercedes.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:07:13.138775+00:00"
+    },
+    {
+      "id": "9919d352d5af60b9b5c4",
+      "title": "Verstappen évoque son principal défi aux 24 Heures de Daytona",
+      "url": "https://fr.motorsport.com/f1/news/max-verstappen-principal-defi-24h-daytona/10880186/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T15:26:15+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:07:13.138801+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "e4bc04b088bcb2472cba",
+      "title": "Antonelli vise le Nürburgring avec Verstappen en 2028... Wolff est d'accord !",
+      "url": "https://fr.motorsport.com/f1/news/antonelli-vise-nurburgring-2028-avec-verstappen/10880176/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T14:58:37+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:07:51.580687+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli vise le Nürburgring avec Verstappen en 2028... Wolff est d'accord !",
+      "summaryFr": "Kimi Antonelli, nouveau champion du monde, souhaite s'essayer aux 24 Heures de Nürburgring. Max Verstappen a déjà confirmé son participation aux 24 Heures de Daytona en janvier. Une rumeur circule sur un possible duo de pilotes en 2028.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:08:31.666752+00:00"
+    },
+    {
+      "id": "cf2504e8c61197e648f1",
+      "title": "Verstappen une dernière fois avec Lambiase : \"Notre amitié restera\"",
+      "url": "https://fr.motorsport.com/f1/news/max-verstappen-derniere-course-gianpiero-lambiase-amitie/10880143/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T13:48:25+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:08:31.666775+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "e8634a65034d2aa90dcb",
+      "title": "Hamilton a présenté \"un plan\" à Ferrari pour gérer ses duels avec Leclerc",
+      "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-presente-plan-ferrari-duels-leclerc/10880114/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T13:26:47+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:09:08.968344+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hamilton présente un plan à Ferrari pour gérer le duel avec Leclerc",
+      "summaryFr": "Lewis Hamilton aurait présenté un plan à Ferrari après le Grand Prix d'Italie afin de définir une manière équitable de se battre avec Charles Leclerc. Les deux pilotes font régulièrement des accrochages en raison de l'absence de consignes d'équipe.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:09:46.688461+00:00"
+    },
+    {
+      "id": "436e437ace66fa0eb4e7",
+      "title": "Colton Herta ne sera plus pilote de réserve chez Cadillac",
+      "url": "https://fr.motorsport.com/f1/news/colton-herta-refuse-pilote-reserve-cadillac-2027/10880120/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T13:08:32+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:09:46.688490+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Colton Herta ne sera plus pilote de réserve chez Cadillac",
+      "summaryFr": "Cadillac a annoncé que Colton Herta ne sera pas son pilote de réserve pour la saison 2027. L'Américain, qui avait occupé ce rôle en 2026 après son départ de l'IndyCar, a refusé ce poste. Ses plans pour obtenir la Super Licence FIA restent à définir.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:10:24.813221+00:00"
+    },
+    {
+      "id": "27ebe6b0b680f0285348",
+      "title": "Cadillac répond aux critiques de Wolff : \"Du bruit pour rien\"",
+      "url": "https://fr.motorsport.com/f1/news/cadillac-repond-critiques-wolff-bruit-pour-rien/10880090/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T12:32:15+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:10:24.813245+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Cadillac défend son actionnariat face aux critiques de Wolff",
+      "summaryFr": "Marcin Budkowski affirme que les critiques de Toto Wolff sur l'actionnariat de Cadillac ne sont qu'un bruit pour rien. TWG Global envisage une cession partielle de sa participation, alors qu'une enquête judiciaire est en cours aux États-Unis.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:11:01.826658+00:00"
+    },
+    {
+      "id": "64aa4a5bcaf9f542be63",
+      "title": "Lance Stroll devrait disputer le Grand Prix d'Abu Dhabi malgré sa blessure",
+      "url": "https://fr.motorsport.com/f1/news/lance-stroll-devrait-disputer-grand-prix-abu-dhabi/10880053/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T11:13:14+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:11:01.826681+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Lance Stroll pourrait continuer à courir au Grand Prix d'Abu Dhabi malgré sa blessure",
+      "summaryFr": "Lance Stroll indique qu'il devrait participer au Grand Prix d'Abu Dhabi, malgré une blessure au dos survenue après son abandon au Qatar. Il n'avait bouclé que 25 tours lors de ce dernier rendez-vous.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:11:39.129281+00:00"
+    },
+    {
+      "id": "61c0a654b483c3f85ae7",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-03T10:50:01+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
+      "summaryAttemptAt": "2026-11-30T08:48:03.587806+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "ac1ad6b8120aac33e0bb",
+      "title": "Mercedes utilisera deux spécifications différentes au Grand Prix d'Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/mercedes-deux-configurations-differentes-abu-dhabi/10880034/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T10:32:14+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:11:39.129305+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Mercedes testera deux configurations aérodynamiques à Abu Dhabi",
+      "summaryFr": "Kimi Antonelli et George Russell rouleront avec des ailerons avant et ailerons arrière différents à Yas Marina. L'écurie cherche à analyser l'impact du package évolué vu au Grand Prix de Bahreïn. Aucune décision finale n'est encore prise sur les spécifications.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:12:17.335027+00:00"
+    },
+    {
+      "id": "03d90a70aa144d1074fd",
+      "title": "Colton Herta absent des essais d'Abu Dhabi chez Cadillac",
+      "url": "https://fr.motorsport.com/f1/news/colton-herta-absent-essais-abu-dhabi-cadillac/10880022/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T09:23:47+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
+      "summaryAttemptAt": "2026-12-04T08:12:17.335053+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Colton Herta absent des essais d'Abu Dhabi chez Cadillac",
+      "summaryFr": "Colton Herta, pilote de réserve de Cadillac, ne participera pas aux essais d'après-saison à Abu Dhabi. Il évalue actuellement ses options pour la saison 2027. Les essais Pirelli se dérouleront mardi prochain à Yas Marina.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-04T08:12:55.993611+00:00"
+    },
+    {
+      "id": "bba53cadeff270533d1f",
+      "title": "Red Bull compte sur Abu Dhabi pour orienter le développement de sa F1 2027",
+      "url": "https://fr.motorsport.com/f1/news/red-bull-compte-gp-abu-dhabi-orienter-developpement-2027/10879997/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-03T08:09:17+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-04T08:05:22.514521+00:00"
+    },
     {
       "id": "3c42ac0620b3a51552ae",
       "title": "5 choses à suivre au Grand Prix d'Abu Dhabi de Formule 1",
@@ -88,7 +377,7 @@
       "publishedAt": "2026-12-02T15:05:12+00:00",
       "topics": [
         "pilotes",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
       "summaryAttemptAt": "2026-12-03T07:57:35.015489+00:00",
@@ -108,9 +397,8 @@
       "language": "fr",
       "publishedAt": "2026-12-02T13:09:33+00:00",
       "topics": [
-        "ecuries",
         "pilotes",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
       "summaryAttemptAt": "2026-12-03T07:58:13.140753+00:00",
@@ -130,9 +418,7 @@
       "language": "fr",
       "publishedAt": "2026-12-02T09:32:33+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
       "summaryAttemptAt": "2026-12-03T07:58:50.783707+00:00",
@@ -152,7 +438,6 @@
       "language": "fr",
       "publishedAt": "2026-12-02T09:20:54+00:00",
       "topics": [
-        "pilotes",
         "competition"
       ],
       "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
@@ -239,26 +524,6 @@
       "summaryAttemptAt": "2026-12-02T03:13:28.342337+00:00",
       "summaryAttempts": 1,
       "summaryError": "invalid_length"
-    },
-    {
-      "id": "29594db32f9ce0e7a1c7",
-      "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
-      "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/",
-      "source": "Motorsport.com France",
-      "language": "fr",
-      "publishedAt": "2026-11-30T16:00:05+00:00",
-      "topics": [
-        "competition"
-      ],
-      "firstSeenAt": "2026-12-01T02:45:35.663303+00:00",
-      "summaryAttemptAt": "2026-12-01T02:45:36.489563+00:00",
-      "summaryAttempts": 1,
-      "titleFr": "Programme du Grand Prix d'Abu Dhabi 2026 : dates, horaires et infos",
-      "summaryFr": "Le Grand Prix d'Abu Dhabi est la 23e et dernière manche de la saison 2026 de F1, disputée sur le circuit de Yas Marina. Le décalage horaire avec Paris est de trois heures, mais le GP est semi-nocturne, avec des séances en matinée ou début de journée.",
-      "summaryMethod": "automatic-local",
-      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-      "summaryScope": "introduction",
-      "summaryAt": "2026-12-01T02:46:23.717294+00:00"
     },
     {
       "id": "efbbba6dd9b6a0f15dbe",
@@ -423,21 +688,6 @@
       "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
       "summaryScope": "introduction",
       "summaryAt": "2026-11-30T08:48:03.587777+00:00"
-    },
-    {
-      "id": "61c0a654b483c3f85ae7",
-      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o",
-      "source": "BBC Sport",
-      "language": "en",
-      "publishedAt": "2026-11-29T20:50:07+00:00",
-      "topics": [
-        "competition"
-      ],
-      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
-      "summaryAttemptAt": "2026-11-30T08:48:03.587806+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "invalid_length"
     },
     {
       "id": "d99ad2730570d7f61419",
@@ -15840,10 +16090,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 8,
-    "failed": 4,
-    "pending": 106,
-    "checkedAt": "2026-12-03T08:01:33.779211+00:00"
+    "created": 10,
+    "failed": 2,
+    "pending": 109,
+    "checkedAt": "2026-12-04T08:12:55.993938+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
