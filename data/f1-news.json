@@ -1,24 +1,331 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-05T08:07:47.775549+00:00",
+  "collectedAt": "2026-12-05T20:44:16.833654+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-05T08:07:47.775549+00:00"
+      "checkedAt": "2026-12-05T20:44:16.833654+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 45,
-      "checkedAt": "2026-12-05T08:07:47.775549+00:00"
+      "checkedAt": "2026-12-05T20:44:16.833654+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "facc0e2dd6a8876f88c4",
+      "title": "\"On s'est vus un peu plus beaux qu'on ne l'était\" chez McLaren",
+      "url": "https://fr.motorsport.com/f1/news/mclaren-plus-beaux-que-prevu-qualifs-norris-piastri-abu-dhabi/10880830/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T18:13:22+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:44:17.461272+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "McLaren : \"On s'est vus un peu plus beaux qu'on ne l'était\"",
+      "summaryFr": "McLaren espère se positionner en pole au Grand Prix d'Abu Dhabi après un bon rythme en essais, malgré une récidive de Lando Norris en EL3. L'équipe doit désormais concurrencer Red Bull pour la troisième place du championnat constructeurs.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:44:57.427258+00:00"
+    },
+    {
+      "id": "f391a4b5f431cbeb9c35",
+      "title": "Hamilton 'ecstatic' for Hadjar after stellar Abu Dhabi pole",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg2jdj55q4o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-05T18:09:12+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:44:57.427287+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hamilton émerveillé par le premier pole d'Hadjar à Abu Dhabi",
+      "summaryFr": "Lewis Hamilton exprime son émotion face au premier pole position d'Isack Hadjar lors du Grand Prix d'Abu Dhabi, en fin de saison. Le résultat marque un moment important pour le jeune pilote.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:45:30.778050+00:00"
+    },
+    {
+      "id": "d1a0f4ec3211f2f98a56",
+      "title": "Bortoleto furieux après une panne qui pourrait coûter cher à Audi",
+      "url": "https://fr.motorsport.com/f1/news/gabriel-bortoleto-furieux-panne-audi-coute-cher/10880810/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T17:28:17+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:45:30.778075+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Bortoleto en colère après panne mécanique en Q2 à Abu Dhabi",
+      "summaryFr": "Gabriel Bortoleto a exprimé sa frustration après une panne sur son Audi lors de la Q2 à Yas Marina. L'équipe a demandé à l'aileron avant de s'immobiliser en raison d'une possible fuite hydraulique. Le duo de pilotes n'a pas pu continuer à courir.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:46:10.465638+00:00"
+    },
+    {
+      "id": "19f1baa2475d6fd31c73",
+      "title": "Les simulations mettent Ferrari en difficulté chaque week-end selon Hamilton",
+      "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-simulations-difficulte-chaque-week-end-ferrari/10880797/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T17:10:49+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:46:10.465665+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari en difficulté selon Hamilton dans les simulations",
+      "summaryFr": "Ferrari semble en difficulté dans les simulations, malgré une quatrième place au classement des essais libres à Yas Marina. Le duo de pilotes n'a pas réussi à égaliser les leaders, tandis que McLaren, Red Bull et Mercedes montrent un rythme plus fluide.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:46:47.159749+00:00"
+    },
+    {
+      "id": "5d2bea3609f6e573ee16",
+      "title": "Verstappen encore dérouté par ses problèmes d'équilibre chez Red Bull",
+      "url": "https://fr.motorsport.com/f1/news/verstappen-encore-deroute-problemes-equilibre-red-bull/10880783/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T16:43:58+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:46:47.159777+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hadjar décroche la pole position à Abu Dhabi, Verstappen dérouté",
+      "summaryFr": "Pour la première fois depuis Miami 2023, un coéquipier de Max Verstappen a remporté la pole position. C'est Isack Hadjar, le Français, qui a réalisé un bon classement en qualifications. Le duo de pilotes de Red Bull reste en jeu, mais Verstappen semble encore dérouté par ses problèmes d'équilibre.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:47:28.635917+00:00"
+    },
+    {
+      "id": "573bd58973932cf17ae9",
+      "title": "\"Ils se sont débarrassés du vieux\" : Hamilton tacle Marko après la pole de Hadjar",
+      "url": "https://fr.motorsport.com/f1/news/hamilton-tacle-marko-apres-pole-hadjar/10880770/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T16:29:54+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:47:28.635944+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hamilton critique Marko après la pole de Hadjar",
+      "summaryFr": "Lewis Hamilton s'est félicité de la première pole position d'Isack Hadjar avec Red Bull à Abu Dhabi, en lançant une pique contre Helmut Marko, ancien conseiller de l'écurie. Il a déclaré qu'« ils se sont débarrassés du vieux » et ont vu des changements positifs.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:48:07.866242+00:00"
+    },
+    {
+      "id": "61c0a654b483c3f85ae7",
+      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-05T16:26:08+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
+      "summaryAttemptAt": "2026-11-30T08:48:03.587806+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "5ba7456531ca73e3fd16",
+      "title": "Hadjar takes maiden F1 pole in Abu Dhabi",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqzjrg23mkm9o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-05T16:13:09+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:48:07.866270+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hadjar remporte sa première pole au Grand Prix d'Abu Dhabi",
+      "summaryFr": "Isack Hadjar réalise sa première pole position en Formule 1 lors du Grand Prix d'Abu Dhabi. Il s'impose au départ du classement avec une performance remarquable sur le circuit d'Abu Dhabi.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:48:40.943932+00:00"
+    },
+    {
+      "id": "c050185b61e1c3391974",
+      "title": "F1 2026 : le bilan des duels en qualifications après Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/face-a-face-qualifications-2026-gp-abu-dhabi/10880720/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T15:35:22+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:48:40.943965+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "F1 2026 : le bilan des duels en qualifications après Abu Dhabi",
+      "summaryFr": "Après les qualifications d'Abu Dhabi, Motorsport.com analyse les performances des deux pilotes de chaque écurie. Ce bilan se base uniquement sur les résultats des qualifications. Aucune pénalité sur la grille n'est prise en compte.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:49:17.984790+00:00"
+    },
+    {
+      "id": "67660b2bc5e4356e1dc6",
+      "title": "La grille de départ du Grand Prix d'Abu Dhabi F1 2026",
+      "url": "https://fr.motorsport.com/f1/news/grille-depart-grand-prix-abu-dhabi-2026/10880690/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T15:21:36+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:49:17.984818+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Grille de départ du Grand Prix d'Abu Dhabi 2026",
+      "summaryFr": "Isack Hadjar part en première position, suivi de Kimi Antonelli et George Russell chez Mercedes. Max Verstappen complète la grille. Aucune information sur les réglages aérodynamiques ou les pneus n'est fournie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:49:51.935071+00:00"
+    },
+    {
+      "id": "af9c56dcaaa6dacafe51",
+      "title": "Isack Hadjar s'offre sa première pole position à Abu Dhabi !",
+      "url": "https://fr.motorsport.com/f1/news/isack-hadjar-premiere-pole-position-abu-dhabi/10880710/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T15:14:03+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:49:51.935095+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Isack Hadjar prend sa première pole position à Abu Dhabi",
+      "summaryFr": "Isack Hadjar réalise sa première pole position en Formule 1, en devançant Kimi Antonelli lors des qualifications à Abu Dhabi. Il a dominé toutes les phases des qualifications, malgré une dernière tentative échouée par Antonelli en Q3.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:50:28.994214+00:00"
+    },
+    {
+      "id": "9a11ff3e620c7a587c31",
+      "title": "EL3 - Norris devance Russell, Verstappen agacé par le sous-virage",
+      "url": "https://fr.motorsport.com/f1/news/el3-gp-abu-dhabi-norris-devant-russell/10880645/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T11:40:38+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:50:28.994239+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Norris devance Russell, Verstappen agacé par le sous-virage",
+      "summaryFr": "Lando Norris a dominé un tour de qualification au Grand Prix d'Abu Dhabi, en se plaçant avec plus d'un dixième et demi d'avance sur George Russell. Max Verstappen a connu des difficultés de sous-virage, ce qui l'a placé au quatrième rang. Les séances d'essais libres ont mis en évidence une forte performance de McLaren et de Red Bull.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:51:11.202251+00:00"
+    },
+    {
+      "id": "eb5a7e2c9031276e1ed4",
+      "title": "Vasseur juge les pilotes de F2 plus durs à gérer que Hamilton et Leclerc",
+      "url": "https://fr.motorsport.com/f1/news/vasseur-jeunes-pilotes-plus-durs-gerer-que-hamilton-leclerc/10880597/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T09:08:07+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
+      "summaryAttemptAt": "2026-12-05T20:51:11.202280+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Tensions à Ferrari : Vasseur évoque les difficultés de gestion des pilotes de F2",
+      "summaryFr": "Les tensions internes à Ferrari persistent, avec un échange entre Charles Leclerc et Frédéric Vasseur en conférence de presse à Abu Dhabi. Le directeur de l'équipe mentionne les difficultés de gestion des pilotes de F2, sans préciser de détail sur les raisons. Ce sujet reste une rumeur sans fondement confirmé.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-05T20:51:52.408397+00:00"
+    },
+    {
+      "id": "29594db32f9ce0e7a1c7",
+      "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
+      "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T08:58:28+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-01T02:45:35.663303+00:00",
+      "summaryAttemptAt": "2026-12-01T02:45:36.489563+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Programme du Grand Prix d'Abu Dhabi 2026 : dates, horaires et infos",
+      "summaryFr": "Le Grand Prix d'Abu Dhabi est la 23e et dernière manche de la saison 2026 de F1, disputée sur le circuit de Yas Marina. Le décalage horaire avec Paris est de trois heures, mais le GP est semi-nocturne, avec des séances en matinée ou début de journée.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-01T02:46:23.717294+00:00"
+    },
+    {
+      "id": "a326a4afec004e56e664",
+      "title": "Pirelli annonce ses choix 2027 en espérant éviter les courses à un seul arrêt",
+      "url": "https://fr.motorsport.com/f1/news/pirelli-annonce-choix-2027-espere-limiter-courses-un-seul-arret/10880584/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-05T08:14:22+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-05T20:44:16.833654+00:00"
+    },
     {
       "id": "d892d7aa7a5b228c58f6",
       "title": "Mercedes perplexe devant son retard d'une demi-seconde à Abu Dhabi",
@@ -120,21 +427,6 @@
       "summaryAt": "2026-12-04T21:05:21.790261+00:00"
     },
     {
-      "id": "61c0a654b483c3f85ae7",
-      "title": "How to follow Abu Dhabi Grand Prix on the BBC",
-      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3x29n5dkr47o",
-      "source": "BBC Sport",
-      "language": "en",
-      "publishedAt": "2026-12-04T14:49:30+00:00",
-      "topics": [
-        "competition"
-      ],
-      "firstSeenAt": "2026-11-30T08:46:09.028827+00:00",
-      "summaryAttemptAt": "2026-11-30T08:48:03.587806+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "invalid_length"
-    },
-    {
       "id": "e04b4166712707d45de8",
       "title": "Andrew Benson Q&A: Send us your questions",
       "url": "https://www.bbc.co.uk/sport/formula1/articles/ckg3y15zje8o",
@@ -228,26 +520,6 @@
       "summaryAttemptAt": "2026-12-04T21:07:11.910202+00:00",
       "summaryAttempts": 1,
       "summaryError": "copied_passage"
-    },
-    {
-      "id": "29594db32f9ce0e7a1c7",
-      "title": "Le programme du Grand Prix d'Abu Dhabi F1 2026 : dates, horaires et infos",
-      "url": "https://fr.motorsport.com/f1/news/gp-abu-dhabi-2026-dates-horaires-infos-programme/10879449/",
-      "source": "Motorsport.com France",
-      "language": "fr",
-      "publishedAt": "2026-12-04T07:10:09+00:00",
-      "topics": [
-        "competition"
-      ],
-      "firstSeenAt": "2026-12-01T02:45:35.663303+00:00",
-      "summaryAttemptAt": "2026-12-01T02:45:36.489563+00:00",
-      "summaryAttempts": 1,
-      "titleFr": "Programme du Grand Prix d'Abu Dhabi 2026 : dates, horaires et infos",
-      "summaryFr": "Le Grand Prix d'Abu Dhabi est la 23e et dernière manche de la saison 2026 de F1, disputée sur le circuit de Yas Marina. Le décalage horaire avec Paris est de trois heures, mais le GP est semi-nocturne, avec des séances en matinée ou début de journée.",
-      "summaryMethod": "automatic-local",
-      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-      "summaryScope": "introduction",
-      "summaryAt": "2026-12-01T02:46:23.717294+00:00"
     },
     {
       "id": "2b710b5a6a9205e9248b",
@@ -16264,12 +16536,12 @@
     }
   ],
   "summaryStatus": {
-    "mode": "partial",
+    "mode": "queued",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 109,
-    "checkedAt": "2026-12-05T08:08:18.338347+00:00"
+    "created": 12,
+    "failed": 0,
+    "pending": 110,
+    "checkedAt": "2026-12-05T20:51:52.408720+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
