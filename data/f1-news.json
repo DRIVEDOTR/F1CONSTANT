@@ -1,24 +1,291 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-06T07:53:20.438274+00:00",
+  "collectedAt": "2026-12-06T20:45:16.510381+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-06T07:53:20.438274+00:00"
+      "checkedAt": "2026-12-06T20:45:16.510381+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 45,
-      "checkedAt": "2026-12-06T07:53:20.438274+00:00"
+      "count": 37,
+      "checkedAt": "2026-12-06T20:45:16.510381+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "ef26990877b903cf5aee",
+      "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm0qj9d40377o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-06T19:27:42+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:45:17.033818+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen réaffirme son leadership après une grande course",
+      "summaryFr": "Kimi Antonelli a eu une année marquée en Formule 1, mais Max Verstappen a rappelé son statut de pilote le plus performant de sa génération. Le duel a été marqué par une course intense, où Verstappen a dominé le parcours. Aucune information sur les composants ou les équipes n'est fournie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:46:01.930696+00:00"
+    },
+    {
+      "id": "5a940f7e323d5e915d64",
+      "title": "Emotional Verstappen passes Piastri for thrilling win",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cwzr5054zd7xo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-06T18:45:30+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:46:01.930720+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen éclate le suspense pour une victoire émouvante à Abu Dhabi",
+      "summaryFr": "Max Verstappen remporte le Grand Prix d'Abu Dhabi en effectuant une percée dans les dernières étapes, passant quatre voitures. Le duel entre les pilotes reste intense, mais le résultat est définitif.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:46:40.772821+00:00"
+    },
+    {
+      "id": "cdca834f5ffa8b32bd06",
+      "title": "Norris pénalisé, McLaren perd la troisième place du championnat",
+      "url": "https://fr.motorsport.com/f1/news/norris-penalise-mclaren-perd-troisieme-place-championnat-2026/10881107/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T17:54:08+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:46:40.772844+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Norris pénalisé de cinq secondes après le GP d'Abu Dhabi",
+      "summaryFr": "Lando Norris a reçu cinq secondes de pénalité pour avoir coupé la chicane des virages 6 et 7. Le pilote a estimé qu'George Russell n'avait pas laissé de place, ce qui a conduit à la pénalité. La scène s'est produite dans l'avant-dernier tour.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:47:27.480469+00:00"
+    },
+    {
+      "id": "2e79099fb0ebcd2b1a32",
+      "title": "Hadjar : \"On est passés de quelque chose de bien à quelque chose de terrible\"",
+      "url": "https://fr.motorsport.com/f1/news/hadjar-passe-bien-a-terrible-abu-dhabi/10881082/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T16:58:37+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:47:27.480492+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hadjar : \"On est passés de quelque chose de bien à quelque chose de terrible\"",
+      "summaryFr": "Isack Hadjar a obtenu sa première pole position en F1 lors du Grand Prix d'Abu Dhabi, mais a perdu la tête dès le départ contre Kimi Antonelli. Il a été doublé peu après par Max Verstappen, sans parvenir à convertir son avantage en victoire.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:48:12.766694+00:00"
+    },
+    {
+      "id": "0c90f55bf6630bfa6518",
+      "title": "Antonelli hugely impressive but who has been a revelation? - 2026 driver ratings",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6174zjyn15jo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-06T16:58:02+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:48:12.766718+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli impressionnant, mais qui a été une révélation ?",
+      "summaryFr": "Harry Benjamin, commentateur de BBC Radio 5 Live, évalue les performances des pilotes lors de la saison 2026. Il met en avant l'impact d'Antonelli, mais ne précise pas qui a été véritablement une révélation. Aucune information sur les écuries, les voitures ou la compétition.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:48:56.158238+00:00"
+    },
+    {
+      "id": "8dc354c9fda81b408538",
+      "title": "Max Verstappen ému comme rarement après sa victoire à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/max-verstappen-emu-comme-rarement-apres-victoire-abu-dhabi/10881051/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T16:07:00+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:48:56.158263+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Max Verstappen remporte son sixième GP d'Abu Dhabi après une course émouvante",
+      "summaryFr": "Max Verstappen a remporté le Grand Prix d'Abu Dhabi pour la sixième fois, en dépassant Oscar Piastri au dernier tour. L'émotion a marqué son retour aux avant-postes, comme rarement chez lui. Le tour de rentrée a été difficile pour le pilote.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:49:41.789969+00:00"
+    },
+    {
+      "id": "2a666728b7376d627d79",
+      "title": "Norris sous enquête, la troisième place de McLaren au championnat en danger",
+      "url": "https://fr.motorsport.com/f1/news/lando-norris-enquete-abu-dhabi-mclaren-troisieme-place-championnat-danger/10881019/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T15:11:02+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:49:41.789994+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "502207c108ff830695e9",
+      "title": "5 choses à retenir d'un Grand Prix d'Abu Dhabi spectaculaire",
+      "url": "https://fr.motorsport.com/f1/news/5-choses-retenir-grand-prix-abu-dhabi-2026/10881001/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T15:03:00+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:50:29.548976+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen dominant à Abu Dhabi, McLaren en émoi",
+      "summaryFr": "Max Verstappen a dominé la finale d'Abu Dhabi 2026, malgré une plainte sur la performance de son groupe propulseur. Un coup stratégique de McLaren semblait donner un avantage à l'écurie de Woking, mais le Néerlandais a finalement imposé sa supériorité. Aucune information sur les ailerons, pneus ou soufflerie n'est fournie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:51:19.178475+00:00"
+    },
+    {
+      "id": "8ec06942e8f29c308c28",
+      "title": "Tous les résultats et classements du Grand Prix d'Abu Dhabi F1 2026",
+      "url": "https://fr.motorsport.com/f1/news/grand-prix-abu-dhabi-2026-resultats-classement/10880971/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T14:51:22+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:51:19.178499+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "source_unavailable"
+    },
+    {
+      "id": "90e2ab21a66da424999f",
+      "title": "Verstappen remporte le Grand Prix d'Abu Dhabi après un final à suspense",
+      "url": "https://fr.motorsport.com/f1/news/verstappen-remporte-gp-abu-dhabi-2026-final-suspense/10880991/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T14:42:22+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:51:19.264478+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen remporte Abu Dhabi après un sprint final",
+      "summaryFr": "Max Verstappen a dépassé Oscar Piastri au 57e tour pour s'imposer au Grand Prix d'Abu Dhabi, marquant sa cinquième victoire de la saison. McLaren termine troisième du championnat constructeurs, derrière Red Bull.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:52:04.327210+00:00"
+    },
+    {
+      "id": "43de6c91bd0094bd66d1",
+      "title": "McLaren détaille le futur rôle de Lambiase et son accord avec Red Bull",
+      "url": "https://fr.motorsport.com/f1/news/mclaren-detaille-gianpiero-lambiases-futur-role-accord-red-bull/10880924/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T11:18:22+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:52:04.327233+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Lambiase à Red Bull : une rumeur sans fondement",
+      "summaryFr": "Le rôle futur de Gianpiero Lambiase est sans fondement selon les informations disponibles. Max Verstappen a déclaré qu'il allait lui manquer, mais n'a pas confirmé d'accord avec Red Bull. Aucune preuve ne soutient cette rumeur.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:52:48.347766+00:00"
+    },
+    {
+      "id": "5b11d34d6fb96a4abec8",
+      "title": "La finale du championnat à Abu Dhabi jusqu'en 2040",
+      "url": "https://fr.motorsport.com/f1/news/finale-championnat-abu-dhabi-prolongation-2040/10880910/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T10:16:07+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-06T20:52:48.347788+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Abu Dhabi accueillera la finale de la F1 jusqu'en 2040",
+      "summaryFr": "Les dirigeants de la Formule 1 et les promoteurs d'Abu Dhabi ont conclu un accord de dix ans pour prolonger la finale de la saison au circuit de Yas Marina. La manche, intégrée en 2009, devient ainsi la deuxième épreuve au Moyen-Orient et sera maintenue jusqu'en 2040.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-06T20:53:36.706861+00:00"
+    },
+    {
+      "id": "7a40d70b5d1b2486969d",
+      "title": "Zak Brown critique à son tour vivement les propriétaires de Cadillac",
+      "url": "https://fr.motorsport.com/f1/news/zak-brown-critique-vivement-proprietaires-cadillac/10880884/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T09:02:18+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00"
+    },
+    {
+      "id": "b268de44094a32a87439",
+      "title": "Verstappen aidera-t-il Hadjar à gagner ? \"Battre McLaren est la priorité\"",
+      "url": "https://fr.motorsport.com/f1/news/verstappen-aide-hadjar-battre-mclaren-priorite/10880874/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T07:57:11+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00"
+    },
     {
       "id": "881120bea04d75faf689",
       "title": "Comment Hadjar a franchi un cap : \"J'avais vraiment les crocs sur mon canapé\"",
@@ -27,8 +294,7 @@
       "language": "fr",
       "publishedAt": "2026-12-06T07:26:09+00:00",
       "topics": [
-        "pilotes",
-        "ecuries"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-06T07:53:20.438274+00:00",
       "summaryAttemptAt": "2026-12-06T07:53:21.029949+00:00",
@@ -326,8 +592,6 @@
       "language": "fr",
       "publishedAt": "2026-12-05T08:14:22+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
         "competition"
       ],
       "firstSeenAt": "2026-12-05T20:44:16.833654+00:00",
@@ -16552,10 +16816,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 2,
-    "failed": 10,
-    "pending": 109,
-    "checkedAt": "2026-12-06T07:56:13.278497+00:00"
+    "created": 10,
+    "failed": 2,
+    "pending": 113,
+    "checkedAt": "2026-12-06T20:53:36.707141+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
