@@ -1,24 +1,66 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-06T20:45:16.510381+00:00",
+  "collectedAt": "2026-12-07T08:40:45.753654+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-06T20:45:16.510381+00:00"
+      "checkedAt": "2026-12-07T08:40:45.753654+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-12-06T20:45:16.510381+00:00"
+      "checkedAt": "2026-12-07T08:40:45.753654+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "bbb0f3b216ba01b77be0",
+      "title": "Les tops et les flops d'un Grand Prix d'Abu Dhabi captivant",
+      "url": "https://fr.motorsport.com/f1/news/top-flops-grand-prix-abu-dhabi-2026-captivant/10881129/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-07T07:34:51+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-07T08:40:45.753654+00:00",
+      "summaryAttemptAt": "2026-12-07T08:40:46.296514+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Un Grand Prix d'Abu Dhabi emblématique malgré un circuit peu dynamique",
+      "summaryFr": "Le Grand Prix d'Abu Dhabi a offert une édition captivante malgré le circuit de Yas Marina, souvent perçu comme peu stratégique. La saison de 23 épreuves s'est conclue en beauté, même si les principaux honneurs étaient déjà attribués.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-07T08:41:33.531687+00:00"
+    },
+    {
+      "id": "2c6ae4eb1dd5a11a7c7f",
+      "title": "En \"désaccord\" avec les commissaires, McLaren pourrait contester la pénalité de Norris",
+      "url": "https://fr.motorsport.com/f1/news/mclaren-envisage-droit-revision-penalite-norris-abu-dhabi/10881142/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-06T21:39:00+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-07T08:40:45.753654+00:00",
+      "summaryAttemptAt": "2026-12-07T08:41:33.531712+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "McLaren en désaccord avec les commissaires sur pénalité de Norris",
+      "summaryFr": "McLaren conteste une pénalité infligée à Lando Norris après l'arrivée. Le duo de pilotes a perdu une position, malgré un podium consécutif d'Oscar Piastri. La situation reste en cours de discussion avec les commissaires.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-07T08:42:19.574325+00:00"
+    },
     {
       "id": "ef26990877b903cf5aee",
       "title": "Emotions overwhelm Verstappen as he makes major statement with one of his great drives",
@@ -47,9 +89,7 @@
       "language": "en",
       "publishedAt": "2026-12-06T18:45:30+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
       "summaryAttemptAt": "2026-12-06T20:46:01.930720+00:00",
@@ -90,8 +130,7 @@
       "language": "fr",
       "publishedAt": "2026-12-06T16:58:37+00:00",
       "topics": [
-        "pilotes",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
       "summaryAttemptAt": "2026-12-06T20:47:27.480492+00:00",
@@ -131,8 +170,7 @@
       "language": "fr",
       "publishedAt": "2026-12-06T16:07:00+00:00",
       "topics": [
-        "pilotes",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
       "summaryAttemptAt": "2026-12-06T20:48:56.158263+00:00",
@@ -168,8 +206,6 @@
       "language": "fr",
       "publishedAt": "2026-12-06T15:03:00+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
         "competition"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
@@ -205,9 +241,7 @@
       "language": "fr",
       "publishedAt": "2026-12-06T14:42:22+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
       "summaryAttemptAt": "2026-12-06T20:51:19.264478+00:00",
@@ -227,7 +261,6 @@
       "language": "fr",
       "publishedAt": "2026-12-06T11:18:22+00:00",
       "topics": [
-        "pilotes",
         "ecuries"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
@@ -248,7 +281,6 @@
       "language": "fr",
       "publishedAt": "2026-12-06T10:16:07+00:00",
       "topics": [
-        "ecuries",
         "competition"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
@@ -271,7 +303,10 @@
       "topics": [
         "ecuries"
       ],
-      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00"
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-07T08:42:19.574348+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
     },
     {
       "id": "b268de44094a32a87439",
@@ -282,9 +317,18 @@
       "publishedAt": "2026-12-06T07:57:11+00:00",
       "topics": [
         "pilotes",
-        "ecuries"
+        "ecuries",
+        "competition"
       ],
-      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00"
+      "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
+      "summaryAttemptAt": "2026-12-07T08:42:51.730684+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen pourrait aider Hadjar à remonter ?",
+      "summaryFr": "Pour la première fois depuis Miami 2023, un pilote Red Bull autre que Max Verstappen part du départ de la pole. Le Néerlandais avait dépassé Sergio Pérez au 48e tour pour s'imposer à Abu Dhabi. Cependant, remonter le peloton reste une tâche complexe.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-07T08:43:38.591287+00:00"
     },
     {
       "id": "881120bea04d75faf689",
@@ -7748,8 +7792,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-26T05:03:07.440215+00:00",
-      "summaryAttemptAt": "2026-11-25T21:55:28.069015+00:00",
-      "summaryAttempts": 10,
+      "summaryAttemptAt": "2026-12-07T08:44:36.318337+00:00",
+      "summaryAttempts": 11,
       "summaryError": "invalid_length"
     },
     {
@@ -9124,8 +9168,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-19T13:42:51.200383+00:00",
-      "summaryAttemptAt": "2026-11-25T21:55:04.461030+00:00",
-      "summaryAttempts": 14,
+      "summaryAttemptAt": "2026-12-07T08:44:07.484548+00:00",
+      "summaryAttempts": 15,
       "summaryError": "invalid_length"
     },
     {
@@ -9966,8 +10010,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-19T13:42:51.200383+00:00",
-      "summaryAttemptAt": "2026-11-25T21:55:04.423170+00:00",
-      "summaryAttempts": 14,
+      "summaryAttemptAt": "2026-12-07T08:44:07.441805+00:00",
+      "summaryAttempts": 15,
       "summaryError": "source_unavailable"
     },
     {
@@ -12063,8 +12107,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-06T00:11:57.759289+00:00",
-      "summaryAttemptAt": "2026-11-25T21:54:40.422523+00:00",
-      "summaryAttempts": 20,
+      "summaryAttemptAt": "2026-12-07T08:43:38.672067+00:00",
+      "summaryAttempts": 21,
       "summaryError": "invalid_length"
     },
     {
@@ -12583,8 +12627,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-03T16:10:52.366584+00:00",
-      "summaryAttemptAt": "2026-11-26T08:40:52.992701+00:00",
-      "summaryAttempts": 21,
+      "summaryAttemptAt": "2026-12-07T08:45:33.948421+00:00",
+      "summaryAttempts": 22,
       "summaryError": "source_unavailable"
     },
     {
@@ -12598,8 +12642,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-03T16:10:52.366584+00:00",
-      "summaryAttemptAt": "2026-11-26T08:40:53.071730+00:00",
-      "summaryAttempts": 21,
+      "summaryAttemptAt": "2026-12-07T08:45:33.991660+00:00",
+      "summaryAttempts": 22,
       "summaryError": "source_unavailable"
     },
     {
@@ -12912,8 +12956,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-01T12:45:10.444987+00:00",
-      "summaryAttemptAt": "2026-11-25T21:54:40.357208+00:00",
-      "summaryAttempts": 22,
+      "summaryAttemptAt": "2026-12-07T08:43:38.591312+00:00",
+      "summaryAttempts": 23,
       "summaryError": "source_unavailable"
     },
     {
@@ -14018,8 +14062,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-21T12:36:52.398333+00:00",
-      "summaryAttemptAt": "2026-11-26T08:40:34.408586+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-07T08:45:05.622029+00:00",
+      "summaryAttempts": 25,
       "summaryError": "invalid_length"
     },
     {
@@ -16816,10 +16860,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 10,
-    "failed": 2,
-    "pending": 113,
-    "checkedAt": "2026-12-06T20:53:36.707141+00:00"
+    "created": 3,
+    "failed": 9,
+    "pending": 112,
+    "checkedAt": "2026-12-07T08:45:34.039227+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
