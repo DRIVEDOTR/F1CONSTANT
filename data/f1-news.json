@@ -1,24 +1,207 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-07T08:40:45.753654+00:00",
+  "collectedAt": "2026-12-08T02:23:31.259056+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-07T08:40:45.753654+00:00"
+      "checkedAt": "2026-12-08T02:23:31.259056+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-12-07T08:40:45.753654+00:00"
+      "checkedAt": "2026-12-08T02:23:31.259056+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "85efe7a2ff21eedb6df7",
+      "title": "Qui sera en piste aux essais d'Abu Dhabi ?",
+      "url": "https://fr.motorsport.com/f1/news/qui-pilotes-ecuries-participe-essais-abu-dhabi-2026/10881343/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-07T17:26:46+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
+      "summaryAttemptAt": "2026-12-08T02:23:31.859949+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "c5354a75f3de3deb37fd",
+      "title": "Alonso : l'Aston Martin était \"à la limite du dangereux\" en 2026",
+      "url": "https://fr.motorsport.com/f1/news/fernando-alonso-aston-martin-limite-dangereux-2026/10881278/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-07T16:16:04+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
+      "summaryAttemptAt": "2026-12-08T02:24:18.780981+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Alonso : l'Aston Martin était \"à la limite du dangereux\" en 2026",
+      "summaryFr": "Fernando Alonso estime que le modèle AMR26 était \"à la limite du dangereux\". Le double champion du monde exprime son soulagement à l'issue d'une saison marquée par seulement sept unités inscrites en 23 Grands Prix.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T02:25:04.299546+00:00"
+    },
+    {
+      "id": "adc345aa5986aae5d550",
+      "title": "\"Je vais couper la radio\" : Ce que révèlent les échanges chez Ferrari à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/echanges-radio-ferrari-hamilton-leclerc-abu-dhabi/10881311/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-07T14:55:54+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
+      "summaryAttemptAt": "2026-12-08T02:25:04.299569+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari : les échanges radio à Abu Dhabi révèlent une stratégie sans tensions",
+      "summaryFr": "Lewis Hamilton a terminé sixième à Abu Dhabi, avec 1\"2 d'avance sur Charles Leclerc. Les deux pilotes ont affirmé que les échanges de position n'avaient rien de particulier. Les messages radio ont laissé une impression, mais aucune information précise n'a été confirmée.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T02:25:50.335438+00:00"
+    },
+    {
+      "id": "4aedf656acfd3d266cec",
+      "title": "Verstappen: \"Je ne touche plus à cette voiture, sauf peut-être pour la nettoyer\"",
+      "url": "https://fr.motorsport.com/f1/news/max-verstappen-touche-plus-voiture-2026-sauf-nettoyer/10881221/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-07T12:58:54+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
+      "summaryAttemptAt": "2026-12-08T02:25:50.335463+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen : \"Je ne touche plus à cette voiture, sauf peut-être pour la nettoyer\"",
+      "summaryFr": "Max Verstappen a déclaré ne plus toucher la voiture après le Grand Prix d'Abu Dhabi, en réponse aux critiques sur le nouveau règlement technique. La saison a commencé à Bahreïn avec des tensions entre pilotes et FIA, mais les ajustements avant Miami ont apporté une certaine stabilité.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T02:26:38.019245+00:00"
+    },
+    {
+      "id": "efaef9c0b3bb521a93fa",
+      "title": "Sainz étonné de voir des pilotes zapper les essais Pirelli à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/sainz-etonne-pilotes-zapper-essais-pirelli-abu-dhabi/10881196/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-07T12:16:19+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
+      "summaryAttemptAt": "2026-12-08T02:26:38.019268+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Sainz étonné de voir des pilotes zapper les essais Pirelli à Abu Dhabi",
+      "summaryFr": "Carlos Sainz se surprenant de constater que plusieurs pilotes du milieu de grille auraient omis les essais Pirelli prévus mardi à Abu Dhabi. Les 11 écuries de F1 devaient faire rouler deux voitures sur le circuit de Yas Marina, en parallèle d'une journée pour les jeunes pilotes.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T02:27:27.083927+00:00"
+    },
+    {
+      "id": "86535dd1b16b77a67a77",
+      "title": "Ex-team principal Krack to leave Aston Martin",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cwvg23rdemr1o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-07T11:54:05+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
+      "summaryAttemptAt": "2026-12-08T02:27:27.083951+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Mike Krack quitte Aston Martin",
+      "summaryFr": "Mike Krack, chef de l'équipe de course d'Aston Martin, quitte le constructeur après près de cinq ans de direction. Aucune information sur les raisons de son départ ni sur les futures intentions du personnel.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T02:28:02.902247+00:00"
+    },
+    {
+      "id": "87e109b9ae1abdcc65f9",
+      "title": "Mike Krack quitte Aston Martin avant un remaniement attendu",
+      "url": "https://fr.motorsport.com/f1/news/mike-krack-quitte-aston-martin-remaniement-attendu/10881246/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-07T11:31:31+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
+      "summaryAttemptAt": "2026-12-08T02:28:02.902271+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Mike Krack quitte Aston Martin avant un remaniement attendu",
+      "summaryFr": "Mike Krack quitte Aston Martin après le dernier Grand Prix de la saison 2026. Recruté début 2022 en remplacement d'Otmar Szafnauer, il a accompagné l'écurie de Lawrence Stroll en 2023, marquée par huit podiums.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T02:28:48.578591+00:00"
+    },
+    {
+      "id": "adc65342f3d8994f3b46",
+      "title": "Ferrari need 'reset' following 'anonymous' end to season",
+      "url": "https://www.bbc.co.uk/sport/formula1/videos/cwjd78rl39dro",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-07T11:13:41+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
+      "summaryAttemptAt": "2026-12-08T02:28:48.578620+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari doivent un \"reset\" après une deuxième moitié de saison \"anonyme\"",
+      "summaryFr": "Des journalistes de Chequered Flag estiment que Ferrari doivent effectuer un reset après une deuxième moitié de saison peu marquée. Le duo de pilotes n'a pas été suffisamment visible pour inciter à des changements structurels. Une réévaluation semble nécessaire pour 2027.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T02:29:30.430876+00:00"
+    },
+    {
+      "id": "b07180c3666700c66244",
+      "title": "Hamilton, Leclerc and the question that hangs over Ferrari",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c3wy0kenqk87o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-07T10:00:24+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
+      "summaryAttemptAt": "2026-12-08T02:29:30.430899+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hamilton et Leclerc : la question qui plane au Ferrari",
+      "summaryFr": "Aucun gagnant clair n'est encore apparu dans la confrontation privée entre Lewis Hamilton et Charles Leclerc au Ferrari. La possibilité d'un travail en duo pour le bien de l'équipe reste ouverte.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T02:30:07.934968+00:00"
+    },
     {
       "id": "bbb0f3b216ba01b77be0",
       "title": "Les tops et les flops d'un Grand Prix d'Abu Dhabi captivant",
@@ -48,8 +231,7 @@
       "publishedAt": "2026-12-06T21:39:00+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-07T08:40:45.753654+00:00",
       "summaryAttemptAt": "2026-12-07T08:41:33.531712+00:00",
@@ -317,8 +499,7 @@
       "publishedAt": "2026-12-06T07:57:11+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
       "summaryAttemptAt": "2026-12-07T08:42:51.730684+00:00",
@@ -4309,8 +4490,8 @@
         "voitures"
       ],
       "firstSeenAt": "2026-11-18T20:45:13.093017+00:00",
-      "summaryAttemptAt": "2026-11-26T08:40:53.197708+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-08T02:30:07.934990+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -11147,8 +11328,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-04T21:41:40.776729+00:00",
-      "summaryAttemptAt": "2026-11-26T08:40:53.286378+00:00",
-      "summaryAttempts": 19,
+      "summaryAttemptAt": "2026-12-08T02:30:08.015451+00:00",
+      "summaryAttempts": 20,
       "summaryError": "invalid_length"
     },
     {
@@ -11384,8 +11565,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-10T12:45:59.713481+00:00",
-      "summaryAttemptAt": "2026-11-26T08:41:11.054924+00:00",
-      "summaryAttempts": 18,
+      "summaryAttemptAt": "2026-12-08T02:30:36.846236+00:00",
+      "summaryAttempts": 19,
       "summaryError": "source_unavailable"
     },
     {
@@ -16860,10 +17041,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 3,
-    "failed": 9,
-    "pending": 112,
-    "checkedAt": "2026-12-07T08:45:34.039227+00:00"
+    "created": 8,
+    "failed": 4,
+    "pending": 113,
+    "checkedAt": "2026-12-08T02:30:36.963776+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
