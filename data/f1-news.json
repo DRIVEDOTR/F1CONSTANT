@@ -1,24 +1,257 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-08T02:23:31.259056+00:00",
+  "collectedAt": "2026-12-08T18:52:24.923970+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-08T02:23:31.259056+00:00"
+      "checkedAt": "2026-12-08T18:52:24.923970+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-12-08T02:23:31.259056+00:00"
+      "checkedAt": "2026-12-08T18:52:24.923970+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "423afc9b6932fb22d264",
+      "title": "La courte réponse de Marko à Hamilton après ses critiques à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/courte-reponse-helmut-marko-lewis-hamilton-abu-dhabi/10881613/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-08T17:34:35+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:52:25.489395+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hamilton et Marko sans vacances ensemble après le GP d'Abu Dhabi",
+      "summaryFr": "Lewis Hamilton et Helmut Marko ne partiront pas en vacances ensemble. Le dernier clash a eu lieu après la pole position d'Isack Hadjar. Hamilton a attribué la performance du pilote français à des \"changements positifs\".",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:53:08.886256+00:00"
+    },
+    {
+      "id": "f5db9a17201bc61c3b5e",
+      "title": "Red Bull juge évidente la pénalité de Norris à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/red-bull-juge-evidente-penalite-lando-norris-gp-abu-dhabi/10881518/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-08T15:48:24+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:53:08.886281+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull considère la pénalité de Norris comme évidente",
+      "summaryFr": "Laurent Mekies, patron de Red Bull, affirme que la pénalité de cinq secondes infligée à Lando Norris au GP d'Abu Dhabi était incontestable. Le pilote McLaren aurait coupé la chicane des virages 6 et 7 pour éviter George Russell, ce qui a été jugé une infraction.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:53:55.179874+00:00"
+    },
+    {
+      "id": "cc937abcac1ae4380f3d",
+      "title": "Hadjar domine les essais d'Abu Dhabi, des soucis moteur chez Ferrari",
+      "url": "https://fr.motorsport.com/f1/news/hadjar-domine-essais-abu-dhabi-ferrari-soucis-moteur/10881561/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-08T14:27:33+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:53:55.179898+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hadjar domine les essais d'Abu Dhabi, Ferrari confrontée à des soucis techniques",
+      "summaryFr": "Isack Hadjar a enregistré le meilleur temps des essais d'Abu Dhabi avec 1'24\"870, devant Lando Norris et Frederik Vesti. Les pilotes de Ferrari ont rencontré des problèmes techniques, notamment Dino Beganovic.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:54:41.160787+00:00"
+    },
+    {
+      "id": "ef7db3de09d33fe7aaf1",
+      "title": "F1 prospect, 16, signals change in McLaren focus",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm1j62r12e51o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-08T12:23:10+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:54:41.160809+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "McLaren orientent leur regard vers un jeune pilote de 16 ans",
+      "summaryFr": "McLaren privilégient le développement de jeunes talents et considèrent Dries van Langendonck, âgé de 16 ans, comme un candidat probable pour rejoindre leur équipe en Formule 1.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:55:19.509847+00:00"
+    },
+    {
+      "id": "bb4d02989dd110174c2d",
+      "title": "Pourquoi Lambiase s'est excusé auprès de Verstappen avant leur dernière course",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-gianpiero-lambiase-excuse-max-verstappen-avant-derniere-course/10881471/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-08T12:18:34+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:55:19.509872+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Lambiase s'est excusé auprès de Verstappen avant leur dernière course",
+      "summaryFr": "Juste après le Grand Prix d'Abu Dhabi, Max Verstappen affirme avoir gagné la première et la dernière course avec Lambiase. Il partait de la quatrième place chaque fois, malgré des difficultés sur le circuit. Une rumeur sur un excès de tension reste sans confirmation.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:56:05.098380+00:00"
+    },
+    {
+      "id": "497129fd02f16c5598f6",
+      "title": "McLaren remanie son programme junior et s'éloigne de la F2",
+      "url": "https://fr.motorsport.com/f1/news/mclaren-remanie-programme-junior-2027/10881515/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-08T12:06:45+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:56:05.098403+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "McLaren réorganise son programme junior et réduit son implication en F2",
+      "summaryFr": "McLaren annonce une refonte de son programme de jeunes pilotes pour 2027, en se concentrant sur des profils plus bas dans la filière monoplace. L'écu de Woking a longtemps attiré des jeunes talents, mais le programme se recentre désormais sur une sélection plus ciblée.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:56:51.112662+00:00"
+    },
+    {
+      "id": "372832ef4067ad1a26b9",
+      "title": "Vasseur admet que Ferrari n'a pas assez misé sur le moteur 2026",
+      "url": "https://fr.motorsport.com/f1/news/vasseur-admet-ferrari-pas-mise-assez-moteur-2026/10881456/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-08T10:04:40+00:00",
+      "topics": [
+        "ecuries",
+        "voitures",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:56:51.112685+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Vasseur admet que Ferrari n'a pas assez misé sur le moteur 2026",
+      "summaryFr": "Frédéric Vasseur reconnaît que Ferrari n'a pas suffisamment investi dans son groupe propulseur pour 2026. Ce déficit, souligné au cours de la saison, est cité comme un point de tension dans le projet de la Scuderia.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:57:37.137550+00:00"
+    },
+    {
+      "id": "6ef34ec680d2cda18508",
+      "title": "Sho Tsuboi rejoint la F2 avec le soutien de Toyota et Haas",
+      "url": "https://fr.motorsport.com/fia-f2/news/sho-tsuboi-rejoint-f2-2027/10881449/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-08T09:51:36+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:57:37.137578+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Sho Tsuboi rejoint la F2 avec Prema Racing",
+      "summaryFr": "Sho Tsuboi, pilote officiel Toyota et champion de Super Formula en 2024, rejoint la saison prochaine la Formule 2 avec Prema Racing. Son engagement est confirmé, malgré ses liens avec Haas. Aucune information sur les performances ou les équipes n'est fournie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:58:23.745962+00:00"
+    },
+    {
+      "id": "68181871b78161f88986",
+      "title": "Que cachait l'arrêt tardif de McLaren, et a-t-il vraiment coûté la victoire à Piastri ?",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-arret-tardif-mclaren-a-t-il-coute-victoire-piastri/10881338/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-08T08:35:02+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:58:23.745986+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "L'arrêt tardif de McLaren soulève des doutes sur la victoire de Piastri",
+      "summaryFr": "Oscar Piastri termine la saison 2026 avec trois podiums consécutifs, mais une rumeur persiste sur un arrêt tardif de McLaren qui aurait pu lui coûter la victoire à Abu Dhabi. La cause reste incertaine, et les effets sur la performance du duo de pilotes restent à évaluer.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:59:11.752186+00:00"
+    },
+    {
+      "id": "1e2936d2b839c4ec0a8f",
+      "title": "Could McLaren have resisted the 'Max factor'? - F1 Q&A",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c63dglvg12e5o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-08T07:37:54+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:59:11.752208+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Peut-on imaginer que McLaren aurait résisté au 'facteur Max' ?",
+      "summaryFr": "Après le Grand Prix d'Abu Dhabi, Andrew Benson répond aux questions les plus récurrentes. Une rumeur circule sur la capacité de McLaren à résister à l'impact de Max Verstappen. Aucune preuve ne confirme cette hypothèse.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T18:59:51.545978+00:00"
+    },
+    {
+      "id": "59b4654678fc5998fcd7",
+      "title": "Audi prépare un nouveau moteur pour 2028 avant de viser le titre en 2030",
+      "url": "https://fr.motorsport.com/f1/news/audi-prepare-nouveau-moteur-2028-viser-titre-2030/10881254/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-08T06:00:02+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-08T18:52:24.923970+00:00",
+      "summaryAttemptAt": "2026-12-08T18:59:51.546000+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Audi développe un nouveau groupe propulseur pour 2028, avec une ambition de titre en 2030",
+      "summaryFr": "Audi travaille sur un nouveau groupe propulseur pour la saison 2028, dans le but de remporter le titre en 2030. L'écuelle allemande, qui a débuté en Formule 1 cette année, a obtenu une huitième place au classement constructeurs avec 29 points, ce qui montre les limites de son unité de puissance actuelle.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-08T19:00:41.354670+00:00"
+    },
     {
       "id": "85efe7a2ff21eedb6df7",
       "title": "Qui sera en piste aux essais d'Abu Dhabi ?",
@@ -63,7 +296,6 @@
       "language": "fr",
       "publishedAt": "2026-12-07T14:55:54+00:00",
       "topics": [
-        "pilotes",
         "ecuries"
       ],
       "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
@@ -85,8 +317,7 @@
       "publishedAt": "2026-12-07T12:58:54+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "voitures"
       ],
       "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
       "summaryAttemptAt": "2026-12-08T02:25:50.335463+00:00",
@@ -106,9 +337,7 @@
       "language": "fr",
       "publishedAt": "2026-12-07T12:16:19+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
       "summaryAttemptAt": "2026-12-08T02:26:38.019268+00:00",
@@ -148,7 +377,6 @@
       "language": "fr",
       "publishedAt": "2026-12-07T11:31:31+00:00",
       "topics": [
-        "pilotes",
         "ecuries"
       ],
       "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
@@ -169,7 +397,8 @@
       "language": "en",
       "publishedAt": "2026-12-07T11:13:41+00:00",
       "topics": [
-        "ecuries"
+        "ecuries",
+        "voitures"
       ],
       "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
       "summaryAttemptAt": "2026-12-08T02:28:48.578620+00:00",
@@ -10078,8 +10307,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-21T12:05:08.112386+00:00",
-      "summaryAttemptAt": "2026-11-26T08:41:11.138713+00:00",
-      "summaryAttempts": 13,
+      "summaryAttemptAt": "2026-12-08T19:00:41.354693+00:00",
+      "summaryAttempts": 14,
       "summaryError": "source_unavailable"
     },
     {
@@ -17041,10 +17270,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 8,
-    "failed": 4,
+    "created": 11,
+    "failed": 1,
     "pending": 113,
-    "checkedAt": "2026-12-08T02:30:36.963776+00:00"
+    "checkedAt": "2026-12-08T19:00:41.442490+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
