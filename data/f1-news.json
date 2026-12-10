@@ -1,24 +1,97 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-09T11:45:15.416960+00:00",
+  "collectedAt": "2026-12-10T03:24:03.725941+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-09T11:45:15.416960+00:00"
+      "checkedAt": "2026-12-10T03:24:03.725941+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 38,
-      "checkedAt": "2026-12-09T11:45:15.416960+00:00"
+      "checkedAt": "2026-12-10T03:24:03.725941+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "a315d8dcf3d9f7bdbd87",
+      "title": "Pénalité de Norris : la FIA fixe une date pour étudier la demande de McLaren",
+      "url": "https://fr.motorsport.com/f1/news/fia-fixe-date-examen-contestation-mclaren-abu-dhabi/10881850/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-09T17:27:08+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
+      "summaryAttemptAt": "2026-12-10T03:24:04.281600+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "f707ed03a3f619a1d8f2",
+      "title": "Max Verstappen dévoile sa livrée pour les 24 Heures de Daytona",
+      "url": "https://fr.motorsport.com/imsa/news/max-verstappen-devoile-livree-24h-daytona-2027/10881835/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-09T16:45:53+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
+      "summaryAttemptAt": "2026-12-10T03:24:36.878820+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "156a00c6af557361d0ba",
+      "title": "Russell encouragé par sa forme de fin de saison malgré des résultats mitigés",
+      "url": "https://fr.motorsport.com/f1/news/george-russell-encourage-forme-fin-saison-2026/10881763/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-09T14:00:05+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
+      "summaryAttemptAt": "2026-12-10T03:24:58.554089+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Russell encourage par ses progrès en fin de saison malgré un écart important",
+      "summaryFr": "George Russell estime que les améliorations de ses cinq derniers Grands Prix ont été sous-estimées face au resserrement de la hiérarchie. Il termine troisième du championnat, à 148 points de Kimi Antonelli. Max Verstappen, chez Red Bull, occupe la deuxième place.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-10T03:25:29.555984+00:00"
+    },
+    {
+      "id": "7a6f19e45e4ebda89df3",
+      "title": "F1 2027 : tous les horaires des Grands Prix et des sprints",
+      "url": "https://fr.motorsport.com/f1/news/f1-2027-horaires-tous-les-grands-prix/10881764/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-09T12:42:24+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
+      "summaryAttemptAt": "2026-12-10T03:25:29.556011+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "F1 2027 : les horaires des Grands Prix et des sprints dévoilés",
+      "summaryFr": "La F1 a publié les horaires de départ de la saison 2027, marquée par le retour du Portugal et de la Turquie. Le championnat inclura pour la première fois des courses sprint. Les horaires complets sont désormais disponibles.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-10T03:25:58.222067+00:00"
+    },
     {
       "id": "09f214dab24b34b38208",
       "title": "À Abu Dhabi, Hamilton a eu la preuve qu'il peut lutter proprement avec Leclerc",
@@ -27,9 +100,7 @@
       "language": "fr",
       "publishedAt": "2026-12-09T10:41:16+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-09T11:45:15.416960+00:00",
       "summaryAttemptAt": "2026-12-09T11:45:15.948275+00:00",
@@ -49,7 +120,7 @@
       "language": "en",
       "publishedAt": "2026-12-09T07:27:48+00:00",
       "topics": [
-        "competition"
+        "voitures"
       ],
       "firstSeenAt": "2026-12-09T11:45:15.416960+00:00",
       "summaryAttemptAt": "2026-12-09T11:45:55.439387+00:00",
@@ -2786,9 +2857,9 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-27T08:51:41.604524+00:00",
-      "summaryAttemptAt": "2026-11-27T08:51:42.368941+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-10T03:25:58.222097+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "4b4922c6a653e12eb3c8",
@@ -6267,8 +6338,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-02T21:50:30.448399+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:05.113017+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-10T03:25:58.497425+00:00",
+      "summaryAttempts": 7,
       "summaryError": "invalid_length"
     },
     {
@@ -6860,8 +6931,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-06T19:35:21.812943+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:04.932097+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-10T03:25:58.370261+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -7683,8 +7754,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-02T21:50:30.448399+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:30.398429+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-10T03:26:16.463522+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -8016,8 +8087,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-02T06:30:07.990742+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:05.040059+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-10T03:25:58.449175+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -9016,8 +9087,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-28T22:43:46.215295+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:30.510640+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-10T03:26:16.690353+00:00",
+      "summaryAttempts": 9,
       "summaryError": "invalid_length"
     },
     {
@@ -9169,8 +9240,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-27T22:26:47.033876+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:56.157085+00:00",
-      "summaryAttempts": 10,
+      "summaryAttemptAt": "2026-12-10T03:26:34.485797+00:00",
+      "summaryAttempts": 11,
       "summaryError": "source_unavailable"
     },
     {
@@ -9276,8 +9347,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-27T12:29:43.721461+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:30.453025+00:00",
-      "summaryAttempts": 10,
+      "summaryAttemptAt": "2026-12-10T03:26:16.589795+00:00",
+      "summaryAttempts": 11,
       "summaryError": "source_unavailable"
     },
     {
@@ -17382,10 +17453,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 5,
-    "failed": 7,
-    "pending": 114,
-    "checkedAt": "2026-12-09T11:49:20.484157+00:00"
+    "created": 2,
+    "failed": 10,
+    "pending": 116,
+    "checkedAt": "2026-12-10T03:26:34.637271+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
