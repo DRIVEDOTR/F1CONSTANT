@@ -1,24 +1,182 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-10T03:24:03.725941+00:00",
+  "collectedAt": "2026-12-10T23:13:55.511266+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-10T03:24:03.725941+00:00"
+      "checkedAt": "2026-12-10T23:13:55.511266+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 38,
-      "checkedAt": "2026-12-10T03:24:03.725941+00:00"
+      "checkedAt": "2026-12-10T23:13:55.511266+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "eb0b3a9e6ec28f5bed3a",
+      "title": "Wheatley to become Aston Martin team principal",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6vg27eeq3vko",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-10T17:02:49+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
+      "summaryAttemptAt": "2026-12-10T23:13:56.388685+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Wheatley nommé principal de l'équipe Aston Martin",
+      "summaryFr": "Aston Martin nomme Jonathan Wheatley, ancien principal d'Audi, pour diriger ses opérations de Formule 1. Cette nomination vise à renforcer la direction de l'écurie dans la compétition.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-10T23:14:27.663211+00:00"
+    },
+    {
+      "id": "416cd1da803a55218849",
+      "title": "Jonathan Wheatley est le nouveau patron d'Aston Martin F1",
+      "url": "https://fr.motorsport.com/f1/news/jonathan-wheatley-nouveau-patron-aston-martin/10882047/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-10T16:31:34+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
+      "summaryAttemptAt": "2026-12-10T23:14:27.663235+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Jonathan Wheatley nommé directeur d'équipe d'Aston Martin",
+      "summaryFr": "Jonathan Wheatley est officiellement nommé directeur d'équipe d'Aston Martin. Cette nomination suit la sortie d'Adrian Newey de son poste de direction, qui se concentre désormais sur les aspects techniques. La rumeur avait circulé depuis longtemps dans le paddock.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-10T23:15:03.070001+00:00"
+    },
+    {
+      "id": "297e861038735474ca1f",
+      "title": "McLaren to use new footage in £7.7m appeal",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c68082p21rzdo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-10T15:45:56+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
+      "summaryAttemptAt": "2026-12-10T23:15:03.070020+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "unsupported_number"
+    },
+    {
+      "id": "31591cc9d1700a1b4469",
+      "title": "Pérez quittera la F1 en 2029 : \"C'est mon dernier contrat\"",
+      "url": "https://fr.motorsport.com/f1/news/sergio-perez-dernier-contrat-fin-cadillac-2029/10881942/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-10T14:44:24+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
+      "summaryAttemptAt": "2026-12-10T23:15:35.827579+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Pérez quittera la F1 après 2029",
+      "summaryFr": "Sergio Pérez ne restera pas en Formule 1 au-delà de son contrat actuel. Il a annoncé qu'il quittera la compétition après trois ans, en 2029. Ce départ s'inscrit dans une stratégie de fin de carrière prévue à l'issue de la saison 2029.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-10T23:16:13.681115+00:00"
+    },
+    {
+      "id": "9af46fa3e88263e771fb",
+      "title": "Le retour des V8 en Formule 1 pour 2030 est entériné",
+      "url": "https://fr.motorsport.com/f1/news/retour-moteur-v8-2030-enterine/10881991/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-10T12:10:30+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
+      "summaryAttemptAt": "2026-12-10T23:16:13.681136+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Le retour des V8 en Formule 1 entériné pour 2030",
+      "summaryFr": "Le Conseil mondial du Sport automobile de la FIA a ratifié le retour des moteurs V8 en Formule 1. Cette décision, prise après des négociations entre les parties prenantes, s'inscrit dans le cadre des accords Concorde validés jusqu'à fin 2030.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-10T23:16:51.062174+00:00"
+    },
+    {
+      "id": "d89efc3c1bfcade2eb32",
+      "title": "Vasseur trouve \"assez évident\" de savoir où Ferrari doit progresser pour 2027",
+      "url": "https://fr.motorsport.com/f1/news/vasseur-assez-evident-savoir-ou-ferrari-doit-progresser-2027/10881824/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-10T11:00:03+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
+      "summaryAttemptAt": "2026-12-10T23:16:51.062195+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Vasseur : la transition de Ferrari pour 2027 semble assez évidente",
+      "summaryFr": "Fred Vasseur estime que Ferrari peut cibler ses points faibles pour 2027, la transition étant plus simple que celle de 2026. La saison 2026 a vu une profonde refonte réglementaire, touchant le châssis et le groupe propulseur.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-10T23:17:28.964092+00:00"
+    },
+    {
+      "id": "61d5fc494f40e2244c21",
+      "title": "\"Arrête de me dire des conneries\" : les échanges radio de Piastri à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/echanges-radio-piastri-mclaren-abu-dhabi-2026/10881904/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-10T09:00:03+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
+      "summaryAttemptAt": "2026-12-10T23:17:28.964113+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Piastri en colère contre son ingénieur à Abu Dhabi",
+      "summaryFr": "Oscar Piastri, deuxième au Grand Prix d'Abu Dhabi, a eu des échanges tendus avec son ingénieur Tom Stallard. Les échanges radio montrent une tension importante, sans précision sur les causes. Le duo de pilotes n'a pas été épargné par les tensions au volant.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-10T23:18:06.316710+00:00"
+    },
+    {
+      "id": "bce80938e119e5c21870",
+      "title": "Verstappen's title? Antonelli to prove greatness? What 2026 tells us about 2027",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cw62pd721q27o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-10T06:56:12+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
+      "summaryAttemptAt": "2026-12-10T23:18:06.316736+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen en titre ? Antonelli doit prouver sa grandeur ? Ce que la saison 2026 révèle sur 2027",
+      "summaryFr": "Un correspondant de F1 analyse les enjeux de la saison 2026 pour comprendre les perspectives de 2027. Verstappen pourrait être champion, mais Antonelli doit prouver sa capacité à s'imposer. Les prévisions restent des rumeurs, pas des certitudes.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-10T23:18:42.884722+00:00"
+    },
     {
       "id": "a315d8dcf3d9f7bdbd87",
       "title": "Pénalité de Norris : la FIA fixe une date pour étudier la demande de McLaren",
@@ -58,9 +216,7 @@
       "language": "fr",
       "publishedAt": "2026-12-09T14:00:05+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
       "summaryAttemptAt": "2026-12-10T03:24:58.554089+00:00",
@@ -4421,8 +4577,8 @@
         "voitures"
       ],
       "firstSeenAt": "2026-11-20T07:32:55.033285+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:56.211793+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-10T23:18:42.884744+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -8722,8 +8878,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-30T22:31:54.659813+00:00",
-      "summaryAttemptAt": "2026-11-27T21:35:34.086828+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-10T23:18:43.017508+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -9035,8 +9191,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-29T13:23:50.833289+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:56.268095+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-10T23:18:42.945841+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -9050,8 +9206,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-29T13:23:50.833289+00:00",
-      "summaryAttemptAt": "2026-11-27T08:53:56.323609+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-10T23:18:43.001954+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -17453,10 +17609,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 2,
-    "failed": 10,
-    "pending": 116,
-    "checkedAt": "2026-12-10T03:26:34.637271+00:00"
+    "created": 7,
+    "failed": 5,
+    "pending": 117,
+    "checkedAt": "2026-12-10T23:18:43.052420+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
