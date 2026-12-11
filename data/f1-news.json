@@ -1,24 +1,109 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-10T23:13:55.511266+00:00",
+  "collectedAt": "2026-12-11T15:28:12.835992+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-10T23:13:55.511266+00:00"
+      "checkedAt": "2026-12-11T15:28:12.835992+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 38,
-      "checkedAt": "2026-12-10T23:13:55.511266+00:00"
+      "checkedAt": "2026-12-11T15:28:12.835992+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "0a9df58eb8a2611ab626",
+      "title": "Les trois facteurs qui ont privé Antonelli de la victoire à Abu Dhabi",
+      "url": "https://fr.motorsport.com/f1/news/trois-facteurs-prive-antonelli-victoire-abu-dhabi/10882207/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-11T13:00:02+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-11T15:28:12.835992+00:00",
+      "summaryAttemptAt": "2026-12-11T15:28:13.486063+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli privée de victoire à Abu Dhabi par deux arrêts aux stands",
+      "summaryFr": "Kimi Antonelli aurait pu remporter sa 11e victoire en Formule 1 à Abu Dhabi, mais deux arrêts aux stands ont compromis son avantage initial. Le pilote Mercedes n'a pas pu continuer à courir, alors que Max Verstappen a profité d'un excellent dernier relais.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-11T15:29:01.690719+00:00"
+    },
+    {
+      "id": "09705a8e27266ceade87",
+      "title": "McLaren \"mise tout\" sur le V8 Mercedes en 2030",
+      "url": "https://fr.motorsport.com/f1/news/mclaren-mise-tout-moteur-v8-mercedes-2030/10882157/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-11T09:51:54+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-11T15:28:12.835992+00:00",
+      "summaryAttemptAt": "2026-12-11T15:29:01.690745+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "McLaren confie sa fidélité au V8 Mercedes en 2030",
+      "summaryFr": "Zak Brown affirme la continuer à courir avec le moteur Mercedes en 2030, malgré l'annonce d'un départ d'au moins une écurie. Le Conseil mondial de la FIA a validé le cadre du règlement moteur 2030, confirmant le retour des V8 un an avant le calendrier prévu.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-11T15:29:50.576032+00:00"
+    },
+    {
+      "id": "552343151c2d4ec4b067",
+      "title": "Critiqué à Abu Dhabi, Hadjar résout pourtant l'équation du second baquet Red Bull",
+      "url": "https://fr.motorsport.com/f1/news/hadjar-resout-equation-second-baquet-red-bull/10881823/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-11T07:00:03+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-11T15:28:12.835992+00:00",
+      "summaryAttemptAt": "2026-12-11T15:29:50.576056+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hadjar critiqué à Abu Dhabi, mais reste dans le duo de pilotes Red Bull",
+      "summaryFr": "Une scène à Abu Dhabi a provoqué des critiques sur Isack Hadjar, qui a dû être ramené dans le cadre par le directeur. Malgré cela, il reste intégré au duo de pilotes de Red Bull. Aucune information sur l'équation du second baquet n'est confirmée.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-11T15:30:37.209677+00:00"
+    },
+    {
+      "id": "c981c9c5c4902cb991a9",
+      "title": "Pourquoi Alonso veut croire à un rebond d'Aston Martin en 2027",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-fernando-alonso-croire-rebond-aston-martin-2027/10881829/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-11T06:00:04+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-11T15:28:12.835992+00:00",
+      "summaryAttemptAt": "2026-12-11T15:30:37.209701+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Alonso hésite à croire en un rebond d'Aston Martin en 2027",
+      "summaryFr": "Fernando Alonso, après une 16e place à Abu Dhabi, n'a montré ni joie ni soulagement. Les Aston Martin ont terminé un Grand Prix que six fois cette saison, avec huit abandonnés. Un neuvième abandon est possible, mais Alonso a été classé 19e à Las Vegas.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-11T15:31:23.792204+00:00"
+    },
     {
       "id": "eb0b3a9e6ec28f5bed3a",
       "title": "Wheatley to become Aston Martin team principal",
@@ -102,7 +187,6 @@
       "language": "fr",
       "publishedAt": "2026-12-10T12:10:30+00:00",
       "topics": [
-        "ecuries",
         "competition"
       ],
       "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
@@ -143,8 +227,7 @@
       "language": "fr",
       "publishedAt": "2026-12-10T09:00:03+00:00",
       "topics": [
-        "pilotes",
-        "ecuries"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
       "summaryAttemptAt": "2026-12-10T23:17:28.964113+00:00",
@@ -164,8 +247,7 @@
       "language": "en",
       "publishedAt": "2026-12-10T06:56:12+00:00",
       "topics": [
-        "pilotes",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-10T23:13:55.511266+00:00",
       "summaryAttemptAt": "2026-12-10T23:18:06.316736+00:00",
@@ -4013,9 +4095,9 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-21T19:33:43.166567+00:00",
-      "summaryAttemptAt": "2026-11-28T08:12:30.327548+00:00",
-      "summaryAttempts": 2,
-      "summaryError": "unsupported_number"
+      "summaryAttemptAt": "2026-12-11T15:32:05.994067+00:00",
+      "summaryAttempts": 3,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "f733ba8652ab11c82054",
@@ -6509,8 +6591,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-07T22:05:59.925054+00:00",
-      "summaryAttemptAt": "2026-11-28T08:11:48.689815+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-11T15:31:24.015270+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -6544,8 +6626,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-07T22:05:59.925054+00:00",
-      "summaryAttemptAt": "2026-11-28T08:11:48.774214+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-11T15:31:24.090856+00:00",
+      "summaryAttempts": 6,
       "summaryError": "unsupported_number"
     },
     {
@@ -7599,8 +7681,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-03T19:40:29.251985+00:00",
-      "summaryAttemptAt": "2026-11-27T21:35:34.229287+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-11T15:31:23.917353+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -7634,8 +7716,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-03T19:40:29.251985+00:00",
-      "summaryAttemptAt": "2026-11-28T08:11:48.588448+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-11T15:31:23.969993+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -7732,8 +7814,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-03T19:40:29.251985+00:00",
-      "summaryAttemptAt": "2026-11-28T08:11:48.637007+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-11T15:31:23.993165+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -8913,8 +8995,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-30T22:31:54.659813+00:00",
-      "summaryAttemptAt": "2026-11-27T21:35:34.147673+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-11T15:31:23.792229+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -9841,8 +9923,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-25T11:49:49.532622+00:00",
-      "summaryAttemptAt": "2026-11-27T21:35:34.210150+00:00",
-      "summaryAttempts": 11,
+      "summaryAttemptAt": "2026-12-11T15:31:23.855274+00:00",
+      "summaryAttempts": 12,
       "summaryError": "source_unavailable"
     },
     {
@@ -17609,10 +17691,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 7,
-    "failed": 5,
+    "created": 4,
+    "failed": 8,
     "pending": 117,
-    "checkedAt": "2026-12-10T23:18:43.052420+00:00"
+    "checkedAt": "2026-12-11T15:32:06.016424+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
