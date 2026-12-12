@@ -1,24 +1,126 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-11T15:28:12.835992+00:00",
+  "collectedAt": "2026-12-12T09:48:39.714880+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-11T15:28:12.835992+00:00"
+      "checkedAt": "2026-12-12T09:48:39.714880+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 38,
-      "checkedAt": "2026-12-11T15:28:12.835992+00:00"
+      "checkedAt": "2026-12-12T09:48:39.714880+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "8adea46de881fbb636b8",
+      "title": "Pénalité de Norris à Abu Dhabi : la demande de McLaren rejetée",
+      "url": "https://fr.motorsport.com/f1/news/penalite-norris-demande-mclaren-rejetee-abu-dhabi/10882393/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-12T09:06:35+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
+      "summaryAttemptAt": "2026-12-12T09:48:40.164709+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Pénalité de Norris à Abu Dhabi : demande de McLaren rejetée",
+      "summaryFr": "McLaren a demandé l'annulation de la pénalité de cinq secondes infligée à Lando Norris lors du GP d'Abu Dhabi, mais cette demande a été rejetée. Le pilote a terminé quatrième, malgré la pénalité, et Red Bull conserve la troisième place en championnat des constructeurs.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-12T09:49:29.376306+00:00"
+    },
+    {
+      "id": "a0463801fc8b95e898ab",
+      "title": "Hamilton : Ferrari aurait remporté le titre avec un meilleur moteur",
+      "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-ferrari-aurait-remporte-titre-2026-avec-meilleur-moteur/10882097/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-12T07:25:24+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
+      "summaryAttemptAt": "2026-12-12T09:49:29.376332+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hamilton : Ferrari aurait gagné le titre avec un meilleur groupe propulseur",
+      "summaryFr": "Lewis Hamilton affirme que Ferrari aurait remporté le titre mondial cette année avec un groupe propulseur comparable à celui de Mercedes. Le succès des Flèches d'Argent est marqué par 191 points d'avance sur Ferrari, tandis que Kimi Antonelli a remporté le titre des pilotes.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-12T09:50:16.499226+00:00"
+    },
+    {
+      "id": "982cbd402b67da33e4d0",
+      "title": "Colton Herta renonce à la F1 : \"La porte est fermée\"",
+      "url": "https://fr.motorsport.com/indycar/news/colton-herta-renonce-reve-f1-porte-fermee/10882352/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-11T21:09:16+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
+      "summaryAttemptAt": "2026-12-12T09:50:16.499251+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Colton Herta abandonne la Formule 1",
+      "summaryFr": "Colton Herta quitte la Formule 1 après une saison 2026 passée en ligne de mire. Il rejoint la Chevrolet Menards n°22 de Team Penske pour les 500 Miles d'Indianapolis 2027. Il choisit de courir au lieu de rester en rôle de réserviste.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-12T09:51:04.841413+00:00"
+    },
+    {
+      "id": "18e59928332806bde590",
+      "title": "Red Bull doit corriger un sérieux problème de \"dégradation\" cet hiver",
+      "url": "https://fr.motorsport.com/f1/news/red-bull-serieux-probleme-degradation-corriger/10882096/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-11T15:35:03+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
+      "summaryAttemptAt": "2026-12-12T09:51:04.841436+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull doit corriger un sérieux problème de dégradation cet hiver",
+      "summaryFr": "Max Verstappen a déclaré que sa voiture lui semblait \"faite en papier\" après les qualifications d'Italie en septembre, pointant un problème technique de dégradation persistant. Ce défaut a affecté la performance de l'équipe tout au long de la saison, malgré le succès de Verstappen au Grand Prix d'Abu Dhabi.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-12T09:51:50.361752+00:00"
+    },
+    {
+      "id": "108beca165c42ae8c0ec",
+      "title": "FIA orders Russia to close offices in occupied Ukraine",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm4gnyn2dwxeo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-11T15:31:48+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
+      "summaryAttemptAt": "2026-12-12T09:51:50.361776+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
     {
       "id": "0a9df58eb8a2611ab626",
       "title": "Les trois facteurs qui ont privé Antonelli de la victoire à Abu Dhabi",
@@ -27,9 +129,7 @@
       "language": "fr",
       "publishedAt": "2026-12-11T13:00:02+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-11T15:28:12.835992+00:00",
       "summaryAttemptAt": "2026-12-11T15:28:13.486063+00:00",
@@ -49,8 +149,7 @@
       "language": "fr",
       "publishedAt": "2026-12-11T09:51:54+00:00",
       "topics": [
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-11T15:28:12.835992+00:00",
       "summaryAttemptAt": "2026-12-11T15:29:01.690745+00:00",
@@ -4152,8 +4251,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-21T19:33:43.166567+00:00",
-      "summaryAttemptAt": "2026-11-28T08:13:17.351473+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-12T09:52:19.134970+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -4168,8 +4267,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-21T19:33:43.166567+00:00",
-      "summaryAttemptAt": "2026-11-28T08:13:17.416887+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-12T09:52:19.228250+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -4204,8 +4303,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-21T19:33:43.166567+00:00",
-      "summaryAttemptAt": "2026-11-28T08:13:17.524489+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-12T09:52:19.246931+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -5845,8 +5944,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-12T07:27:40.901447+00:00",
-      "summaryAttemptAt": "2026-11-28T08:13:17.551869+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-12T09:52:19.325604+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -6701,8 +6800,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-07T22:05:59.925054+00:00",
-      "summaryAttemptAt": "2026-11-28T08:13:17.576325+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-12T09:52:19.381566+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -7588,8 +7687,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-04T06:45:00.593523+00:00",
-      "summaryAttemptAt": "2026-11-28T20:28:14.283115+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-12T09:52:19.492720+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -9442,8 +9541,8 @@
         "voitures"
       ],
       "firstSeenAt": "2026-10-28T13:16:29.017748+00:00",
-      "summaryAttemptAt": "2026-11-28T20:28:14.346050+00:00",
-      "summaryAttempts": 9,
+      "summaryAttemptAt": "2026-12-12T09:52:19.542754+00:00",
+      "summaryAttempts": 10,
       "summaryError": "source_unavailable"
     },
     {
@@ -17693,8 +17792,8 @@
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
     "created": 4,
     "failed": 8,
-    "pending": 117,
-    "checkedAt": "2026-12-11T15:32:06.016424+00:00"
+    "pending": 118,
+    "checkedAt": "2026-12-12T09:52:19.600741+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
