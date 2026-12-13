@@ -1,24 +1,90 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-12T09:48:39.714880+00:00",
+  "collectedAt": "2026-12-13T04:44:25.842863+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-12T09:48:39.714880+00:00"
+      "checkedAt": "2026-12-13T04:44:25.842863+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 38,
-      "checkedAt": "2026-12-12T09:48:39.714880+00:00"
+      "checkedAt": "2026-12-13T04:44:25.842863+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "3b5177a36e08581b7213",
+      "title": "Antonelli a reçu son trophée, Wolff taquine Ben Sulayem",
+      "url": "https://fr.motorsport.com/f1/news/antonelli-trophee-gala-fia-wolff-ben-sulayem/10882501/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-12T17:53:45+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-13T04:44:25.842863+00:00",
+      "summaryAttemptAt": "2026-12-13T04:44:26.360822+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Wolff offert un piston usé à Ben Sulayem avant de recevoir un trophée",
+      "summaryFr": "Toto Wolff a offert un piston usé du groupe propulseur Mercedes à Mohammed Ben Sulayem lors d'une cérémonie à Shanghai. L'objet, lié à la victoire de George Russell à Singapour, a été remis avant que Wolff ne reçoive lui-même son trophée. Une rumeur circule sur l'origine du cadeau.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-13T04:45:16.239969+00:00"
+    },
+    {
+      "id": "8ea3b03847ef67a6e494",
+      "title": "McLaren soulève deux questions après le rejet de son droit de révision",
+      "url": "https://fr.motorsport.com/f1/news/mclaren-souleve-deux-questions-rejet-demande-penalite-norris/10882484/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-12T16:47:19+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-13T04:44:25.842863+00:00",
+      "summaryAttemptAt": "2026-12-13T04:45:16.239996+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "McLaren conteste le rejet de son droit de révision",
+      "summaryFr": "McLaren a pris acte du rejet par la FIA de son droit de révision concernant la pénalité de cinq secondes infligée à Lando Norris. L'écurie soulève deux questions sur la constance des décisions des commissaires.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-13T04:46:01.133664+00:00"
+    },
+    {
+      "id": "85da08529b26141f9596",
+      "title": "FIA rejects McLaren bid to overturn Norris penalty",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/ck9d7800ej48o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-12T11:27:56+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-13T04:44:25.842863+00:00",
+      "summaryAttemptAt": "2026-12-13T04:46:01.133687+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "La FIA rejette la demande de McLaren pour annuler la pénalité de Norris",
+      "summaryFr": "La FIA a refusé la demande de McLaren d'annuler la pénalité infligée à Lando Norris lors du Grand Prix d'Abu Dhabi. Cette décision a maintenu le classement des constructeurs, avec McLaren en troisième position. Aucune modification n'a été apportée au résultat final.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-13T04:46:44.198860+00:00"
+    },
     {
       "id": "8adea46de881fbb636b8",
       "title": "Pénalité de Norris à Abu Dhabi : la demande de McLaren rejetée",
@@ -28,8 +94,7 @@
       "publishedAt": "2026-12-12T09:06:35+00:00",
       "topics": [
         "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
       "summaryAttemptAt": "2026-12-12T09:48:40.164709+00:00",
@@ -51,7 +116,7 @@
       "topics": [
         "pilotes",
         "ecuries",
-        "competition"
+        "voitures"
       ],
       "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
       "summaryAttemptAt": "2026-12-12T09:49:29.376332+00:00",
@@ -71,8 +136,6 @@
       "language": "fr",
       "publishedAt": "2026-12-11T21:09:16+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
         "competition"
       ],
       "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
@@ -93,7 +156,6 @@
       "language": "fr",
       "publishedAt": "2026-12-11T15:35:03+00:00",
       "topics": [
-        "pilotes",
         "ecuries"
       ],
       "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
@@ -2539,8 +2601,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-29T20:45:10.833111+00:00",
-      "summaryAttemptAt": "2026-11-29T20:49:04.557083+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-12-13T04:48:25.412410+00:00",
+      "summaryAttempts": 2,
       "summaryError": "source_unavailable"
     },
     {
@@ -2715,9 +2777,9 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
-      "summaryAttemptAt": "2026-11-29T07:46:18.778792+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-13T04:47:27.430705+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "daaaacb0b7d544187b27",
@@ -4159,8 +4221,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-22T07:09:56.059368+00:00",
-      "summaryAttemptAt": "2026-11-28T20:28:14.363708+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-13T04:46:44.198885+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -12612,8 +12674,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-08T23:28:33.585133+00:00",
-      "summaryAttemptAt": "2026-11-29T07:48:56.485903+00:00",
-      "summaryAttempts": 19,
+      "summaryAttemptAt": "2026-12-13T04:47:55.848768+00:00",
+      "summaryAttempts": 20,
       "summaryError": "invalid_length"
     },
     {
@@ -15151,8 +15213,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-24T18:37:29.896120+00:00",
-      "summaryAttemptAt": "2026-11-28T20:28:14.421781+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-13T04:46:44.288559+00:00",
+      "summaryAttempts": 25,
       "summaryError": "unsupported_number"
     },
     {
@@ -15287,8 +15349,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-23T18:37:25.131118+00:00",
-      "summaryAttemptAt": "2026-11-28T20:28:50.042175+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-13T04:47:27.393288+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -15362,8 +15424,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-23T18:37:25.131118+00:00",
-      "summaryAttemptAt": "2026-11-29T07:48:39.231573+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-13T04:47:27.505805+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -15661,8 +15723,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-22T12:39:18.482909+00:00",
-      "summaryAttemptAt": "2026-11-29T07:48:39.263112+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-13T04:47:27.596963+00:00",
+      "summaryAttempts": 25,
       "summaryError": "invalid_length"
     },
     {
@@ -15696,8 +15758,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-11-29T07:48:56.378708+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-13T04:47:55.719470+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -17790,10 +17852,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 4,
-    "failed": 8,
+    "created": 3,
+    "failed": 9,
     "pending": 118,
-    "checkedAt": "2026-12-12T09:52:19.600741+00:00"
+    "checkedAt": "2026-12-13T04:48:25.471546+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
