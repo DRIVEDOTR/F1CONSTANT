@@ -1,24 +1,168 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-13T21:59:57.572255+00:00",
+  "collectedAt": "2026-12-14T14:36:45.879213+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-13T21:59:57.572255+00:00"
+      "checkedAt": "2026-12-14T14:36:45.879213+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 38,
-      "checkedAt": "2026-12-13T21:59:57.572255+00:00"
+      "checkedAt": "2026-12-14T14:36:45.879213+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "7bbad0ca02e04b9ac82f",
+      "title": "Pourquoi le départ de Vasseur ne suffira pas à changer le destin de Ferrari",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-depart-vasseur-suffira-pas-changer-destin-ferrari/10882758/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-14T12:59:57+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-14T14:36:45.879213+00:00",
+      "summaryAttemptAt": "2026-12-14T14:36:46.387661+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Le départ de Vasseur ne changera pas le destin de Ferrari",
+      "summaryFr": "Frédéric Vasseur a quitté son poste de directeur d'équipe chez Ferrari. Cependant, la direction de l'écureuil ne dépend pas uniquement de son remplacement. John Elkann a souvent changé les personnes au sein de l'entreprise, mais l'essentiel du problème reste encore à définir.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-14T14:37:24.935676+00:00"
+    },
+    {
+      "id": "bec9ed7f88a3530e92d4",
+      "title": "Isack Hadjar regrette ses échanges radio tendus avec son ex-ingénieur",
+      "url": "https://fr.motorsport.com/f1/news/isack-hadjar-regrette-echanges-tendus-ex-ingenieur/10882536/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-14T12:19:50+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-14T14:36:45.879213+00:00",
+      "summaryAttemptAt": "2026-12-14T14:37:24.935701+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hadjar regrette ses échanges radio tendus avec ex-ingénieur",
+      "summaryFr": "Isack Hadjar admet avoir eu des tensions avec son ex-ingénieur au cours de sa première saison chez Red Bull. Il explique que son tempérament a parfois dominé les échanges radio. Le sujet est abordé dans un échange avec Anas Bukhash sur le podcast #ABtalks.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-14T14:38:02.518776+00:00"
+    },
+    {
+      "id": "d5bd789149bbe08051a0",
+      "title": "Vasseur a-t-il fait mieux que ses prédécesseurs chez Ferrari ?",
+      "url": "https://fr.motorsport.com/f1/news/statistiques-bilan-frederic-vasseur-ferrari/10882722/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-14T11:01:02+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-14T14:36:45.879213+00:00",
+      "summaryAttemptAt": "2026-12-14T14:38:02.518799+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Vasseur quitte Ferrari après quatre ans au poste de directeur d'équipe",
+      "summaryFr": "Frédéric Vasseur a dirigé Ferrari en Formule 1 pendant presque quatre ans, depuis le 13 décembre 2022. L'écu de la Scuderia a annoncé son départ le 14 décembre 2026. Aucune comparaison avec ses prédécesseurs n'a été faite.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-14T14:38:40.746643+00:00"
+    },
+    {
+      "id": "bca21dd5f43e443ac589",
+      "title": "Vasseur resigns as Ferrari team boss after difficult season",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c6lywezvrrn8o",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-14T10:08:56+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-14T14:36:45.879213+00:00",
+      "summaryAttemptAt": "2026-12-14T14:38:40.746664+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Vasseur démissionne en tant que chef d'équipe de Ferrari",
+      "summaryFr": "Frederic Vasseur annonce sa démission en tant que chef d'équipe de Ferrari avec effet immédiat. Aucune information sur les raisons ou les perspectives futures n'est fournie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-14T14:39:11.082698+00:00"
+    },
+    {
+      "id": "3133baacee4e449d6e66",
+      "title": "Ferrari annonce la démission de Frédéric Vasseur",
+      "url": "https://fr.motorsport.com/f1/news/ferrari-annonce-demission-frederic-vasseur/10882694/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-14T09:25:34+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-14T14:36:45.879213+00:00",
+      "summaryAttemptAt": "2026-12-14T14:39:11.082722+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari annonce la démission de Frédéric Vasseur",
+      "summaryFr": "Ferrari a annoncé l'acceptation de la démission de Frédéric Vasseur, qui a rejoint l'écureuil en 2023. Benedetto Vigna assumera intégralement ses fonctions temporairement jusqu'à la nomination d'un successeur pour la saison 2027.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-14T14:39:49.556453+00:00"
+    },
+    {
+      "id": "1b8eb5d08ec0ce27db05",
+      "title": "Connaissez-vous l'histoire du trophée de champion du monde de F1 ?",
+      "url": "https://fr.motorsport.com/f1/news/histoire-trophee-champion-du-monde-pilotes-constructeurs-f1/10882671/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-14T08:00:03+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-14T14:36:45.879213+00:00",
+      "summaryAttemptAt": "2026-12-14T14:39:49.556475+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "L'histoire du trophée de champion du monde de F1",
+      "summaryFr": "Le trophée du champion du monde de Formule 1 symbolise l'accomplissement ultime des pilotes. Il retrace les noms des champions, reliant ainsi les générations passées et présentes. C'est un lien entre le passé, le présent et l'avenir du sport.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-14T14:40:26.861473+00:00"
+    },
+    {
+      "id": "5570fc7e7b244a93c647",
+      "title": "Hamilton veut plus de puissance en 2027... mais Ferrari doit progresser partout",
+      "url": "https://fr.motorsport.com/f1/news/hamilton-veut-plus-puissance-2027-mais-ferrari-doit-progresser-partout/10882374/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-14T07:00:03+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-14T14:36:45.879213+00:00",
+      "summaryAttemptAt": "2026-12-14T14:40:26.861497+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hamilton demande plus de puissance en 2027, Ferrari doit améliorer partout",
+      "summaryFr": "Lewis Hamilton souhaite une augmentation de puissance pour la saison 2027. Ferrari, quant à elle, serait confrontée à des difficultés aérodynamiques et devrait progresser sur tous les aspects de son groupe propulseur. Une rumeur circule sur les attentes de Hamilton, mais aucune décision officielle n'a été prise.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-14T14:41:06.414271+00:00"
+    },
     {
       "id": "5b461efcec27924a6f14",
       "title": "Aston Martin ditch sponsor that supplies Israeli army",
@@ -62,6 +206,7 @@
       "language": "fr",
       "publishedAt": "2026-12-13T16:46:42+00:00",
       "topics": [
+        "pilotes",
         "ecuries"
       ],
       "firstSeenAt": "2026-12-13T21:59:57.572255+00:00",
@@ -103,9 +248,7 @@
       "language": "fr",
       "publishedAt": "2026-12-13T13:00:01+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-13T21:59:57.572255+00:00",
       "summaryAttemptAt": "2026-12-13T22:02:33.962330+00:00",
@@ -140,7 +283,8 @@
       "language": "fr",
       "publishedAt": "2026-12-13T09:45:02+00:00",
       "topics": [
-        "pilotes"
+        "pilotes",
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-13T21:59:57.572255+00:00",
       "summaryAttemptAt": "2026-12-13T22:04:08.013181+00:00",
@@ -160,8 +304,7 @@
       "language": "fr",
       "publishedAt": "2026-12-13T07:42:09+00:00",
       "topics": [
-        "pilotes",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-13T21:59:57.572255+00:00",
       "summaryAttemptAt": "2026-12-13T22:04:50.102113+00:00",
@@ -3859,8 +4002,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-01T02:49:17.141685+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-14T14:41:35.935398+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -6029,8 +6172,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-11-30T08:49:00.154233+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-14T14:41:06.414301+00:00",
+      "summaryAttempts": 5,
       "summaryError": "unsupported_number"
     },
     {
@@ -6044,8 +6187,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-11-30T08:49:23.497050+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-14T14:41:35.683511+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -6100,8 +6243,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-11-30T08:49:23.577433+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-14T14:41:35.749545+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -15922,8 +16065,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-11-30T08:49:23.677429+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-14T14:41:35.874851+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -18001,10 +18144,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 6,
-    "failed": 6,
+    "created": 7,
+    "failed": 5,
     "pending": 120,
-    "checkedAt": "2026-12-13T22:06:48.153099+00:00"
+    "checkedAt": "2026-12-14T14:41:35.973348+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
