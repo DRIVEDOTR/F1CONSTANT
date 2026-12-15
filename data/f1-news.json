@@ -1,24 +1,81 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-14T14:36:45.879213+00:00",
+  "collectedAt": "2026-12-15T14:14:01.101332+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-14T14:36:45.879213+00:00"
+      "checkedAt": "2026-12-15T14:14:01.101332+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 38,
-      "checkedAt": "2026-12-14T14:36:45.879213+00:00"
+      "count": 37,
+      "checkedAt": "2026-12-15T14:14:01.101332+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "4282001aba89ab17e189",
+      "title": "Jacques Villeneuve : Hamilton a pris le pouvoir sur Leclerc chez Ferrari",
+      "url": "https://fr.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-pris-pouvoir-charles-leclerc-ferrari/10882509/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-15T13:57:01+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-15T14:14:01.101332+00:00",
+      "summaryAttemptAt": "2026-12-15T14:14:01.865189+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "55f765e0de9be7a0f613",
+      "title": "Wolff : c'est en 2018 que j'ai commencé à croire que Kimi Antonelli pouvait devenir champion du monde",
+      "url": "https://fr.motorsport.com/f1/news/toto-wolff-2018-commence-croire-kimi-antonelli-champion-monde/10882950/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-15T12:45:39+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-15T14:14:01.101332+00:00",
+      "summaryAttemptAt": "2026-12-15T14:14:48.286055+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Wolff : en 2018, j'ai cru que Kimi Antonelli pourrait devenir champion du monde",
+      "summaryFr": "Toto Wolff affirme avoir cru en 2018 que Kimi Antonelli, alors pilote de karting âgé de 11 ans, pourrait devenir champion du monde de Formule 1. Recruté par Mercedes un an plus tard, Antonelli a ensuite prouvé son potentiel en remportant des titres.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-15T14:15:36.272612+00:00"
+    },
+    {
+      "id": "dd60fec4cae2a0d00910",
+      "title": "Qui pour remplacer Vasseur à la tête de Ferrari ?",
+      "url": "https://fr.motorsport.com/f1/news/qui-pour-remplacer-vasseur-chez-ferrari-candidats/10882777/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-14T16:15:46+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-15T14:14:01.101332+00:00",
+      "summaryAttemptAt": "2026-12-15T14:15:36.272636+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari cherche son nouveau directeur d'écurie après la démission de Vasseur",
+      "summaryFr": "Ferrari cherche un nouveau directeur d'écurie après la démission de Frédéric Vasseur. Benedetto Vigna assurera l'intérim jusqu'à la nomination d'un nouveau dirigeant. L'écurie envisage des candidats internes ou externes.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-15T14:16:19.830766+00:00"
+    },
     {
       "id": "7bbad0ca02e04b9ac82f",
       "title": "Pourquoi le départ de Vasseur ne suffira pas à changer le destin de Ferrari",
@@ -107,7 +164,6 @@
       "language": "fr",
       "publishedAt": "2026-12-14T09:25:34+00:00",
       "topics": [
-        "pilotes",
         "ecuries"
       ],
       "firstSeenAt": "2026-12-14T14:36:45.879213+00:00",
@@ -128,8 +184,6 @@
       "language": "fr",
       "publishedAt": "2026-12-14T08:00:03+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
         "competition"
       ],
       "firstSeenAt": "2026-12-14T14:36:45.879213+00:00",
@@ -2593,8 +2647,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-02T03:11:13.822906+00:00",
-      "summaryAttemptAt": "2026-12-02T03:13:28.342337+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-12-15T14:16:20.534537+00:00",
+      "summaryAttempts": 2,
       "summaryError": "invalid_length"
     },
     {
@@ -4038,8 +4092,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-01T02:49:17.233943+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-15T14:16:19.830791+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -4053,8 +4107,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-01T02:49:17.354457+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-15T14:16:19.974983+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -5741,8 +5795,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-16T22:23:43.815359+00:00",
-      "summaryAttemptAt": "2026-12-02T03:13:53.864052+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-15T14:16:49.044008+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -6954,8 +7008,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-08T13:44:59.085711+00:00",
-      "summaryAttemptAt": "2026-12-01T02:49:17.438769+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-15T14:16:20.068861+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -7884,8 +7938,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-05T07:04:29.585428+00:00",
-      "summaryAttemptAt": "2026-12-02T03:13:53.801856+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-15T14:16:48.910614+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -16080,8 +16134,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-12-01T02:49:17.535516+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-15T14:16:20.182780+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -16096,8 +16150,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-21T12:36:52.398333+00:00",
-      "summaryAttemptAt": "2026-12-01T02:49:17.673905+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-15T14:16:20.290953+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -16112,8 +16166,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-21T12:36:52.398333+00:00",
-      "summaryAttemptAt": "2026-12-01T02:49:17.721072+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-15T14:16:20.405827+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -18144,10 +18198,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 7,
-    "failed": 5,
-    "pending": 120,
-    "checkedAt": "2026-12-14T14:41:35.973348+00:00"
+    "created": 2,
+    "failed": 10,
+    "pending": 121,
+    "checkedAt": "2026-12-15T14:16:49.158266+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
