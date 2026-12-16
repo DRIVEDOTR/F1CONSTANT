@@ -1,24 +1,157 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-15T14:14:01.101332+00:00",
+  "collectedAt": "2026-12-16T08:44:39.146938+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-15T14:14:01.101332+00:00"
+      "checkedAt": "2026-12-16T08:44:39.146938+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-12-15T14:14:01.101332+00:00"
+      "checkedAt": "2026-12-16T08:44:39.146938+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "41ed6bafd16c7524eb06",
+      "title": "Le remaniement de Cadillac se poursuit avec les départs de Marc Hynes et Pat Symonds",
+      "url": "https://fr.motorsport.com/f1/news/remaniement-cadillac-poursuit-departs-marc-hynes-pat-symonds/10883120/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-16T08:30:30+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-16T08:44:39.146938+00:00",
+      "summaryAttemptAt": "2026-12-16T08:44:39.690322+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "a36a21b0b26420850b0b",
+      "title": "Pourquoi le retour de la F1 en Afrique est encore loin de se concrétiser",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-retour-f1-afrique-encore-loin-concretiser/10882508/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-16T08:00:19+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-16T08:44:39.146938+00:00",
+      "summaryAttemptAt": "2026-12-16T08:45:06.854861+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Le retour de la F1 en Afrique reste une rumeur",
+      "summaryFr": "La F1 n'a pas organisé de course en Afrique depuis 33 ans. Malgré une expansion mondiale, la présence sur le continent reste absente. Aucune décision officielle n'a été prise pour concrétiser un retour.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T08:45:42.844110+00:00"
+    },
+    {
+      "id": "078e782ec6bc0beb8097",
+      "title": "Williams choisit le 50e anniversaire de l'équipe pour lancer sa saison 2027",
+      "url": "https://fr.motorsport.com/f1/news/williams-choisit-50e-anniversaire-equipe-lancer-saison-2027/10883039/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-15T18:03:38+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-16T08:44:39.146938+00:00",
+      "summaryAttemptAt": "2026-12-16T08:45:42.844135+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Williams annonce sa livrée 2027 pour le 50e anniversaire",
+      "summaryFr": "Williams dévoilera sa livrée pour la saison 2027 le 8 février à Londres, en hommage au 50e anniversaire de l'équipe. Une expérience immersive sera proposée aux fans du 11 au 28 février à Waterloo.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T08:46:20.367163+00:00"
+    },
+    {
+      "id": "2c5c253a421aa7abf358",
+      "title": "McLaren révèle la date de prise de fonction de Gianpiero Lambiase",
+      "url": "https://fr.motorsport.com/f1/news/mclaren-revele-date-prise-fonction-gianpiero-lambiase/10883040/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-15T17:50:13+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-16T08:44:39.146938+00:00",
+      "summaryAttemptAt": "2026-12-16T08:46:20.367184+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "57a06986a41e7d288289",
+      "title": "Verstappen race engineer Lambiase to join McLaren in July",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq0l3dnrw3ngo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-15T17:35:05+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-16T08:44:39.146938+00:00",
+      "summaryAttemptAt": "2026-12-16T08:46:58.941294+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Lambiase, ancien ingénieur de Verstappen, rejoint McLaren en juillet",
+      "summaryFr": "McLaren a conclu un accord avec Red Bull pour embaucher Gianpiero Lambiase, ancien ingénieur de course de Max Verstappen, comme directeur de course à partir du 1er juillet prochain.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T08:47:32.496393+00:00"
+    },
+    {
+      "id": "c65e1aa79b6fe4a1f8d5",
+      "title": "Hamilton réagit au départ de Vasseur de la direction de Ferrari",
+      "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-reagit-depart-fred-vasseur-direction-ferrari/10882988/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-15T14:44:45+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-16T08:44:39.146938+00:00",
+      "summaryAttemptAt": "2026-12-16T08:47:32.496416+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hamilton remercie Vasseur après sa démission chez Ferrari",
+      "summaryFr": "Lewis Hamilton a exprimé sa reconnaissance envers Fred Vasseur, qui a joué un rôle clé dans son arrivée et son ascension dans les formules de promotion. Le pilote a souligné le soutien de Vasseur lors de son passage chez McLaren et ses victoires en F3 Euro Series.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T08:48:09.911275+00:00"
+    },
+    {
+      "id": "6a1bcdc44e536c32abbb",
+      "title": "Comment Rafael Nadal a aidé Hadjar à comprendre son état d'esprit en F1",
+      "url": "https://fr.motorsport.com/f1/news/comment-rafael-nadal-aide-hadjar-comprendre-etat-esprit-f1/10882811/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-15T14:26:23+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-16T08:44:39.146938+00:00",
+      "summaryAttemptAt": "2026-12-16T08:48:09.911317+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Un champion de tennis aide Hadjar à comprendre son état d'esprit en F1",
+      "summaryFr": "Isack Hadjar attribue à Rafael Nadal l'aidé à exprimer son état d'esprit en Formule 1. Le Français souligne l'impact d'un champion de tennis sur sa compréhension de ses propres motivations. Aucune relation officielle n'est établie entre les deux.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T08:48:48.552925+00:00"
+    },
     {
       "id": "4282001aba89ab17e189",
       "title": "Jacques Villeneuve : Hamilton a pris le pouvoir sur Leclerc chez Ferrari",
@@ -43,8 +176,7 @@
       "language": "fr",
       "publishedAt": "2026-12-15T12:45:39+00:00",
       "topics": [
-        "pilotes",
-        "ecuries"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-15T14:14:01.101332+00:00",
       "summaryAttemptAt": "2026-12-15T14:14:48.286055+00:00",
@@ -4787,8 +4919,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-16T22:23:43.815359+00:00",
-      "summaryAttemptAt": "2026-12-02T03:13:53.917107+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-16T08:48:48.552954+00:00",
+      "summaryAttempts": 4,
       "summaryError": "invalid_length"
     },
     {
@@ -6790,8 +6922,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-08T22:18:30.396013+00:00",
-      "summaryAttemptAt": "2026-12-02T03:14:19.130815+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-16T08:49:12.135117+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -14389,8 +14521,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-28T06:45:17.976817+00:00",
-      "summaryAttemptAt": "2026-12-02T03:14:19.217641+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-16T08:49:12.208897+00:00",
+      "summaryAttempts": 25,
       "summaryError": "invalid_length"
     },
     {
@@ -16181,8 +16313,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-21T06:42:22.401303+00:00",
-      "summaryAttemptAt": "2026-12-02T03:14:19.038512+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-16T08:49:12.052976+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -16196,8 +16328,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-20T12:37:40.629709+00:00",
-      "summaryAttemptAt": "2026-12-02T03:14:19.167716+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-16T08:49:12.169501+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -18198,10 +18330,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 2,
-    "failed": 10,
-    "pending": 121,
-    "checkedAt": "2026-12-15T14:16:49.158266+00:00"
+    "created": 5,
+    "failed": 7,
+    "pending": 123,
+    "checkedAt": "2026-12-16T08:49:35.721491+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
