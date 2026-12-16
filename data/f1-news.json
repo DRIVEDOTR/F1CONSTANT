@@ -1,24 +1,143 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-16T08:44:39.146938+00:00",
+  "collectedAt": "2026-12-16T21:16:28.204618+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-16T08:44:39.146938+00:00"
+      "checkedAt": "2026-12-16T21:16:28.204618+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-12-16T08:44:39.146938+00:00"
+      "checkedAt": "2026-12-16T21:16:28.204618+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "c5e07754e9cdcd952d90",
+      "title": "Le PDG de Ferrari explique le départ de Fred Vasseur",
+      "url": "https://fr.motorsport.com/f1/news/ferrari-pdg-explique-depart-fred-vasseur/10883333/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-16T17:34:19+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-16T21:16:28.204618+00:00",
+      "summaryAttemptAt": "2026-12-16T21:16:28.859628+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Démission de Fred Vasseur surprend Ferrari",
+      "summaryFr": "Fred Vasseur a quitté son poste de directeur de l'équipe de Formule 1 de Ferrari, après une démission annoncée lundi. Ce départ a interrompu le programme prévu pour mercredi, incluant le déjeuner de Noël avec les médias. L'écurie n'a pas précisé les raisons de ce changement.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T21:17:15.902442+00:00"
+    },
+    {
+      "id": "603c6d4099df97fe5959",
+      "title": "Ce que Ferrari attend de son prochain directeur d'équipe : \"Nous avons besoin de leadership, pas de grands noms\"",
+      "url": "https://fr.motorsport.com/f1/news/ferrari-attend-prochain-directeur-equipe/10883326/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-16T17:12:49+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-16T21:16:28.204618+00:00",
+      "summaryAttemptAt": "2026-12-16T21:17:15.902471+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari cherche un directeur d'équipe avec du leadership, pas des grands noms",
+      "summaryFr": "Benedetto Vigna, actuellement patron par intérim de Ferrari F1, a remercié Fred Vasseur avant de répondre aux questions sur son rôle. Il a souligné l'importance du leadership au sein de l'écurie, plutôt que de recruter des figures connues.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T21:18:01.143607+00:00"
+    },
+    {
+      "id": "9a06e197e026423f638f",
+      "title": "Ferrari dévoile le nom et la date de présentation de sa F1 2027",
+      "url": "https://fr.motorsport.com/f1/news/ferrari-devoile-nom-date-presentation-f1-2027/10883319/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-16T17:01:32+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-16T21:16:28.204618+00:00",
+      "summaryAttemptAt": "2026-12-16T21:18:01.143636+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari dévoile le nom et la date de présentation de sa F1 2027",
+      "summaryFr": "Ferrari a nommé sa monoplace de 2027 SF-27 et prévoit sa présentation le 17 février à Maranello. Le nom et la date ont été révélés par le PDG Benedetto Vigna lors d'un déjeuner de Noël avec des médias.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T21:18:47.930366+00:00"
+    },
+    {
+      "id": "f9409e24fcd1bd0deff0",
+      "title": "Hamilton se sent \"deux ans et demi plus jeune\" dans sa quête d'un titre",
+      "url": "https://fr.motorsport.com/f1/news/lewis-hamilton-se-sent-deux-ans-et-demi-plus-jeune-quete-titre/10882577/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-16T16:35:37+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-16T21:16:28.204618+00:00",
+      "summaryAttemptAt": "2026-12-16T21:18:47.930403+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "unsupported_number"
+    },
+    {
+      "id": "e209fe336b945c2987e4",
+      "title": "Pourquoi le déficit de Ferrari en F1 ne se résume pas à la puissance",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-deficit-ferrari-resume-pas-puissance/10883160/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-16T13:08:42+00:00",
+      "topics": [
+        "ecuries",
+        "competition",
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-16T21:16:28.204618+00:00",
+      "summaryAttemptAt": "2026-12-16T21:19:31.388153+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Le déficit de Ferrari en F1 ne tient pas qu'à la puissance du groupe propulseur",
+      "summaryFr": "Lewis Hamilton affirme que Ferrari aurait pu remporter le titre mondial en 2026 avec un groupe propulseur plus performant. Lando Norris a également suggéré que la Scuderia pourrait \"ridiculiser\" ses rivaux avec un moteur plus compétitif. La réalité est toutefois nettement plus complexe.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T21:20:18.700406+00:00"
+    },
+    {
+      "id": "41223af5636b4eb32fe3",
+      "title": "Wolff : 2027 devrait être \"beaucoup plus facile\" pour Russell maintenant qu'Antonelli est champion",
+      "url": "https://fr.motorsport.com/f1/news/toto-wolff-f1-2027-devrait-beaucoup-plus-facile-george-russell-maintenant-kimi-antonelli-champion/10883134/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-16T10:21:31+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-16T21:16:28.204618+00:00",
+      "summaryAttemptAt": "2026-12-16T21:20:18.700433+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Wolff : 2027 devrait être \"beaucoup plus facile\" pour Russell après la victoire d'Antonelli",
+      "summaryFr": "Toto Wolff affirme que la saison 2027 devrait être plus facile pour George Russell, désormais que Kimi Antonelli, âgé de 20 ans, est champion. Le patron de Mercedes souligne ce changement de contexte sans préciser les raisons.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-16T21:21:05.340718+00:00"
+    },
     {
       "id": "41ed6bafd16c7524eb06",
       "title": "Le remaniement de Cadillac se poursuit avec les départs de Marc Hynes et Pat Symonds",
@@ -97,8 +216,9 @@
       "language": "en",
       "publishedAt": "2026-12-15T17:35:05+00:00",
       "topics": [
+        "pilotes",
         "ecuries",
-        "pilotes"
+        "voitures"
       ],
       "firstSeenAt": "2026-12-16T08:44:39.146938+00:00",
       "summaryAttemptAt": "2026-12-16T08:46:58.941294+00:00",
@@ -139,8 +259,7 @@
       "language": "fr",
       "publishedAt": "2026-12-15T14:26:23+00:00",
       "topics": [
-        "pilotes",
-        "ecuries"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-16T08:44:39.146938+00:00",
       "summaryAttemptAt": "2026-12-16T08:48:09.911317+00:00",
@@ -2385,9 +2504,9 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
-      "summaryAttemptAt": "2026-12-04T08:07:13.138801+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-16T21:22:02.756598+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "e4bc04b088bcb2472cba",
@@ -5722,8 +5841,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
-      "summaryAttemptAt": "2026-12-03T08:00:12.874165+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-12-16T21:21:05.407304+00:00",
+      "summaryAttempts": 2,
       "summaryError": "invalid_length"
     },
     {
@@ -6302,8 +6421,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-12-03T07:55:44.836478+00:00",
-      "summaryAttemptAt": "2026-12-03T08:00:36.695376+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-12-16T21:21:34.171863+00:00",
+      "summaryAttempts": 2,
       "summaryError": "invalid_length"
     },
     {
@@ -9441,8 +9560,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-31T21:45:47.958537+00:00",
-      "summaryAttemptAt": "2026-12-03T08:01:33.765836+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-16T21:22:02.698045+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -14536,8 +14655,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-30T18:41:19.518325+00:00",
-      "summaryAttemptAt": "2026-12-03T08:01:33.748131+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-12-16T21:22:02.649586+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -14653,8 +14772,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-30T12:47:09.437001+00:00",
-      "summaryAttemptAt": "2026-12-02T03:14:44.472022+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-12-16T21:21:05.340744+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -18332,8 +18451,8 @@
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
     "created": 5,
     "failed": 7,
-    "pending": 123,
-    "checkedAt": "2026-12-16T08:49:35.721491+00:00"
+    "pending": 124,
+    "checkedAt": "2026-12-16T21:22:02.838851+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
