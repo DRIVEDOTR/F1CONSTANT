@@ -1,43 +1,186 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-17T06:15:12.482455+00:00",
+  "collectedAt": "2026-12-17T13:33:18.467921+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-17T06:15:12.482455+00:00"
+      "checkedAt": "2026-12-17T13:33:18.467921+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-12-17T06:15:12.482455+00:00"
+      "checkedAt": "2026-12-17T13:33:18.467921+00:00"
     }
   ],
   "articles": [
     {
+      "id": "ed96c6426cc1f578b570",
+      "title": "La saison 2027 d'Audi sera-t-elle vraiment sacrifiée ?",
+      "url": "https://fr.motorsport.com/f1/news/audi-saison-2027-sera-t-elle-sacrifiee/10883469/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-17T12:50:01+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-17T13:33:18.467921+00:00",
+      "summaryAttemptAt": "2026-12-17T13:33:18.877111+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Les débuts d'Audi en Formule 1 en 2026 marqués par un retard important",
+      "summaryFr": "Audi a débuté sa participation en Formule 1 en 2026 avec un retard de plus de 4 % sur Red Bull selon le classement ADUO. Le constructeur allemand a connu des difficultés dès les premières courses.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-17T13:34:00.007529+00:00"
+    },
+    {
+      "id": "092682e028f386596491",
+      "title": "L'étrange Noël de la Scuderia Ferrari, sans Frédéric Vasseur",
+      "url": "https://fr.motorsport.com/f1/news/etrange-noel-scuderia-ferrari-sans-frederic-vasseur/10883431/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-17T12:33:53+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-17T13:33:18.467921+00:00",
+      "summaryAttemptAt": "2026-12-17T13:34:00.007560+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari annule le déjeuner de Noël sans Frédéric Vasseur",
+      "summaryFr": "Ferrari a annoncé lundi matin que Frédéric Vasseur avait quitté l'équipe pour des raisons personnelles. Le traditionnel déjeuner de Noël à Maranello a donc été annulé. Aucune information sur les raisons précises n'a été fournie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-17T13:34:42.445271+00:00"
+    },
+    {
+      "id": "28bb90d3d7be1f493c87",
+      "title": "Ferrari want 'confident humility' from new team boss",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cq1433epmm2zo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-17T11:55:07+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-17T13:33:18.467921+00:00",
+      "summaryAttemptAt": "2026-12-17T13:34:42.445304+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari souhaitent 'humilité confiante' du nouveau chef d'équipe",
+      "summaryFr": "Le chef de la direction de Ferrari, Benedetto Vigna, précise les qualités attendues du futur chef d'équipe. Il insiste sur l'importance d'une humilité confiante dans le leadership. Aucune information sur les pilotes, écuries ou compétition n'est fournie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-17T13:35:19.375809+00:00"
+    },
+    {
+      "id": "535eb06ea786203e1af2",
+      "title": "Norris : Mercedes restera l'équipe à battre en 2027",
+      "url": "https://fr.motorsport.com/f1/news/lando-norris-mercedes-restera-equipe-a-battre-2027/10883397/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-17T11:41:41+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-17T13:33:18.467921+00:00",
+      "summaryAttemptAt": "2026-12-17T13:35:19.375838+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Norris : Mercedes en forme pour 2027, mais McLaren reste une menace",
+      "summaryFr": "Lando Norris affirme que Mercedes sera difficile à battre en 2027, tout en exprimant une grande confiance dans la capacité de McLaren à se battre avec l'écurie d'usine. Il note que Mercedes a dominé les premières manches, mais ne nie pas la compétitivité du duo de pilotes de McLaren.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-17T13:36:02.497893+00:00"
+    },
+    {
+      "id": "4e574721fad8abce8e89",
+      "title": "Vasseur était impuissant face aux tensions Hamilton-Leclerc selon Villeneuve",
+      "url": "https://fr.motorsport.com/f1/news/vasseur-impuissant-tensions-hamilton-leclerc-chez-ferrari-selon-villeneuve/10883391/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-17T10:00:03+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-17T13:33:18.467921+00:00",
+      "summaryAttemptAt": "2026-12-17T13:36:02.497922+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Villeneuve pointe Hamilton et Leclerc comme cause des difficultés de Ferrari",
+      "summaryFr": "Jacques Villeneuve accuse Lewis Hamilton et Charles Leclerc de avoir aggravé les difficultés de Ferrari en 2026. Il ne nomme pas Frédéric Vasseur comme seul responsable, affirmant que les tensions entre les deux pilotes sont au cœur des problèmes. La démission de Vasseur est présentée comme une décision personnelle.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-17T13:36:46.248960+00:00"
+    },
+    {
+      "id": "f2fec2b4a97b616fabd8",
+      "title": "Wolff n'aime pas les consignes d'équipe : \"Ça jette une ombre sur un titre\"",
+      "url": "https://fr.motorsport.com/f1/news/toto-wolff-aime-pas-consignes-equipe-jette-ombre-titre/10883214/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-17T08:00:05+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-17T13:33:18.467921+00:00",
+      "summaryAttemptAt": "2026-12-17T13:36:46.248986+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Wolff condamne les tensions d'équipe : \"Ça jette une ombre sur un titre\"",
+      "summaryFr": "Toto Wolff a interrompu les tensions entre George Russell et Kimi Antonelli après les premiers tours du Grand Prix du Qatar. Le directeur de Mercedes a déclaré que la situation « suffit », malgré le fait que les deux pilotes occupent la première ligne.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-17T13:37:27.699144+00:00"
+    },
+    {
+      "id": "ce0f2beb6ca17e862d21",
+      "title": "Les actionnaires de Cadillac F1 écartés d'une enquête pénale aux États-Unis",
+      "url": "https://fr.motorsport.com/f1/news/actionnaires-cadillac-fin-enquete-penale-etats-unis/10883330/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-17T07:15:33+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-17T13:33:18.467921+00:00",
+      "summaryAttemptAt": "2026-12-17T13:37:27.699172+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
       "id": "c5e07754e9cdcd952d90",
-      "title": "Le PDG de Ferrari explique le départ de Fred Vasseur",
+      "title": "Le PDG de Ferrari explique le départ de Frédéric Vasseur",
       "url": "https://fr.motorsport.com/f1/news/ferrari-pdg-explique-depart-fred-vasseur/10883333/",
       "source": "Motorsport.com France",
       "language": "fr",
       "publishedAt": "2026-12-16T17:34:19+00:00",
       "topics": [
+        "pilotes",
         "ecuries"
       ],
       "firstSeenAt": "2026-12-16T21:16:28.204618+00:00",
-      "summaryAttemptAt": "2026-12-16T21:16:28.859628+00:00",
+      "summaryAttemptAt": "2026-12-17T13:37:55.143328+00:00",
       "summaryAttempts": 1,
-      "titleFr": "Démission de Fred Vasseur surprend Ferrari",
-      "summaryFr": "Fred Vasseur a quitté son poste de directeur de l'équipe de Formule 1 de Ferrari, après une démission annoncée lundi. Ce départ a interrompu le programme prévu pour mercredi, incluant le déjeuner de Noël avec les médias. L'écurie n'a pas précisé les raisons de ce changement.",
+      "titleFr": "Démission de Frédéric Vasseur à Ferrari",
+      "summaryFr": "Frédéric Vasseur a quitté Ferrari lundi, malgré son rôle habituel de directeur de l'équipe de Formule 1. Son départ a interrompu le programme de déjeuner de Noël prévu mercredi. L'écurie n'a pas précisé les raisons de cette démission.",
       "summaryMethod": "automatic-local",
       "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
       "summaryScope": "introduction",
-      "summaryAt": "2026-12-16T21:17:15.902442+00:00"
+      "summaryAt": "2026-12-17T13:38:35.694362+00:00"
     },
     {
       "id": "603c6d4099df97fe5959",
@@ -269,7 +412,7 @@
     },
     {
       "id": "4282001aba89ab17e189",
-      "title": "Jacques Villeneuve : Hamilton a pris le pouvoir sur Leclerc chez Ferrari",
+      "title": "Villeneuve : Hamilton a pris le pouvoir sur Leclerc chez Ferrari",
       "url": "https://fr.motorsport.com/f1/news/jacques-villeneuve-lewis-hamilton-pris-pouvoir-charles-leclerc-ferrari/10882509/",
       "source": "Motorsport.com France",
       "language": "fr",
@@ -279,7 +422,7 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-15T14:14:01.101332+00:00",
-      "summaryAttemptAt": "2026-12-15T14:14:01.865189+00:00",
+      "summaryAttemptAt": "2026-12-17T13:38:35.694392+00:00",
       "summaryAttempts": 1,
       "summaryError": "copied_passage"
     },
@@ -11218,8 +11361,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-22T17:23:07.301680+00:00",
-      "summaryAttemptAt": "2026-12-05T08:08:18.227485+00:00",
-      "summaryAttempts": 13,
+      "summaryAttemptAt": "2026-12-17T13:39:18.891941+00:00",
+      "summaryAttempts": 14,
       "summaryError": "source_unavailable"
     },
     {
@@ -11331,8 +11474,8 @@
         "voitures"
       ],
       "firstSeenAt": "2026-10-22T12:08:49.915792+00:00",
-      "summaryAttemptAt": "2026-12-05T08:08:18.134358+00:00",
-      "summaryAttempts": 13,
+      "summaryAttemptAt": "2026-12-17T13:39:18.867337+00:00",
+      "summaryAttempts": 14,
       "summaryError": "source_unavailable"
     },
     {
@@ -11386,8 +11529,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-21T17:25:22.009933+00:00",
-      "summaryAttemptAt": "2026-12-05T08:08:18.110833+00:00",
-      "summaryAttempts": 13,
+      "summaryAttemptAt": "2026-12-17T13:39:18.812487+00:00",
+      "summaryAttempts": 14,
       "summaryError": "source_unavailable"
     },
     {
@@ -18445,10 +18588,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 124,
-    "checkedAt": "2026-12-17T06:15:36.490553+00:00"
+    "created": 7,
+    "failed": 5,
+    "pending": 125,
+    "checkedAt": "2026-12-17T13:39:18.963275+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
