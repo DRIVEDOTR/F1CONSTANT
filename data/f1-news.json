@@ -1,24 +1,145 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-18T05:40:37.882743+00:00",
+  "collectedAt": "2026-12-18T13:06:19.849042+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-18T05:40:37.882743+00:00"
+      "checkedAt": "2026-12-18T13:06:19.849042+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-12-18T05:40:37.882743+00:00"
+      "checkedAt": "2026-12-18T13:06:19.849042+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "3be66e44855318026c48",
+      "title": "Mercedes avait ciblé 2026 comme \"son année\" en pleine galère de l'effet de sol",
+      "url": "https://fr.motorsport.com/f1/news/mercedes-avait-cible-2026-son-annee/10883501/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-18T11:00:49+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
+      "summaryAttemptAt": "2026-12-18T13:06:21.184229+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Mercedes vise 2026 comme \"son année\" malgré la disette sous l'effet de sol",
+      "summaryFr": "Toto Wolff a indiqué que Mercedes avait ciblé la saison 2026 comme \"son année\" pendant sa période de difficultés liée à l'effet de sol. L'écuelle a remporté un neuvième titre constructeur et un dixième titre pilotes avec Kimi Antonelli, mettant ainsi fin à une disette commencée après 2021.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-18T13:07:03.699600+00:00"
+    },
+    {
+      "id": "cb82a4ac9331b858da11",
+      "title": "Ferrari fire head of track engineering Togninalli",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cxlyll4y5q9vo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-18T10:23:24+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
+      "summaryAttemptAt": "2026-12-18T13:07:03.699623+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari destitue le chef de l'ingénierie Togninalli",
+      "summaryFr": "Ferrari annonce la destitution de Matteo Togninalli, chef de l'ingénierie sur piste. Aucune information sur les raisons ou les suites de cette décision.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-18T13:07:33.567480+00:00"
+    },
+    {
+      "id": "5997369886cc6de23c03",
+      "title": "Après Vasseur, un cadre historique quitte aussi Ferrari",
+      "url": "https://fr.motorsport.com/f1/news/nouveau-depart-ferrari-apres-vasseur-togninalli/10883644/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-18T09:19:55+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
+      "summaryAttemptAt": "2026-12-18T13:07:33.567501+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Un cadre de Ferrari quitte l'écurie après Vasseur",
+      "summaryFr": "Matteo Togninalli, responsable de l'ingénierie piste depuis 2003, quitte Ferrari. C'est le deuxième départ important en quelques jours, après celui de Frédéric Vasseur. Ce départ soulève des questions sur la stabilité de l'équipe technique.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-18T13:08:10.836690+00:00"
+    },
+    {
+      "id": "95cc7556e3ca9dbb58ad",
+      "title": "Hadjar : \"Tout ce qu'il y a eu avant la F1, je n'y ai pris aucun plaisir\"",
+      "url": "https://fr.motorsport.com/f1/news/isack-hadjar-aucun-plaisir-parcours-avant-f1/10882535/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-18T08:00:04+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
+      "summaryAttemptAt": "2026-12-18T13:08:10.836710+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Hadjar : \"Tout ce qu'il y a eu avant la F1, je n'y ai pris aucun plaisir\"",
+      "summaryFr": "Isack Hadjar, pilote Red Bull de 22 ans, affirme ne pas avoir trouvé de nostalgie dans ses années de karting et de formules de promotion. Il présente son parcours comme une ascension financée par sa famille, sans évoquer de lien émotionnel avec les épreuves précédentes.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-18T13:08:49.941855+00:00"
+    },
+    {
+      "id": "033c1e45561e7de94afc",
+      "title": "Jack Doohan décroche un baquet d'usine Toyota en Super GT",
+      "url": "https://fr.motorsport.com/supergt/news/jack-doohan-baquet-super-gt-2027-contrat-usine-toyota/10883598/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-18T06:43:46+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
+      "summaryAttemptAt": "2026-12-18T13:08:49.941880+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "c01047d622ab0d23b2a9",
+      "title": "Le titre de Norris a apaisé ses doutes : \"Mes mauvais jours sont moins mauvais\"",
+      "url": "https://fr.motorsport.com/f1/news/lando-norris-confiance-mauvais-jours-doute-titre-2025/10883400/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-18T06:00:03+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
+      "summaryAttemptAt": "2026-12-18T13:09:16.746423+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Norris assure que ses doutes sont moins présents après son titre 2025",
+      "summaryFr": "Lando Norris affirme ne plus vivre les mêmes doutes depuis son titre mondial 2025, remporté à Abu Dhabi en devançant Max Verstappen de deux points. Malgré une McLaren largement dépassée par une Mercedes en tête cette saison, le Britannique reste confiant.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-18T13:09:54.612981+00:00"
+    },
     {
       "id": "e5f1950706c38e6f0c10",
       "title": "F1 dream 'not finished' for IndyCar recruit Dunne",
@@ -456,23 +577,24 @@
     },
     {
       "id": "55f765e0de9be7a0f613",
-      "title": "Wolff : c'est en 2018 que j'ai commencé à croire que Kimi Antonelli pouvait devenir champion du monde",
+      "title": "Wolff : Dès 2018 j'ai commencé à croire qu'Antonelli pouvait devenir champion du monde",
       "url": "https://fr.motorsport.com/f1/news/toto-wolff-2018-commence-croire-kimi-antonelli-champion-monde/10882950/",
       "source": "Motorsport.com France",
       "language": "fr",
       "publishedAt": "2026-12-15T12:45:39+00:00",
       "topics": [
-        "pilotes"
+        "pilotes",
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-15T14:14:01.101332+00:00",
-      "summaryAttemptAt": "2026-12-15T14:14:48.286055+00:00",
+      "summaryAttemptAt": "2026-12-18T13:09:54.613002+00:00",
       "summaryAttempts": 1,
-      "titleFr": "Wolff : en 2018, j'ai cru que Kimi Antonelli pourrait devenir champion du monde",
-      "summaryFr": "Toto Wolff affirme avoir cru en 2018 que Kimi Antonelli, alors pilote de karting âgé de 11 ans, pourrait devenir champion du monde de Formule 1. Recruté par Mercedes un an plus tard, Antonelli a ensuite prouvé son potentiel en remportant des titres.",
+      "titleFr": "Wolff : En 2018, j'ai cru que Antonelli pourrait devenir champion du monde",
+      "summaryFr": "Toto Wolff affirme avoir cru en 2018 que Kimi Antonelli, alors pilote de karting âgé de 11 ans, pourrait devenir champion du monde de Formule 1. Recruté par Mercedes, Antonelli a ensuite prouvé son potentiel en remportant des titres.",
       "summaryMethod": "automatic-local",
       "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
       "summaryScope": "introduction",
-      "summaryAt": "2026-12-15T14:15:36.272612+00:00"
+      "summaryAt": "2026-12-18T13:10:33.895014+00:00"
     },
     {
       "id": "dd60fec4cae2a0d00910",
@@ -1609,9 +1731,9 @@
         "competition"
       ],
       "firstSeenAt": "2026-12-08T02:23:31.259056+00:00",
-      "summaryAttemptAt": "2026-12-08T02:23:31.859949+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-18T13:10:33.895039+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "c5354a75f3de3deb37fd",
@@ -6065,8 +6187,8 @@
         "voitures"
       ],
       "firstSeenAt": "2026-11-18T20:45:13.093017+00:00",
-      "summaryAttemptAt": "2026-12-08T02:30:07.934990+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-18T13:10:33.960759+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -11653,8 +11775,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-21T12:05:08.112386+00:00",
-      "summaryAttemptAt": "2026-12-08T19:00:41.354693+00:00",
-      "summaryAttempts": 14,
+      "summaryAttemptAt": "2026-12-18T13:10:57.815797+00:00",
+      "summaryAttempts": 15,
       "summaryError": "source_unavailable"
     },
     {
@@ -12903,8 +13025,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-04T21:41:40.776729+00:00",
-      "summaryAttemptAt": "2026-12-08T02:30:08.015451+00:00",
-      "summaryAttempts": 20,
+      "summaryAttemptAt": "2026-12-18T13:10:34.024497+00:00",
+      "summaryAttempts": 21,
       "summaryError": "invalid_length"
     },
     {
@@ -13140,8 +13262,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-10T12:45:59.713481+00:00",
-      "summaryAttemptAt": "2026-12-08T02:30:36.846236+00:00",
-      "summaryAttempts": 19,
+      "summaryAttemptAt": "2026-12-18T13:10:57.751821+00:00",
+      "summaryAttempts": 20,
       "summaryError": "source_unavailable"
     },
     {
@@ -18616,10 +18738,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 126,
-    "checkedAt": "2026-12-18T05:42:10.426101+00:00"
+    "created": 6,
+    "failed": 6,
+    "pending": 127,
+    "checkedAt": "2026-12-18T13:10:57.854309+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
