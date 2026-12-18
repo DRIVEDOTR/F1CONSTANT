@@ -1,24 +1,66 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-18T13:06:19.849042+00:00",
+  "collectedAt": "2026-12-18T22:14:36.758210+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-18T13:06:19.849042+00:00"
+      "checkedAt": "2026-12-18T22:14:36.758210+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 37,
-      "checkedAt": "2026-12-18T13:06:19.849042+00:00"
+      "count": 36,
+      "checkedAt": "2026-12-18T22:14:36.758210+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "21b7c85851e39b2a9a5a",
+      "title": "Ferrari juge sa dernière évolution inutile et peut-être coûteuse pour 2027",
+      "url": "https://fr.motorsport.com/f1/news/ferrari-derniere-evolution-inutile-peut-etre-couteuse-pour-2027/10883610/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-18T15:22:33+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-18T22:14:36.758210+00:00",
+      "summaryAttemptAt": "2026-12-18T22:14:37.361690+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari juge sa dernière évolution inutile et peut-être coûteuse pour 2027",
+      "summaryFr": "Ferrari a mené cinq évolutions majeures en 2026, dont quatre sur le châssis et un package Monza impactant le turbo et le groupe propulseur. L'entreprise estime que cette dernière évolution pourrait être inutile et coûteuse pour la saison 2027.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-18T22:15:19.897672+00:00"
+    },
+    {
+      "id": "1c3d66cd5aea2a3121ea",
+      "title": "On en sait plus sur le roulage de Max Verstappen à Portimão",
+      "url": "https://fr.motorsport.com/dtm/news/max-verstappen-roulage-portimao-dtm-f3-explications/10883750/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-18T13:49:54+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-18T22:14:36.758210+00:00",
+      "summaryAttemptAt": "2026-12-18T22:15:19.897702+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen teste une Mercedes de classe 1 au Portimão",
+      "summaryFr": "Max Verstappen aurait effectué un test dans une Mercedes Class 1, engagée en DTM en 2018, dans une collection privée. L'information est rapportée par Motorsport-Total.com. Aucun détail sur les performances ou les résultats n'est confirmé.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-18T22:15:58.573837+00:00"
+    },
     {
       "id": "3be66e44855318026c48",
       "title": "Mercedes avait ciblé 2026 comme \"son année\" en pleine galère de l'effet de sol",
@@ -27,9 +69,7 @@
       "language": "fr",
       "publishedAt": "2026-12-18T11:00:49+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
       "summaryAttemptAt": "2026-12-18T13:06:21.184229+00:00",
@@ -49,7 +89,8 @@
       "language": "en",
       "publishedAt": "2026-12-18T10:23:24+00:00",
       "topics": [
-        "ecuries"
+        "ecuries",
+        "voitures"
       ],
       "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
       "summaryAttemptAt": "2026-12-18T13:07:03.699623+00:00",
@@ -69,9 +110,7 @@
       "language": "fr",
       "publishedAt": "2026-12-18T09:19:55+00:00",
       "topics": [
-        "ecuries",
-        "pilotes",
-        "voitures"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
       "summaryAttemptAt": "2026-12-18T13:07:33.567501+00:00",
@@ -126,9 +165,7 @@
       "language": "fr",
       "publishedAt": "2026-12-18T06:00:03+00:00",
       "topics": [
-        "pilotes",
-        "ecuries",
-        "competition"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-18T13:06:19.849042+00:00",
       "summaryAttemptAt": "2026-12-18T13:09:16.746423+00:00",
@@ -583,8 +620,7 @@
       "language": "fr",
       "publishedAt": "2026-12-15T12:45:39+00:00",
       "topics": [
-        "pilotes",
-        "ecuries"
+        "pilotes"
       ],
       "firstSeenAt": "2026-12-15T14:14:01.101332+00:00",
       "summaryAttemptAt": "2026-12-18T13:09:54.613002+00:00",
@@ -1318,9 +1354,9 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
-      "summaryAttemptAt": "2026-12-10T03:24:04.281600+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-18T22:17:00.191204+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "f707ed03a3f619a1d8f2",
@@ -1333,9 +1369,9 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
-      "summaryAttemptAt": "2026-12-10T03:24:36.878820+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "invalid_length"
+      "summaryAttemptAt": "2026-12-18T22:17:00.202794+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "156a00c6af557361d0ba",
@@ -1449,8 +1485,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-09T11:45:15.416960+00:00",
-      "summaryAttemptAt": "2026-12-09T11:47:04.568002+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-12-18T22:15:58.573866+00:00",
+      "summaryAttempts": 2,
       "summaryError": "unsupported_number"
     },
     {
@@ -4142,8 +4178,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-27T08:51:41.604524+00:00",
-      "summaryAttemptAt": "2026-12-10T03:25:58.222097+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-18T22:17:00.213692+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -8029,8 +8065,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-06T19:35:21.812943+00:00",
-      "summaryAttemptAt": "2026-12-09T11:49:20.327843+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-18T22:17:00.156743+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -8044,8 +8080,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-06T19:35:21.812943+00:00",
-      "summaryAttemptAt": "2026-12-09T11:49:20.398329+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-18T22:17:00.168207+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -8079,8 +8115,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-06T19:35:21.812943+00:00",
-      "summaryAttemptAt": "2026-12-09T11:49:20.455436+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-18T22:17:00.179407+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -9337,8 +9373,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-02T06:30:07.990742+00:00",
-      "summaryAttemptAt": "2026-12-09T11:49:20.263402+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-18T22:17:00.144502+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -10540,8 +10576,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-27T22:26:47.033876+00:00",
-      "summaryAttemptAt": "2026-12-09T11:48:56.525884+00:00",
-      "summaryAttempts": 10,
+      "summaryAttemptAt": "2026-12-18T22:16:36.735128+00:00",
+      "summaryAttempts": 11,
       "summaryError": "source_unavailable"
     },
     {
@@ -10617,8 +10653,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-27T12:29:43.721461+00:00",
-      "summaryAttemptAt": "2026-12-09T11:48:56.601222+00:00",
-      "summaryAttempts": 11,
+      "summaryAttemptAt": "2026-12-18T22:16:36.752273+00:00",
+      "summaryAttempts": 12,
       "summaryError": "invalid_length"
     },
     {
@@ -18738,10 +18774,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 6,
-    "failed": 6,
+    "created": 2,
+    "failed": 10,
     "pending": 127,
-    "checkedAt": "2026-12-18T13:10:57.854309+00:00"
+    "checkedAt": "2026-12-18T22:17:00.225504+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
