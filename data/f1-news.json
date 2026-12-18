@@ -1,21 +1,21 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-17T22:18:55.482215+00:00",
+  "collectedAt": "2026-12-18T05:40:37.882743+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-17T22:18:55.482215+00:00"
+      "checkedAt": "2026-12-18T05:40:37.882743+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 37,
-      "checkedAt": "2026-12-17T22:18:55.482215+00:00"
+      "checkedAt": "2026-12-18T05:40:37.882743+00:00"
     }
   ],
   "articles": [
@@ -27,7 +27,7 @@
       "language": "en",
       "publishedAt": "2026-12-17T18:14:55+00:00",
       "topics": [
-        "pilotes"
+        "voitures"
       ],
       "firstSeenAt": "2026-12-17T22:18:55.482215+00:00",
       "summaryAttemptAt": "2026-12-17T22:18:56.154154+00:00",
@@ -1951,9 +1951,9 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
-      "summaryAttemptAt": "2026-12-06T20:49:41.789994+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-18T05:40:38.423085+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "502207c108ff830695e9",
@@ -1986,8 +1986,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
-      "summaryAttemptAt": "2026-12-06T20:51:19.178499+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-12-18T05:40:38.435243+00:00",
+      "summaryAttempts": 2,
       "summaryError": "source_unavailable"
     },
     {
@@ -2061,9 +2061,9 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
-      "summaryAttemptAt": "2026-12-07T08:42:19.574348+00:00",
-      "summaryAttempts": 1,
-      "summaryError": "invalid_length"
+      "summaryAttemptAt": "2026-12-18T05:40:38.448730+00:00",
+      "summaryAttempts": 2,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "b268de44094a32a87439",
@@ -9548,8 +9548,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-26T05:03:07.440215+00:00",
-      "summaryAttemptAt": "2026-12-07T08:44:36.318337+00:00",
-      "summaryAttempts": 11,
+      "summaryAttemptAt": "2026-12-18T05:41:24.557842+00:00",
+      "summaryAttempts": 12,
       "summaryError": "invalid_length"
     },
     {
@@ -10924,8 +10924,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-19T13:42:51.200383+00:00",
-      "summaryAttemptAt": "2026-12-07T08:44:07.484548+00:00",
-      "summaryAttempts": 15,
+      "summaryAttemptAt": "2026-12-18T05:41:01.530197+00:00",
+      "summaryAttempts": 16,
       "summaryError": "invalid_length"
     },
     {
@@ -11125,8 +11125,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-24T04:50:01.576942+00:00",
-      "summaryAttemptAt": "2026-12-06T07:56:13.256102+00:00",
-      "summaryAttempts": 12,
+      "summaryAttemptAt": "2026-12-18T05:40:38.411400+00:00",
+      "summaryAttempts": 13,
       "summaryError": "source_unavailable"
     },
     {
@@ -11766,8 +11766,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-19T13:42:51.200383+00:00",
-      "summaryAttemptAt": "2026-12-07T08:44:07.441805+00:00",
-      "summaryAttempts": 15,
+      "summaryAttemptAt": "2026-12-18T05:41:01.518155+00:00",
+      "summaryAttempts": 16,
       "summaryError": "source_unavailable"
     },
     {
@@ -13863,8 +13863,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-06T00:11:57.759289+00:00",
-      "summaryAttemptAt": "2026-12-07T08:43:38.672067+00:00",
-      "summaryAttempts": 21,
+      "summaryAttemptAt": "2026-12-18T05:40:38.473746+00:00",
+      "summaryAttempts": 22,
       "summaryError": "invalid_length"
     },
     {
@@ -14383,8 +14383,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-03T16:10:52.366584+00:00",
-      "summaryAttemptAt": "2026-12-07T08:45:33.948421+00:00",
-      "summaryAttempts": 22,
+      "summaryAttemptAt": "2026-12-18T05:42:10.395976+00:00",
+      "summaryAttempts": 23,
       "summaryError": "source_unavailable"
     },
     {
@@ -14398,8 +14398,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-03T16:10:52.366584+00:00",
-      "summaryAttemptAt": "2026-12-07T08:45:33.991660+00:00",
-      "summaryAttempts": 22,
+      "summaryAttemptAt": "2026-12-18T05:42:10.414496+00:00",
+      "summaryAttempts": 23,
       "summaryError": "source_unavailable"
     },
     {
@@ -14712,8 +14712,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-01T12:45:10.444987+00:00",
-      "summaryAttemptAt": "2026-12-07T08:43:38.591312+00:00",
-      "summaryAttempts": 23,
+      "summaryAttemptAt": "2026-12-18T05:40:38.462546+00:00",
+      "summaryAttempts": 24,
       "summaryError": "source_unavailable"
     },
     {
@@ -15818,8 +15818,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-21T12:36:52.398333+00:00",
-      "summaryAttemptAt": "2026-12-07T08:45:05.622029+00:00",
-      "summaryAttempts": 25,
+      "summaryAttemptAt": "2026-12-18T05:41:47.570118+00:00",
+      "summaryAttempts": 26,
       "summaryError": "invalid_length"
     },
     {
@@ -18616,10 +18616,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 1,
-    "failed": 11,
+    "created": 0,
+    "failed": 12,
     "pending": 126,
-    "checkedAt": "2026-12-17T22:21:30.072797+00:00"
+    "checkedAt": "2026-12-18T05:42:10.426101+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
