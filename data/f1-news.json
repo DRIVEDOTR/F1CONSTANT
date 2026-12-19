@@ -1,24 +1,66 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-19T12:36:17.769445+00:00",
+  "collectedAt": "2026-12-19T21:31:22.721816+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-19T12:36:17.769445+00:00"
+      "checkedAt": "2026-12-19T21:31:22.721816+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-19T12:36:17.769445+00:00"
+      "checkedAt": "2026-12-19T21:31:22.721816+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "207364dbbc6ee9090d80",
+      "title": "20 000 personnes acclament Antonelli à Imola pour fêter son titre mondial",
+      "url": "https://fr.motorsport.com/f1/news/festivites-titre-mondial-kimi-antonelli-imola-2026/10883960/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-19T16:09:59+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-19T21:31:22.721816+00:00",
+      "summaryAttemptAt": "2026-12-19T21:31:23.411979+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Antonelli fait vibrer Imola avec un spectacle de deux relais",
+      "summaryFr": "Kimi Antonelli a dominé l'Émilie-Romagne avec deux relais de six tours chacun, séparés par des burnouts. Le spectacle a été acclamé par 20 000 spectateurs au circuit d'Imola.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-19T21:32:11.152869+00:00"
+    },
+    {
+      "id": "73a369ea006859b76fb5",
+      "title": "Wolff : Les opposants au règlement 2026 \"se sont faits plus discrets\"",
+      "url": "https://fr.motorsport.com/f1/news/toto-wolff-opposants-reglement-2026-plus-discrets/10883676/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-19T13:30:02+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-19T21:31:22.721816+00:00",
+      "summaryAttemptAt": "2026-12-19T21:32:11.152894+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Wolff : les sceptiques du règlement 2026 se sont faits plus discrets",
+      "summaryFr": "Toto Wolff affirme que les opposants au règlement 2026 se sont faits plus discrets après avoir vu des courses animées. La Formule 1 a apporté des changements importants sur les châssis et les groupes propulseurs, désormais alimentés à près de 50 % par l'électrique.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-19T21:32:58.760028+00:00"
+    },
     {
       "id": "ac12464a53d113a1e6ef",
       "title": "Quand McLaren cachait un stéthoscope pour gagner du temps au stand !",
@@ -78,8 +120,7 @@
       "publishedAt": "2026-12-19T07:17:44+00:00",
       "topics": [
         "ecuries",
-        "voitures",
-        "competition"
+        "voitures"
       ],
       "firstSeenAt": "2026-12-19T12:36:17.769445+00:00",
       "summaryAttemptAt": "2026-12-19T12:37:37.802244+00:00",
@@ -1172,8 +1213,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-12-12T09:48:39.714880+00:00",
-      "summaryAttemptAt": "2026-12-12T09:51:50.361776+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-12-19T21:32:58.760053+00:00",
+      "summaryAttempts": 2,
       "summaryError": "invalid_length"
     },
     {
@@ -5214,8 +5255,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-22T07:09:56.059368+00:00",
-      "summaryAttemptAt": "2026-12-13T04:46:44.198885+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-19T21:33:27.794209+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -5306,8 +5347,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-21T19:33:43.166567+00:00",
-      "summaryAttemptAt": "2026-12-12T09:52:19.134970+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-19T21:33:27.483624+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -5322,8 +5363,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-21T19:33:43.166567+00:00",
-      "summaryAttemptAt": "2026-12-12T09:52:19.228250+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-19T21:33:27.531188+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -5358,8 +5399,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-21T19:33:43.166567+00:00",
-      "summaryAttemptAt": "2026-12-12T09:52:19.246931+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-19T21:33:27.552374+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -6999,8 +7040,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-12T07:27:40.901447+00:00",
-      "summaryAttemptAt": "2026-12-12T09:52:19.325604+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-19T21:33:27.618313+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -7855,8 +7896,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-07T22:05:59.925054+00:00",
-      "summaryAttemptAt": "2026-12-12T09:52:19.381566+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-19T21:33:27.641926+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -8742,8 +8783,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-04T06:45:00.593523+00:00",
-      "summaryAttemptAt": "2026-12-12T09:52:19.492720+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-19T21:33:27.693770+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -10596,8 +10637,8 @@
         "voitures"
       ],
       "firstSeenAt": "2026-10-28T13:16:29.017748+00:00",
-      "summaryAttemptAt": "2026-12-12T09:52:19.542754+00:00",
-      "summaryAttempts": 10,
+      "summaryAttemptAt": "2026-12-19T21:33:27.747392+00:00",
+      "summaryAttempts": 11,
       "summaryError": "source_unavailable"
     },
     {
@@ -16206,8 +16247,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-24T18:37:29.896120+00:00",
-      "summaryAttemptAt": "2026-12-13T04:46:44.288559+00:00",
-      "summaryAttempts": 25,
+      "summaryAttemptAt": "2026-12-19T21:33:27.849118+00:00",
+      "summaryAttempts": 26,
       "summaryError": "unsupported_number"
     },
     {
@@ -18848,7 +18889,7 @@
     "created": 2,
     "failed": 10,
     "pending": 129,
-    "checkedAt": "2026-12-19T12:38:37.311123+00:00"
+    "checkedAt": "2026-12-19T21:34:10.638635+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
