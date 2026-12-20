@@ -1,24 +1,86 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-20T05:24:41.170853+00:00",
+  "collectedAt": "2026-12-20T12:42:20.545043+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-20T05:24:41.170853+00:00"
+      "checkedAt": "2026-12-20T12:42:20.545043+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-20T05:24:41.170853+00:00"
+      "checkedAt": "2026-12-20T12:42:20.545043+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "3d31c9cb59b4bbb006c4",
+      "title": "Mécontent de la fin de saison 2026, Vigna appelle Ferrari à l'harmonie",
+      "url": "https://fr.motorsport.com/f1/news/vigna-mecontent-fin-saison-2026-ferrari-appelle-harmonie/10883892/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-20T12:30:02+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-20T12:42:20.545043+00:00",
+      "summaryAttemptAt": "2026-12-20T12:42:21.123972+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Vigna critique la fin de saison 2026 pour Ferrari",
+      "summaryFr": "La Scuderia a terminé la saison 2026 en dessous des attentes, malgré un bon potentiel au milieu de la campagne. Les performances ont reculé en fin de saison, au moment où le climat au sein de l'équipe était tendu. Vigna appelle à l'harmonie après cette période difficile.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-20T12:43:02.545380+00:00"
+    },
+    {
+      "id": "a5c4a23e6b288904fac0",
+      "title": "La longue histoire de la Mercedes DTM de Max Verstappen",
+      "url": "https://fr.motorsport.com/dtm/news/la-longue-histoire-de-la-mercedes-dtm-de-max-verstappen/10883963/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-20T10:30:04+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-20T12:42:20.545043+00:00",
+      "summaryAttemptAt": "2026-12-20T12:43:02.545409+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen testé en Mercedes DTM, voiture de 2012",
+      "summaryFr": "Max Verstappen a effectué un premier test avec une Mercedes C63 DTM de la saison 2018, achetée par l'équipe Motopark. La voiture, qui roule depuis 2012, a été décorée aux couleurs de Verstappen Racing. Ce n'est pas un projet officiel de compétition.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-20T12:43:43.221747+00:00"
+    },
+    {
+      "id": "d61ed78bde4ae8a8ba06",
+      "title": "Norris repense à son titre : \"Je sais que c'était peut-être ma seule chance\"",
+      "url": "https://fr.motorsport.com/f1/news/norris-repense-titre-mondial-2025-peut-etre-seule-chance/10883041/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-20T07:27:03+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-20T12:42:20.545043+00:00",
+      "summaryAttemptAt": "2026-12-20T12:43:43.221773+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Norris repense à son titre : \"Je sais que c'était peut-être ma seule chance\"",
+      "summaryFr": "Le Grand Prix d'Abu Dhabi 2025 reste un sujet de réflexion pour Norris. Il exprime son doute sur l'opportunité de remporter le titre, sans confirmation de résultats. Aucune information sur les performances ou les équipes n'est fournie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-20T12:44:21.125112+00:00"
+    },
     {
       "id": "207364dbbc6ee9090d80",
       "title": "20 000 personnes acclament Antonelli à Imola pour fêter son titre mondial",
@@ -4742,8 +4804,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-14T14:41:35.935398+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-20T12:45:14.069577+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -4778,8 +4840,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-15T14:16:19.830791+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-20T12:45:14.081847+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -4793,8 +4855,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-15T14:16:19.974983+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-20T12:45:14.093578+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -6912,8 +6974,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-12-14T14:41:06.414301+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-20T12:44:44.282638+00:00",
+      "summaryAttempts": 6,
       "summaryError": "unsupported_number"
     },
     {
@@ -6927,8 +6989,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-12-14T14:41:35.683511+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-20T12:45:14.028352+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -6983,8 +7045,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-12-14T14:41:35.749545+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-20T12:45:14.044743+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -7694,8 +7756,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-08T13:44:59.085711+00:00",
-      "summaryAttemptAt": "2026-12-15T14:16:20.068861+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-20T12:45:14.108417+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -8859,8 +8921,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-03T19:40:29.251985+00:00",
-      "summaryAttemptAt": "2026-12-13T22:06:23.458833+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-20T12:44:21.125139+00:00",
+      "summaryAttempts": 8,
       "summaryError": "invalid_length"
     },
     {
@@ -16805,8 +16867,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-12-14T14:41:35.874851+00:00",
-      "summaryAttempts": 25,
+      "summaryAttemptAt": "2026-12-20T12:45:14.057284+00:00",
+      "summaryAttempts": 26,
       "summaryError": "source_unavailable"
     },
     {
@@ -18884,10 +18946,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
+    "created": 3,
+    "failed": 9,
     "pending": 129,
-    "checkedAt": "2026-12-20T05:27:26.565110+00:00"
+    "checkedAt": "2026-12-20T12:45:14.121617+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
