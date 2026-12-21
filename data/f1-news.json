@@ -1,24 +1,109 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-21T05:57:45.915193+00:00",
+  "collectedAt": "2026-12-21T15:53:39.155971+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-21T05:57:45.915193+00:00"
+      "checkedAt": "2026-12-21T15:53:39.155971+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-21T05:57:45.915193+00:00"
+      "checkedAt": "2026-12-21T15:53:39.155971+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "63175ed78a686461553a",
+      "title": "Andy Cowell quitte Aston Martin, un ex-ingénieur Honda arrive",
+      "url": "https://fr.motorsport.com/f1/news/andy-cowell-quitte-aston-martin-recrutement-ex-ingenieur-honda/10884216/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-21T13:34:11+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "voitures",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-21T15:53:39.155971+00:00",
+      "summaryAttemptAt": "2026-12-21T15:53:39.843211+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "David George rejoint Aston Martin pour le groupe propulseur",
+      "summaryFr": "Aston Martin recrute David George, ancien ingénieur de Honda F1, pour renforcer son unité de puissance. Andy Cowell, ancien directeur d'équipe, quitte la structure de Silverstone. Ce changement intervient au moment d'une restructuration interne.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-21T15:54:19.922680+00:00"
+    },
+    {
+      "id": "c742d5f1e88f31c3cb56",
+      "title": "Red Bull : les raisons d'un redressement saisissant en 2026",
+      "url": "https://fr.motorsport.com/f1/news/red-bull-raisons-redressement-saisissant-2026/10884146/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-21T10:30:04+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-21T15:53:39.155971+00:00",
+      "summaryAttemptAt": "2026-12-21T15:54:19.922706+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull : un redressement en 2026 malgré un départ en retard",
+      "summaryFr": "Red Bull voit son classement s'améliorer pour atteindre la troisième place du championnat constructeurs en 2026. Selon Pierre Waché, l'écurie avait anticipé un départ en retard face aux nouvelles réglementations en 2025.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-21T15:54:57.253308+00:00"
+    },
+    {
+      "id": "1f05972bb3ef5ee7b60a",
+      "title": "Essais hivernaux F1 2027 : les dates et toutes les infos",
+      "url": "https://fr.motorsport.com/f1/news/essais-hivernaux-f1-2027-dates-infos/10884061/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-21T09:33:04+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-21T15:53:39.155971+00:00",
+      "summaryAttemptAt": "2026-12-21T15:54:57.253334+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Essais hivernaux F1 2027 : les dates et toutes les infos",
+      "summaryFr": "Les essais hivernaux 2027 permettront aux nouvelles monoplaces de rouler ensemble pour la première fois. Les pilotes et écuries utilisent ce temps limité pour reprendre le rythme et préparer leurs voitures avec soin avant la saison.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-21T15:55:36.180724+00:00"
+    },
+    {
+      "id": "bb9ef6b9306c49f5446b",
+      "title": "Le patron de Ferrari a trois axes de progression pour 2027",
+      "url": "https://fr.motorsport.com/f1/news/trois-axes-progression-ferrari-2027/10884014/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-21T08:30:11+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-21T15:53:39.155971+00:00",
+      "summaryAttemptAt": "2026-12-21T15:55:36.180751+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Vigna fixe trois axes pour Ferrari en 2027",
+      "summaryFr": "Benedetto Vigna, directeur général intérimaire de Ferrari, annonce trois axes de progression pour 2027. Il insiste sur l'importance de faire mieux et de rester fidèle à la mission de gagner. Les bases sont jugées solides, mais les résultats restent à améliorer.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-21T15:56:14.321472+00:00"
+    },
     {
       "id": "3d31c9cb59b4bbb006c4",
       "title": "Mécontent de la fin de saison 2026, Vigna appelle Ferrari à l'harmonie",
@@ -6429,8 +6514,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-17T21:08:34.746401+00:00",
-      "summaryAttemptAt": "2026-12-17T06:15:36.460491+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-21T15:56:37.472528+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -6445,8 +6530,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-17T21:08:34.746401+00:00",
-      "summaryAttemptAt": "2026-12-17T06:15:36.479569+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-21T15:56:37.501133+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -6839,8 +6924,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-13T19:54:35.795339+00:00",
-      "summaryAttemptAt": "2026-12-17T06:15:13.260655+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-21T15:56:14.395275+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -8670,8 +8755,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-05T10:14:41.036565+00:00",
-      "summaryAttemptAt": "2026-12-17T06:15:36.447701+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-21T15:56:37.436765+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -12039,8 +12124,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-20T11:53:22.128116+00:00",
-      "summaryAttemptAt": "2026-12-17T06:15:13.283727+00:00",
-      "summaryAttempts": 15,
+      "summaryAttemptAt": "2026-12-21T15:56:14.476373+00:00",
+      "summaryAttempts": 16,
       "summaryError": "invalid_length"
     },
     {
@@ -12247,8 +12332,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-18T04:49:03.617944+00:00",
-      "summaryAttemptAt": "2026-12-17T06:15:13.239638+00:00",
-      "summaryAttempts": 16,
+      "summaryAttemptAt": "2026-12-21T15:56:14.321499+00:00",
+      "summaryAttempts": 17,
       "summaryError": "source_unavailable"
     },
     {
@@ -12386,8 +12471,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-16T11:41:01.657698+00:00",
-      "summaryAttemptAt": "2026-12-17T06:15:13.250375+00:00",
-      "summaryAttempts": 17,
+      "summaryAttemptAt": "2026-12-21T15:56:14.363729+00:00",
+      "summaryAttempts": 18,
       "summaryError": "source_unavailable"
     },
     {
@@ -12421,8 +12506,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-16T11:41:01.657698+00:00",
-      "summaryAttemptAt": "2026-12-17T06:15:13.272407+00:00",
-      "summaryAttempts": 17,
+      "summaryAttemptAt": "2026-12-21T15:56:14.422856+00:00",
+      "summaryAttempts": 18,
       "summaryError": "source_unavailable"
     },
     {
@@ -18945,10 +19030,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
+    "created": 4,
+    "failed": 8,
     "pending": 129,
-    "checkedAt": "2026-12-21T06:00:00.354156+00:00"
+    "checkedAt": "2026-12-21T15:56:37.537845+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
