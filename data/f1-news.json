@@ -1,24 +1,161 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-22T00:52:17.536826+00:00",
+  "collectedAt": "2026-12-22T14:26:00.802874+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-22T00:52:17.536826+00:00"
+      "checkedAt": "2026-12-22T14:26:00.802874+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-22T00:52:17.536826+00:00"
+      "checkedAt": "2026-12-22T14:26:00.802874+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "66cad83b23874b375313",
+      "title": "Budkowski s'attaque à une fracture structurelle chez Cadillac",
+      "url": "https://fr.motorsport.com/f1/news/marcin-budkowski-fracture-structurelle-cadillac/10884328/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-22T14:00:03+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-22T14:26:00.802874+00:00",
+      "summaryAttemptAt": "2026-12-22T14:26:01.581259+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "e9f2ad7b4c44854d3bd6",
+      "title": "Pourquoi Christian Horner serait le meilleur choix pour diriger Ferrari",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-ferrari-devrait-choisir-christian-horner/10884383/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-22T11:57:03+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-22T14:26:00.802874+00:00",
+      "summaryAttemptAt": "2026-12-22T14:26:34.338883+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Massimo Rivola reste favori pour succéder à Frédéric Vasseur chez Ferrari",
+      "summaryFr": "Massimo Rivola, directeur actuel du projet MotoGP d'Aprilia, est considéré comme le favori pour remplacer Frédéric Vasseur chez Ferrari. Antonello Coletta, responsable des programmes GT et Hypercar, a décliné la proposition. Andrea Stella semble hors d'atteinte.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-22T14:27:20.862545+00:00"
+    },
+    {
+      "id": "202558d2a480478fce4f",
+      "title": "À Miami, Piastri a compris qu'il devait changer son style de pilotage",
+      "url": "https://fr.motorsport.com/f1/news/miami-piastri-compris-changer-style-pilotage-2026/10884353/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-22T10:30:03+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-22T14:26:00.802874+00:00",
+      "summaryAttemptAt": "2026-12-22T14:27:20.862569+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Piastri confronté à un problème de pilotage à Miami",
+      "summaryFr": "Oscar Piastri a connu son premier coup d'arrêt en 2026 avec la McLaren MCL40. Il a eu du mal à s'adapter à la manière de conduire la voiture à la limite. Deux départs manqués lors des premiers Grands Prix ont mis en difficulté son départ.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-22T14:28:06.788605+00:00"
+    },
+    {
+      "id": "7a4ccc6ea72f8ec5ad02",
+      "title": "Ce que Audi a appris de ses débuts en F1 en 2026",
+      "url": "https://fr.motorsport.com/f1/news/audi-apprentissage-premiere-saison-2026/10884340/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-22T09:30:03+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-22T14:26:00.802874+00:00",
+      "summaryAttemptAt": "2026-12-22T14:28:06.788628+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "4e68cecb45ca0a6bb756",
+      "title": "Steiner : Des top teams trompent Pirelli avec des données aéro faussées de 50 %",
+      "url": "https://fr.motorsport.com/f1/news/steiner-top-teams-trompent-pirelli-donnees-fausses/10884330/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-22T08:30:04+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-22T14:26:00.802874+00:00",
+      "summaryAttemptAt": "2026-12-22T14:28:41.181815+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Steiner : Les écuries tromperaient Pirelli avec des données aérodynamiques faussées",
+      "summaryFr": "Günther Steiner affirme que des données aérodynamiques pourraient être faussées dans les simulateurs des écuries, ce qui aurait pu tromper Pirelli. Il accuse une absence de transparence dans les intérêts des équipes. Le sujet reste une rumeur sans preuves.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-22T14:29:28.649071+00:00"
+    },
+    {
+      "id": "c6201161a9660ecf3180",
+      "title": "Ferrari ne peut pas justifier de favoriser Hamilton ou Leclerc, selon Irvine",
+      "url": "https://fr.motorsport.com/f1/news/irvine-estime-ferrari-ne-peut-pas-justifier-favoriser-hamilton-ou-leclerc/10884127/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-22T07:30:04+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-22T14:26:00.802874+00:00",
+      "summaryAttemptAt": "2026-12-22T14:29:28.649094+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Irvine doute de la légitimité de Ferrari pour privilégier Hamilton ou Leclerc",
+      "summaryFr": "Eddie Irvine estime que Ferrari ne peut pas justifier de privilégier Lewis Hamilton ou Charles Leclerc comme pilote principal. Il souligne que, en 2026, les deux pilotes ont été plus proches en tant que duo de coéquipiers, avec Hamilton victorieux à Barcelone avant que Leclerc ne remporte le Grand Prix de Grande-Bretagne.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-22T14:30:17.666833+00:00"
+    },
+    {
+      "id": "508e8849fc479c7b7fe2",
+      "title": "Comment Racing Bulls a réalisé la meilleure saison de son histoire en F1",
+      "url": "https://fr.motorsport.com/f1/news/comment-racing-bulls-realise-meilleure-saison-histoire-f1/10883731/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-22T06:30:03+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-22T14:26:00.802874+00:00",
+      "summaryAttemptAt": "2026-12-22T14:30:17.666880+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Racing Bulls termine cinquième en championnat constructeurs en 2026",
+      "summaryFr": "Racing Bulls a atteint son meilleur résultat historique en 2026, occupant la cinquième place du classement constructeurs. Les pilotes Liam Lawson et Arvid Lindblad ont réalisé 24 passages en Q3. L'écurie a souvent été placée entre le milieu de grille et les quatre équipes leader.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-22T14:31:04.316700+00:00"
+    },
     {
       "id": "63175ed78a686461553a",
       "title": "Andy Cowell quitte Aston Martin, un ex-ingénieur Honda arrive",
@@ -4668,8 +4805,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-25T21:52:06.381863+00:00",
-      "summaryAttemptAt": "2026-12-17T22:20:49.262385+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-22T14:31:04.343558+00:00",
+      "summaryAttempts": 4,
       "summaryError": "unsupported_number"
     },
     {
@@ -8618,8 +8755,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-05T20:09:05.428326+00:00",
-      "summaryAttemptAt": "2026-12-17T22:21:29.963093+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-22T14:31:45.599486+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -8674,8 +8811,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-05T20:09:05.428326+00:00",
-      "summaryAttemptAt": "2026-12-17T22:21:30.043115+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-22T14:31:45.627530+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -11534,8 +11671,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-24T04:50:01.576942+00:00",
-      "summaryAttemptAt": "2026-12-18T05:40:38.411400+00:00",
-      "summaryAttempts": 13,
+      "summaryAttemptAt": "2026-12-22T14:31:45.645241+00:00",
+      "summaryAttempts": 14,
       "summaryError": "source_unavailable"
     },
     {
@@ -12291,8 +12428,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-18T11:26:29.580184+00:00",
-      "summaryAttemptAt": "2026-12-17T22:20:49.198188+00:00",
-      "summaryAttempts": 16,
+      "summaryAttemptAt": "2026-12-22T14:31:04.316728+00:00",
+      "summaryAttempts": 17,
       "summaryError": "source_unavailable"
     },
     {
@@ -19025,10 +19162,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 129,
-    "checkedAt": "2026-12-22T00:54:38.506414+00:00"
+    "created": 5,
+    "failed": 7,
+    "pending": 131,
+    "checkedAt": "2026-12-22T14:31:45.663181+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
