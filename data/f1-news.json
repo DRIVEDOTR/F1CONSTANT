@@ -1,24 +1,76 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-23T06:19:30.927931+00:00",
+  "collectedAt": "2026-12-23T14:08:05.458093+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-23T06:19:30.927931+00:00"
+      "checkedAt": "2026-12-23T14:08:05.458093+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-23T06:19:30.927931+00:00"
+      "checkedAt": "2026-12-23T14:08:05.458093+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "f5d44f9021b125b505a4",
+      "title": "Quoi de neuf sur la liste officielle des engagés en F1 pour 2027 ?",
+      "url": "https://fr.motorsport.com/f1/news/liste-officielle-engages-saison-2027-f1/10884607/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-23T13:26:28+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-23T14:08:05.458093+00:00",
+      "summaryAttemptAt": "2026-12-23T14:08:05.927394+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "ffc4ec52317126383d0e",
+      "title": "Pourquoi Mekies ne regrette pas le pari de 2025 qui a pénalisé Red Bull en 2026",
+      "url": "https://fr.motorsport.com/f1/news/pourquoi-mekies-ne-regrette-pas-pari-2025-consequences-2026-red-bull/10884549/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-23T10:02:15+00:00",
+      "topics": [
+        "ecuries",
+        "competition",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-23T14:08:05.458093+00:00",
+      "summaryAttemptAt": "2026-12-23T14:08:48.032530+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull s'impose en 2026 malgré un pari de 2025",
+      "summaryFr": "Red Bull a connu une réussite remarquable en 2026 avec un groupe propulseur plus puissant que celui de Ferrari ou Audi. L'écurie a pu rivaliser avec Mercedes, malgré un pari de 2025 qui a été pénalisant en 2026. Ce développement a été un des faits marquants de la saison.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-23T14:09:32.656684+00:00"
+    },
+    {
+      "id": "78e7f569d4a3b07f927e",
+      "title": "Sans dormir jusqu'à Brooklyn : quand Gasly a été expédié dans une Formule E",
+      "url": "https://fr.motorsport.com/f1/news/pierre-gasly-recit-pige-formule-e-2017/10884542/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-23T09:01:20+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-23T14:08:05.458093+00:00",
+      "summaryAttemptAt": "2026-12-23T14:09:32.656734+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
     {
       "id": "d78f7086fb93ed876c97",
       "title": "Alpine et Gucci annoncent la couleur pour leur présentation 2027",
@@ -1757,8 +1809,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
-      "summaryAttemptAt": "2026-12-18T22:17:00.191204+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-23T14:10:00.143333+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -1772,8 +1824,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
-      "summaryAttemptAt": "2026-12-18T22:17:00.202794+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-23T14:10:00.243355+00:00",
+      "summaryAttempts": 3,
       "summaryError": "source_unavailable"
     },
     {
@@ -4581,8 +4633,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-27T08:51:41.604524+00:00",
-      "summaryAttemptAt": "2026-12-18T22:17:00.213692+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-23T14:10:00.293667+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -8062,8 +8114,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-02T21:50:30.448399+00:00",
-      "summaryAttemptAt": "2026-12-19T05:30:36.064985+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-23T14:10:00.475205+00:00",
+      "summaryAttempts": 9,
       "summaryError": "invalid_length"
     },
     {
@@ -8518,8 +8570,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-06T19:35:21.812943+00:00",
-      "summaryAttemptAt": "2026-12-18T22:17:00.179407+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-23T14:10:00.068577+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -8655,8 +8707,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-06T19:35:21.812943+00:00",
-      "summaryAttemptAt": "2026-12-19T05:30:35.969352+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-23T14:10:00.323402+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -9478,8 +9530,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-02T21:50:30.448399+00:00",
-      "summaryAttemptAt": "2026-12-19T05:31:06.419238+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-23T14:10:24.087999+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -9811,8 +9863,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-02T06:30:07.990742+00:00",
-      "summaryAttemptAt": "2026-12-19T05:30:36.044415+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-23T14:10:00.389413+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -11071,8 +11123,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-27T12:29:43.721461+00:00",
-      "summaryAttemptAt": "2026-12-19T05:31:06.464311+00:00",
-      "summaryAttempts": 12,
+      "summaryAttemptAt": "2026-12-23T14:10:24.154935+00:00",
+      "summaryAttempts": 13,
       "summaryError": "source_unavailable"
     },
     {
@@ -19177,10 +19229,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 131,
-    "checkedAt": "2026-12-23T06:21:43.777431+00:00"
+    "created": 1,
+    "failed": 11,
+    "pending": 133,
+    "checkedAt": "2026-12-23T14:10:24.178824+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
