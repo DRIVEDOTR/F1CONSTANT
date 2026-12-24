@@ -1,24 +1,110 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-24T06:28:29.800305+00:00",
+  "collectedAt": "2026-12-24T19:00:47.664181+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-24T06:28:29.800305+00:00"
+      "checkedAt": "2026-12-24T19:00:47.664181+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-24T06:28:29.800305+00:00"
+      "checkedAt": "2026-12-24T19:00:47.664181+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "37f45b66cfc743a1cd67",
+      "title": "Pourquoi la septième place de Haas ne dit pas tout de sa saison 2026",
+      "url": "https://fr.motorsport.com/f1/news/septieme-place-haas-championnat-ne-dit-pas-tout-2026/10884799/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-24T13:55:04+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-24T19:00:47.664181+00:00",
+      "summaryAttemptAt": "2026-12-24T19:00:48.268103+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "La septième place de Haas ne dit pas tout de sa saison 2026",
+      "summaryFr": "La septième place du championnat constructeurs en 2026, obtenue grâce à la dixième place d'Oliver Bearman à Abu Dhabi, a permis à Haas de se classer devant Audi. Ce résultat a rapporté plusieurs millions de dollars à l'équipe.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-24T19:01:23.789925+00:00"
+    },
+    {
+      "id": "7aeef1a6550ec8a583cc",
+      "title": "Ferrari : Horner ou Rivola, d'autres profils étudiés... Où en est la succession de Vasseur ?",
+      "url": "https://fr.motorsport.com/f1/news/ferrari-horner-rivola-succession-vasseur/10884740/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-24T10:40:02+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-24T19:00:47.664181+00:00",
+      "summaryAttemptAt": "2026-12-24T19:01:23.789956+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari : Horner ou Rivola, d'autres profils étudiés... Où en est la succession de Vasseur ?",
+      "summaryFr": "Ferrari évalue plusieurs profils pour remplacer Vasseur, notamment Christian Horner et Massimo Rivola. Benedetto Vigna assure actuellement l'intérim. Une rumeur de « guerre » au sommet de l'écurie circule, mais les noms proposés restent hypothétiques.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-24T19:02:01.843487+00:00"
+    },
+    {
+      "id": "bb686db9807dd8800057",
+      "title": "Quel moteur pour chaque écurie en F1, et jusqu'à quand ?",
+      "url": "https://fr.motorsport.com/f1/news/f1-2027-moteur-ecurie-fournisseurs-contrats/10884671/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-24T09:35:02+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "voitures",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-24T19:00:47.664181+00:00",
+      "summaryAttemptAt": "2026-12-24T19:02:01.843517+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Quel moteur pour chaque écurie en F1, et jusqu'à quand ?",
+      "summaryFr": "Audi est entré dans le championnat, Honda est revenu officiellement, et Red Bull a développé son propre moteur en partenariat avec Ford. Renault a quitté la F1. La liste des motoristes reste inchangée pour 2027.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-24T19:02:36.637581+00:00"
+    },
+    {
+      "id": "f508dea324c9fbc0de44",
+      "title": "Irvine et \"les conneries\" sur le secret de Schumacher chez Ferrari",
+      "url": "https://fr.motorsport.com/f1/news/irvine-reputation-travailleur-schumacher-ferrari-conneries/10884130/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-24T07:26:43+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-24T19:00:47.664181+00:00",
+      "summaryAttemptAt": "2026-12-24T19:02:36.637614+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Irvine minimise les rumeurs sur le secret de Schumacher chez Ferrari",
+      "summaryFr": "Eddie Irvine affirme que le succès de Michael Schumacher tient avant tout au talent, et non à une méthode de travail spécifique. Il rejette l'idée que le pilote aurait un secret de réussite lié à son approche au sein de Ferrari.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-24T19:03:09.571642+00:00"
+    },
     {
       "id": "f5d44f9021b125b505a4",
       "title": "Quoi de neuf sur la liste officielle des engagés en F1 pour 2027 ?",
@@ -4152,8 +4238,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
-      "summaryAttemptAt": "2026-12-20T05:24:41.990870+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-24T19:03:42.782890+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -5596,8 +5682,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-22T07:09:56.059368+00:00",
-      "summaryAttemptAt": "2026-12-19T21:33:27.794209+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-24T19:03:09.698480+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -10978,8 +11064,8 @@
         "voitures"
       ],
       "firstSeenAt": "2026-10-28T13:16:29.017748+00:00",
-      "summaryAttemptAt": "2026-12-19T21:33:27.747392+00:00",
-      "summaryAttempts": 11,
+      "summaryAttemptAt": "2026-12-24T19:03:09.571676+00:00",
+      "summaryAttempts": 12,
       "summaryError": "source_unavailable"
     },
     {
@@ -16588,8 +16674,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-24T18:37:29.896120+00:00",
-      "summaryAttemptAt": "2026-12-19T21:33:27.849118+00:00",
-      "summaryAttempts": 26,
+      "summaryAttemptAt": "2026-12-24T19:03:09.764200+00:00",
+      "summaryAttempts": 27,
       "summaryError": "unsupported_number"
     },
     {
@@ -16724,8 +16810,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-23T18:37:25.131118+00:00",
-      "summaryAttemptAt": "2026-12-20T05:24:41.962855+00:00",
-      "summaryAttempts": 26,
+      "summaryAttemptAt": "2026-12-24T19:03:42.702500+00:00",
+      "summaryAttempts": 27,
       "summaryError": "source_unavailable"
     },
     {
@@ -16799,8 +16885,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-23T18:37:25.131118+00:00",
-      "summaryAttemptAt": "2026-12-20T05:24:42.018869+00:00",
-      "summaryAttempts": 26,
+      "summaryAttemptAt": "2026-12-24T19:03:42.905601+00:00",
+      "summaryAttempts": 27,
       "summaryError": "source_unavailable"
     },
     {
@@ -17098,8 +17184,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-22T12:39:18.482909+00:00",
-      "summaryAttemptAt": "2026-12-20T05:24:42.052407+00:00",
-      "summaryAttempts": 26,
+      "summaryAttemptAt": "2026-12-24T19:03:43.025555+00:00",
+      "summaryAttempts": 27,
       "summaryError": "invalid_length"
     },
     {
@@ -17133,8 +17219,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-12-20T05:25:05.291330+00:00",
-      "summaryAttempts": 26,
+      "summaryAttemptAt": "2026-12-24T19:04:05.110718+00:00",
+      "summaryAttempts": 27,
       "summaryError": "source_unavailable"
     },
     {
@@ -19227,10 +19313,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
+    "created": 4,
+    "failed": 8,
     "pending": 133,
-    "checkedAt": "2026-12-24T06:29:31.081420+00:00"
+    "checkedAt": "2026-12-24T19:04:05.198260+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
