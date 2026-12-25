@@ -1,24 +1,83 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-25T06:35:58.140796+00:00",
+  "collectedAt": "2026-12-25T18:53:09.586629+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-25T06:35:58.140796+00:00"
+      "checkedAt": "2026-12-25T18:53:09.586629+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-25T06:35:58.140796+00:00"
+      "checkedAt": "2026-12-25T18:53:09.586629+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "02cc97bf6756bee284af",
+      "title": "Le come-back surprise de Villeneuve qui a stoppé un jeune Français",
+      "url": "https://fr.motorsport.com/f1/news/come-back-surprise-villeneuve-stoppe-rookie-francais/10602797/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-25T16:00:03+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-25T18:53:09.586629+00:00",
+      "summaryAttemptAt": "2026-12-25T18:53:09.958126+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "59d9fa2678e69c00dee9",
+      "title": "La FIA admet un règlement \"bien plus complexe que voulu\" en 2026",
+      "url": "https://fr.motorsport.com/f1/news/bilan-fia-reglement-2026-trop-complexe/10884906/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-25T12:00:04+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-25T18:53:09.586629+00:00",
+      "summaryAttemptAt": "2026-12-25T18:53:38.821334+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Le règlement 2026 de Formule 1 rejeté par les pilotes",
+      "summaryFr": "Le nouveau règlement technique de la saison 2026 a provoqué une forte division parmi les pilotes et les fans. Max Verstappen a qualifié le règlement de \"Formule E sous stéroïdes\", soulignant son aspect artificiel. La FIA a admis que le règlement était \"bien plus complexe que voulu\".",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-25T18:54:22.236423+00:00"
+    },
+    {
+      "id": "2fa3f3b0f87a46019cdf",
+      "title": "La saison 2026 laissera-t-elle un bon ou un mauvais souvenir ?",
+      "url": "https://fr.motorsport.com/f1/news/quel-souvenir-laissera-saison-2026/10884830/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-25T10:11:15+00:00",
+      "topics": [
+        "competition",
+        "ecuries",
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-25T18:53:09.586629+00:00",
+      "summaryAttemptAt": "2026-12-25T18:54:22.236449+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "La saison 2026 commence dans les mauvaises conditions",
+      "summaryFr": "Les premiers Grands Prix de la saison 2026, en Australie, en Chine et au Japon, ont été désastreux. Pilotes et fans ont exprimé leur mécontentement. La saison pourrait laisser un souvenir négatif.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-25T18:55:01.080964+00:00"
+    },
     {
       "id": "37f45b66cfc743a1cd67",
       "title": "Pourquoi la septième place de Haas ne dit pas tout de sa saison 2026",
@@ -3757,8 +3816,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-02T03:11:13.822906+00:00",
-      "summaryAttemptAt": "2026-12-20T21:48:39.923701+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-25T18:55:01.335018+00:00",
+      "summaryAttempts": 4,
       "summaryError": "invalid_length"
     },
     {
@@ -5166,8 +5225,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-20T12:45:14.069577+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-25T18:55:01.080989+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -5202,8 +5261,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-20T12:45:14.081847+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-25T18:55:01.123734+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -5217,8 +5276,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-20T12:45:14.093578+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-25T18:55:01.163372+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -8118,8 +8177,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-08T13:44:59.085711+00:00",
-      "summaryAttemptAt": "2026-12-20T12:45:14.108417+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-25T18:55:01.184614+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -9048,8 +9107,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-05T07:04:29.585428+00:00",
-      "summaryAttemptAt": "2026-12-20T21:49:09.444157+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-25T18:55:25.887674+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -17244,8 +17303,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-12-20T21:48:39.603380+00:00",
-      "summaryAttempts": 26,
+      "summaryAttemptAt": "2026-12-25T18:55:01.240375+00:00",
+      "summaryAttempts": 27,
       "summaryError": "source_unavailable"
     },
     {
@@ -17260,8 +17319,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-21T12:36:52.398333+00:00",
-      "summaryAttemptAt": "2026-12-20T21:48:39.709141+00:00",
-      "summaryAttempts": 26,
+      "summaryAttemptAt": "2026-12-25T18:55:01.260595+00:00",
+      "summaryAttempts": 27,
       "summaryError": "source_unavailable"
     },
     {
@@ -17276,8 +17335,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-09-21T12:36:52.398333+00:00",
-      "summaryAttemptAt": "2026-12-20T21:48:39.819832+00:00",
-      "summaryAttempts": 26,
+      "summaryAttemptAt": "2026-12-25T18:55:01.315814+00:00",
+      "summaryAttempts": 27,
       "summaryError": "source_unavailable"
     },
     {
@@ -19308,10 +19367,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 133,
-    "checkedAt": "2026-12-25T06:38:04.250112+00:00"
+    "created": 2,
+    "failed": 10,
+    "pending": 134,
+    "checkedAt": "2026-12-25T18:55:25.911248+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
