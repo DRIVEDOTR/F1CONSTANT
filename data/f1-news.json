@@ -1,24 +1,107 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-26T06:20:28.710883+00:00",
+  "collectedAt": "2026-12-26T13:33:09.281608+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-26T06:20:28.710883+00:00"
+      "checkedAt": "2026-12-26T13:33:09.281608+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-26T06:20:28.710883+00:00"
+      "checkedAt": "2026-12-26T13:33:09.281608+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "1230bbbb0dbbf187d652",
+      "title": "Honda explique pourquoi sa \"technologie unique\" ne fonctionne plus en F1",
+      "url": "https://fr.motorsport.com/f1/news/honda-explique-pourquoi-technologie-unique-ne-fonctionne-plus/10884978/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-26T11:00:03+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-26T13:33:09.281608+00:00",
+      "summaryAttemptAt": "2026-12-26T13:33:09.999725+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Honda explique la panne de sa technologie unique en F1",
+      "summaryFr": "La première année du partenariat Honda-Aston Martin en Formule 1 a été marquée par 23 abandons, soit un taux supérieur à 50 %, malgré une place de départ au classement constructeurs derrière Cadillac. Honda ne précise pas les causes exactes de l'échec technique.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-26T13:33:54.245897+00:00"
+    },
+    {
+      "id": "0ea17642f0425fc0da52",
+      "title": "Que peuvent faire les écuries de F1 entre Noël et le Nouvel An ?",
+      "url": "https://fr.motorsport.com/f1/news/que-peuvent-faire-ecuries-entre-noel-et-nouvel-an/10884723/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-26T08:37:20+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-26T13:33:09.281608+00:00",
+      "summaryAttemptAt": "2026-12-26T13:33:54.245929+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Les écuries de F1 interrompent les développements entre Noël et le Nouvel An",
+      "summaryFr": "Pendant la période de trêve hivernale, la FIA impose une fermeture obligatoire entre Noël et le Nouvel An. Cela interrompt le développement des monoplaces et des groupes propulseurs. Les usines des écuries doivent donc arrêter une grande partie de leur travail.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-26T13:34:36.621150+00:00"
+    },
+    {
+      "id": "1b5a87a694d1bd4171f1",
+      "title": "From caravans to Las Vegas - Palmowski's road to F1 Academy glory",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cm5y11jj84zyo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-26T07:54:39+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-26T13:33:09.281608+00:00",
+      "summaryAttemptAt": "2026-12-26T13:34:36.621183+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Palmowski vers la gloire de l'Académie F1 après sa victoire",
+      "summaryFr": "Alisha Palmowski a remporté le titre de l'Académie F1 et prépare désormais sa participation au Race of Champions, événement qu'elle a vu lorsqu'elle était jeune fan. Ce parcours, commencé par des caravanes, marque une étape importante dans sa carrière.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-26T13:35:15.305457+00:00"
+    },
+    {
+      "id": "9f04517668c269d38435",
+      "title": "Piastri : \"C'est la première fois que je dois travailler autant pour changer\"",
+      "url": "https://fr.motorsport.com/f1/news/oscar-piastri-premiere-fois-travailler-autant-changer/10884908/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-26T07:37:22+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-26T13:33:09.281608+00:00",
+      "summaryAttemptAt": "2026-12-26T13:35:15.305488+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Piastri : \"C'est la première fois que je dois travailler autant pour changer\"",
+      "summaryFr": "Oscar Piastri affirme avoir jamais autant travaillé dans sa carrière pour s'adapter à la nouvelle voiture de F1 2026. Il souligne que le style de pilotage a subi une remise à plat fondamentale. Son fin de saison se conclut par trois podiums consécutifs, dont deux troisièmes places et une deuxième place à Abu Dhabi.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-26T13:36:00.145231+00:00"
+    },
     {
       "id": "02cc97bf6756bee284af",
       "title": "Le come-back surprise de Villeneuve qui a stoppé un jeune Français",
@@ -3342,8 +3425,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-12-04T21:02:19.021186+00:00",
-      "summaryAttemptAt": "2026-12-21T06:00:00.155683+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-26T13:36:00.544810+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -3418,8 +3501,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
-      "summaryAttemptAt": "2026-12-21T06:00:00.083052+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-26T13:36:00.328405+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -3453,8 +3536,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-12-04T08:05:22.514521+00:00",
-      "summaryAttemptAt": "2026-12-21T06:00:00.133201+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-26T13:36:00.440201+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -5123,8 +5206,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T22:38:38.587450+00:00",
-      "summaryAttemptAt": "2026-12-21T06:00:00.213048+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-26T13:36:00.586714+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -10474,8 +10557,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-31T21:45:47.958537+00:00",
-      "summaryAttemptAt": "2026-12-21T06:00:00.031613+00:00",
-      "summaryAttempts": 9,
+      "summaryAttemptAt": "2026-12-26T13:36:00.214297+00:00",
+      "summaryAttempts": 10,
       "summaryError": "source_unavailable"
     },
     {
@@ -12665,8 +12748,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-18T04:49:03.617944+00:00",
-      "summaryAttemptAt": "2026-12-21T15:56:14.321499+00:00",
-      "summaryAttempts": 17,
+      "summaryAttemptAt": "2026-12-26T13:36:00.760194+00:00",
+      "summaryAttempts": 18,
       "summaryError": "source_unavailable"
     },
     {
@@ -15301,8 +15384,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-02T06:44:23.694624+00:00",
-      "summaryAttemptAt": "2026-12-21T06:00:00.262112+00:00",
-      "summaryAttempts": 24,
+      "summaryAttemptAt": "2026-12-26T13:36:00.706311+00:00",
+      "summaryAttempts": 25,
       "summaryError": "source_unavailable"
     },
     {
@@ -15569,8 +15652,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-30T18:41:19.518325+00:00",
-      "summaryAttemptAt": "2026-12-21T05:59:59.984051+00:00",
-      "summaryAttempts": 25,
+      "summaryAttemptAt": "2026-12-26T13:36:00.145265+00:00",
+      "summaryAttempts": 26,
       "summaryError": "source_unavailable"
     },
     {
@@ -19363,10 +19446,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
+    "created": 4,
+    "failed": 8,
     "pending": 134,
-    "checkedAt": "2026-12-26T06:23:11.079169+00:00"
+    "checkedAt": "2026-12-26T13:36:00.825597+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
