@@ -1,24 +1,66 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-26T13:33:09.281608+00:00",
+  "collectedAt": "2026-12-26T22:10:17.794604+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-26T13:33:09.281608+00:00"
+      "checkedAt": "2026-12-26T22:10:17.794604+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-26T13:33:09.281608+00:00"
+      "checkedAt": "2026-12-26T22:10:17.794604+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "f3749c51e5dc060f0a48",
+      "title": "Bilan F1 2026 : Cadillac cale après des débuts honorables",
+      "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-cadillac-debuts-honorables-cale-progression/10884909/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-26T15:55:33+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-26T22:10:17.794604+00:00",
+      "summaryAttemptAt": "2026-12-26T22:10:18.446758+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Cadillac fait son entrée en F1 mais reste en lanterne rouge",
+      "summaryFr": "Cadillac a réussi à se qualifier pour la F1 2026 après des débuts honorables, mais reste en lanterne rouge. La complexité du règlement 2026 et les limites budgétaires ont freiné ses performances. Le groupe ne parvient pas à concurrencer les écuries leader.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-26T22:10:48.159878+00:00"
+    },
+    {
+      "id": "538e11bca430eeaec85b",
+      "title": "\"Il ne les rabaissait pas\" : comment Vettel a inspiré Ricciardo envers Renault",
+      "url": "https://fr.motorsport.com/f1/news/ricciardo-retient-vettel-ne-rabaissait-pas-renault/10884979/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-26T14:31:17+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-26T22:10:17.794604+00:00",
+      "summaryAttemptAt": "2026-12-26T22:10:48.159925+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ricciardo promu à Red Bull en 2014 : un écart de puissance avec le moteur Renault",
+      "summaryFr": "Lors de sa promotion à Red Bull en 2014, Daniel Ricciardo a fait face à un moteur Renault moins puissant que celui de Mercedes. L'écurie, sortie de quatre doubles titres, a du mal à s'adapter à la nouvelle ère des V6 turbo hybrides.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-26T22:11:18.715902+00:00"
+    },
     {
       "id": "1230bbbb0dbbf187d652",
       "title": "Honda explique pourquoi sa \"technologie unique\" ne fonctionne plus en F1",
@@ -27,8 +69,6 @@
       "language": "fr",
       "publishedAt": "2026-12-26T11:00:03+00:00",
       "topics": [
-        "ecuries",
-        "pilotes",
         "competition"
       ],
       "firstSeenAt": "2026-12-26T13:33:09.281608+00:00",
@@ -49,8 +89,7 @@
       "language": "fr",
       "publishedAt": "2026-12-26T08:37:20+00:00",
       "topics": [
-        "ecuries",
-        "competition"
+        "ecuries"
       ],
       "firstSeenAt": "2026-12-26T13:33:09.281608+00:00",
       "summaryAttemptAt": "2026-12-26T13:33:54.245929+00:00",
@@ -70,7 +109,7 @@
       "language": "en",
       "publishedAt": "2026-12-26T07:54:39+00:00",
       "topics": [
-        "pilotes"
+        "competition"
       ],
       "firstSeenAt": "2026-12-26T13:33:09.281608+00:00",
       "summaryAttemptAt": "2026-12-26T13:34:36.621183+00:00",
@@ -1016,8 +1055,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-17T13:33:18.467921+00:00",
-      "summaryAttemptAt": "2026-12-22T00:52:18.284598+00:00",
-      "summaryAttempts": 2,
+      "summaryAttemptAt": "2026-12-26T22:11:37.325471+00:00",
+      "summaryAttempts": 3,
       "summaryError": "invalid_length"
     },
     {
@@ -1280,9 +1319,9 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-15T14:14:01.101332+00:00",
-      "summaryAttemptAt": "2026-12-22T00:52:45.786535+00:00",
-      "summaryAttempts": 2,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-26T22:11:57.126326+00:00",
+      "summaryAttempts": 3,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "55f765e0de9be7a0f613",
@@ -6930,8 +6969,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-17T21:08:34.746401+00:00",
-      "summaryAttemptAt": "2026-12-21T15:56:37.472528+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-26T22:11:37.220186+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -6946,8 +6985,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-17T21:08:34.746401+00:00",
-      "summaryAttemptAt": "2026-12-21T15:56:37.501133+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-26T22:11:37.284423+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -7340,8 +7379,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-13T19:54:35.795339+00:00",
-      "summaryAttemptAt": "2026-12-21T15:56:14.395275+00:00",
-      "summaryAttempts": 6,
+      "summaryAttemptAt": "2026-12-26T22:11:18.808544+00:00",
+      "summaryAttempts": 7,
       "summaryError": "source_unavailable"
     },
     {
@@ -9171,8 +9210,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-05T10:14:41.036565+00:00",
-      "summaryAttemptAt": "2026-12-21T15:56:37.436765+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-26T22:11:37.137748+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -12387,8 +12426,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-21T17:25:22.009933+00:00",
-      "summaryAttemptAt": "2026-12-22T00:53:31.891816+00:00",
-      "summaryAttempts": 15,
+      "summaryAttemptAt": "2026-12-26T22:11:57.268179+00:00",
+      "summaryAttempts": 16,
       "summaryError": "source_unavailable"
     },
     {
@@ -12540,8 +12579,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-20T11:53:22.128116+00:00",
-      "summaryAttemptAt": "2026-12-21T15:56:14.476373+00:00",
-      "summaryAttempts": 16,
+      "summaryAttemptAt": "2026-12-26T22:11:18.964479+00:00",
+      "summaryAttempts": 17,
       "summaryError": "invalid_length"
     },
     {
@@ -12887,8 +12926,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-16T11:41:01.657698+00:00",
-      "summaryAttemptAt": "2026-12-21T15:56:14.363729+00:00",
-      "summaryAttempts": 18,
+      "summaryAttemptAt": "2026-12-26T22:11:18.715945+00:00",
+      "summaryAttempts": 19,
       "summaryError": "source_unavailable"
     },
     {
@@ -12922,8 +12961,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-10-16T11:41:01.657698+00:00",
-      "summaryAttemptAt": "2026-12-21T15:56:14.422856+00:00",
-      "summaryAttempts": 18,
+      "summaryAttemptAt": "2026-12-26T22:11:18.868623+00:00",
+      "summaryAttempts": 19,
       "summaryError": "source_unavailable"
     },
     {
@@ -19446,10 +19485,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 4,
-    "failed": 8,
+    "created": 2,
+    "failed": 10,
     "pending": 134,
-    "checkedAt": "2026-12-26T13:36:00.825597+00:00"
+    "checkedAt": "2026-12-26T22:11:57.315350+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
