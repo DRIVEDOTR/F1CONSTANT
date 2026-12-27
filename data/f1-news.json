@@ -1,24 +1,103 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-27T06:08:32.576400+00:00",
+  "collectedAt": "2026-12-27T13:43:51.406786+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-27T06:08:32.576400+00:00"
+      "checkedAt": "2026-12-27T13:43:51.406786+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-27T06:08:32.576400+00:00"
+      "checkedAt": "2026-12-27T13:43:51.406786+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "83f27786c4b1e5bfcbe6",
+      "title": "Bilan F1 2026 : Le cauchemar d'Aston Martin avec Honda",
+      "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-aston-martin-cauchemar-avec-honda/10884958/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-27T13:28:56+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-27T13:43:51.406786+00:00",
+      "summaryAttemptAt": "2026-12-27T13:43:52.012795+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Aston Martin en cauchemar en 2026 avec Honda",
+      "summaryFr": "Adrian Newey a reconnu que l'année 2026 serait difficile pour Aston Martin, en raison du nouveau partenariat avec Honda et d'un règlement inédit pour les châssis et les groupes propulseurs. Le bilan de la saison reste à évaluer.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-27T13:44:39.733263+00:00"
+    },
+    {
+      "id": "ac130900139a95096b2a",
+      "title": "Exclusif - Verstappen révèle à quel point il a été proche de quitter la F1",
+      "url": "https://fr.motorsport.com/f1/news/max-verstappen-revele-reflexion-quitter-f1-2026/10885134/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-27T11:45:44+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-27T13:43:51.406786+00:00",
+      "summaryAttemptAt": "2026-12-27T13:44:39.733289+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "09f41b5fc52b78392252",
+      "title": "Cet aspect du règlement F1 2026 qui a finalement déjoué les pronostics",
+      "url": "https://fr.motorsport.com/f1/news/aspect-reglement-2026-dejoue-pronostics/10885054/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-27T11:00:04+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-27T13:43:51.406786+00:00",
+      "summaryAttemptAt": "2026-12-27T13:45:26.562064+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Un aspect du règlement F1 2026 qui a déjoué les pronostics",
+      "summaryFr": "Face aux profonds changements du règlement technique en 2026, les équipes s'inquiétaient du risque de courses plus artificielles, liées à une augmentation de la puissance électrique et à un manque d'énergie dans les F1 2026. Une autre préoccupation portait sur l'impact des modifications sur les performances aérodynamiques.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-27T13:46:17.084323+00:00"
+    },
+    {
+      "id": "7528ac6c8f535afc7aae",
+      "title": "Irvine et la Ferrari de 1996 : \"Une sacrée horreur, et Schumacher a gagné avec !\"",
+      "url": "https://fr.motorsport.com/f1/news/eddie-irvine-ferrari-1996-horreur-michael-schumacher/10884674/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-27T07:30:46+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-27T13:43:51.406786+00:00",
+      "summaryAttemptAt": "2026-12-27T13:46:17.084346+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Irvine dénonce la Ferrari 1996 : \"Une sacrée horreur, et Schumacher a gagné avec !\"",
+      "summaryFr": "Eddie Irvine a qualifié la Ferrari de 1996 de pire monoplace de sa carrière, sauf pour la performance de Schumacher. Il affirme que la capacité de son ancien coéquipier à gagner montre son domination. Schumacher, venu de Benetton, a rejoint Ferrari cette saison-là.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-27T13:47:06.086087+00:00"
+    },
     {
       "id": "f3749c51e5dc060f0a48",
       "title": "Bilan F1 2026 : Cadillac cale après des débuts honorables",
@@ -2818,8 +2897,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
-      "summaryAttemptAt": "2026-12-22T23:24:31.182573+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-27T13:47:46.812916+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -2853,8 +2932,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
-      "summaryAttemptAt": "2026-12-22T23:24:31.262021+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-27T13:47:46.841097+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -2928,8 +3007,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-06T20:45:16.510381+00:00",
-      "summaryAttemptAt": "2026-12-22T23:24:31.292994+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-27T13:47:46.885861+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -5126,8 +5205,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-25T21:52:06.381863+00:00",
-      "summaryAttemptAt": "2026-12-22T14:31:04.343558+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-27T13:47:06.086112+00:00",
+      "summaryAttempts": 5,
       "summaryError": "unsupported_number"
     },
     {
@@ -9076,8 +9155,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-05T20:09:05.428326+00:00",
-      "summaryAttemptAt": "2026-12-22T14:31:45.599486+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-27T13:47:46.624113+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -9132,8 +9211,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-05T20:09:05.428326+00:00",
-      "summaryAttemptAt": "2026-12-22T14:31:45.627530+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-27T13:47:46.726485+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -11992,8 +12071,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-24T04:50:01.576942+00:00",
-      "summaryAttemptAt": "2026-12-22T14:31:45.645241+00:00",
-      "summaryAttempts": 14,
+      "summaryAttemptAt": "2026-12-27T13:47:46.787737+00:00",
+      "summaryAttempts": 15,
       "summaryError": "source_unavailable"
     },
     {
@@ -15579,8 +15658,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-10-01T12:45:10.444987+00:00",
-      "summaryAttemptAt": "2026-12-22T23:24:31.338099+00:00",
-      "summaryAttempts": 25,
+      "summaryAttemptAt": "2026-12-27T13:47:47.055667+00:00",
+      "summaryAttempts": 26,
       "summaryError": "source_unavailable"
     },
     {
@@ -19483,10 +19562,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 134,
-    "checkedAt": "2026-12-27T06:10:56.407694+00:00"
+    "created": 3,
+    "failed": 9,
+    "pending": 135,
+    "checkedAt": "2026-12-27T13:47:47.100763+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
