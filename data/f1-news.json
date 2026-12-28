@@ -1,24 +1,208 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-28T07:04:29.595472+00:00",
+  "collectedAt": "2026-12-28T22:48:12.182387+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-28T07:04:29.595472+00:00"
+      "checkedAt": "2026-12-28T22:48:12.182387+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 36,
-      "checkedAt": "2026-12-28T07:04:29.595472+00:00"
+      "count": 35,
+      "checkedAt": "2026-12-28T22:48:12.182387+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "fa6215ca0e55d28840f5",
+      "title": "Red Bull verrouille des contrats importants, dont celui de Pierre Waché",
+      "url": "https://fr.motorsport.com/f1/news/red-bull-verrouille-contrats-pierre-wache-ben-hodgkinson/10885355/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-28T20:39:31+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-28T22:48:12.182387+00:00",
+      "summaryAttemptAt": "2026-12-28T22:48:12.731006+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull renforce sa stabilité avec des prolongations de contrats",
+      "summaryFr": "Red Bull verrouille la stabilité de son équipe en prolongeant les contrats de Max Verstappen jusqu'à fin 2030 et de Laurent Mekies jusqu'à fin 2031. Ces décisions renforcent la continuité du duo de pilotes et du directeur d'équipe.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-28T22:48:42.869375+00:00"
+    },
+    {
+      "id": "f52abe29fc4bc495a824",
+      "title": "Bruno Senna ne voit \"aucune raison\" pour qu'une femme ne soit pas en F1",
+      "url": "https://fr.motorsport.com/f1/news/bruno-senna-aucune-raison-empeche-femme-championne-f1/10885333/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-28T17:31:00+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-28T22:48:12.182387+00:00",
+      "summaryAttemptAt": "2026-12-28T22:48:42.869403+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Bruno Senna : aucune raison pour qu'une femme ne soit pas championne de F1",
+      "summaryFr": "Bruno Senna affirme ne voir aucune raison pour qu'une femme ne devienne pas championne du monde de Formule 1. Il est convaincu que la possibilité d'une femme disputant une saison complète est tout à fait viable.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-28T22:49:11.339220+00:00"
+    },
+    {
+      "id": "1125e8e1f7744f15685f",
+      "title": "Comment Jules Bianchi a ouvert les portes de Ferrari à Charles Leclerc",
+      "url": "https://fr.motorsport.com/f1/news/comment-jules-bianchi-ouvert-portes-ferrari-charles-leclerc/10885235/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-28T16:42:12+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-28T22:48:12.182387+00:00",
+      "summaryAttemptAt": "2026-12-28T22:49:11.339248+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "L'héritage de Jules Bianchi influence l'arrivée de Charles Leclerc à Ferrari",
+      "summaryFr": "Massimo Rivola, ancien directeur de la Ferrari Driver Academy, a déclaré que l'héritage de Jules Bianchi avait marqué l'histoire récente de la Scuderia avant que Charles Leclerc ne rejoint l'écurie. L'impact du pilote français sur la culture de Ferrari est souligné dans un échange sur le podcast Il Fienile.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-28T22:49:41.764574+00:00"
+    },
+    {
+      "id": "72038ea759580b22e1dc",
+      "title": "Horner in the running to be Ferrari team boss",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/cqd00j2734pxo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-28T16:25:32+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-28T22:48:12.182387+00:00",
+      "summaryAttemptAt": "2026-12-28T22:49:41.764599+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Horner en course pour devenir patron de Ferrari",
+      "summaryFr": "Ferrari approche Christian Horner, ancien directeur de Red Bull Racing, pour le poste vacante de chef d'équipe. Ce mouvement reste une rumeur sans confirmation officielle.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-28T22:50:04.522309+00:00"
+    },
+    {
+      "id": "144d400057f88d7894e3",
+      "title": "Bilan F1 2026 : Williams n'a pas tenu ses promesses",
+      "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-williams-pas-tenu-promesses/10885056/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-28T15:12:09+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-28T22:48:12.182387+00:00",
+      "summaryAttemptAt": "2026-12-28T22:50:04.522338+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Williams ne tient pas ses promesses en 2026",
+      "summaryFr": "Williams a été l'une des déceptions de la saison 2026, en chutant au neuvième rang avec seulement 16 points. Les promesses du directeur James Vowles ne sont pas été réalisées.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-28T22:50:30.645865+00:00"
+    },
+    {
+      "id": "73ef785a44ce0a411d12",
+      "title": "La suite du film F1 avec Brad Pitt attendue pour 2029",
+      "url": "https://fr.motorsport.com/f1/news/suite-film-f1-attendue-2029/10885305/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-28T14:20:33+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-28T22:48:12.182387+00:00",
+      "summaryAttemptAt": "2026-12-28T22:50:30.645892+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Une suite de F1 avec Brad Pitt prévue pour 2029",
+      "summaryFr": "Stefano Domenicali a confirmé la préparation d'une suite du film F1 avec Brad Pitt et Damson Idris. L'événement est attendu pour 2029, selon une rumeur évoquée lors d'une interview sur Myrta Confidential.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-28T22:50:59.165467+00:00"
+    },
+    {
+      "id": "0f3d553a314815252405",
+      "title": "La série \"Harry Potter\" s'inspire de la F1 des années 90 pour le Quidditch",
+      "url": "https://fr.motorsport.com/culture/news/serie-harry-potter-hbo-quidditch-inspire-f1-1990/10885277/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-28T12:33:38+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-28T22:48:12.182387+00:00",
+      "summaryAttemptAt": "2026-12-28T22:50:59.165493+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "9762117908a44f583eed",
+      "title": "Les trois éléments derrière le début de saison difficile de Red Bull en 2026",
+      "url": "https://fr.motorsport.com/f1/news/red-bull-trois-elements-derriere-debut-saison-2026-difficile/10885209/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-28T10:38:50+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-28T22:48:12.182387+00:00",
+      "summaryAttemptAt": "2026-12-28T22:51:19.552645+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull en difficulté au début de la saison 2026",
+      "summaryFr": "Red Bull a connu un début de saison difficile en 2026, sans aucun podium lors des quatre premiers Grands Prix. Max Verstappen a été longtemps englué dans les performances, malgré un favori des bookmakers pour un cinquième titre mondial en 2027.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-28T22:51:48.732157+00:00"
+    },
+    {
+      "id": "451287b0338e1487eff5",
+      "title": "Pierre Gasly explique ce qui a freiné Alpine en 2026",
+      "url": "https://fr.motorsport.com/f1/news/pierre-gasly-explique-ce-qui-a-freine-alpine-2026/10885210/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-28T08:44:33+00:00",
+      "topics": [
+        "ecuries",
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-28T22:48:12.182387+00:00",
+      "summaryAttemptAt": "2026-12-28T22:51:48.732181+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Gasly dévoile la cause du ralentissement d'Alpine en 2026",
+      "summaryFr": "Pierre Gasly a expliqué que l'installation du motorhome d'Alpine au bout du paddock a freiné l'écurie en 2026. Il a qualifié ce moment de 'dernier walk of shame'. La situation est liée au classement constructeurs 2025, qui a été bouclé à un niveau insuffisant.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-28T22:52:19.882617+00:00"
+    },
     {
       "id": "2342b1704b37bb8cfe4d",
       "title": "Pérez pointe l'ampleur des lacunes de l'infrastructure Cadillac en F1",
@@ -2174,8 +2358,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-12-10T03:24:03.725941+00:00",
-      "summaryAttemptAt": "2026-12-23T14:10:00.243355+00:00",
-      "summaryAttempts": 3,
+      "summaryAttemptAt": "2026-12-28T22:52:19.882641+00:00",
+      "summaryAttempts": 4,
       "summaryError": "source_unavailable"
     },
     {
@@ -4983,8 +5167,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-27T08:51:41.604524+00:00",
-      "summaryAttemptAt": "2026-12-23T14:10:00.293667+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-28T22:52:20.025472+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -9057,8 +9241,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-06T19:35:21.812943+00:00",
-      "summaryAttemptAt": "2026-12-23T14:10:00.323402+00:00",
-      "summaryAttempts": 8,
+      "summaryAttemptAt": "2026-12-28T22:52:20.150632+00:00",
+      "summaryAttempts": 9,
       "summaryError": "source_unavailable"
     },
     {
@@ -19579,10 +19763,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 135,
-    "checkedAt": "2026-12-28T07:06:39.486982+00:00"
+    "created": 8,
+    "failed": 4,
+    "pending": 136,
+    "checkedAt": "2026-12-28T22:52:20.210493+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
