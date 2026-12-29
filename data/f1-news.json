@@ -1,24 +1,161 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-29T07:29:02.589442+00:00",
+  "collectedAt": "2026-12-29T20:14:10.379082+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-29T07:29:02.589442+00:00"
+      "checkedAt": "2026-12-29T20:14:10.379082+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
-      "count": 35,
-      "checkedAt": "2026-12-29T07:29:02.589442+00:00"
+      "count": 36,
+      "checkedAt": "2026-12-29T20:14:10.379082+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "2122d1e2a496d2b75545",
+      "title": "\"Alors je suis un peu le Pogacar de la F1 !\" : Verstappen ironise sur les courses yo-yo",
+      "url": "https://fr.motorsport.com/f1/news/verstappen-pogacar-f1-courses-yo-yo/10885401/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-29T17:51:24+00:00",
+      "topics": [
+        "pilotes",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-29T20:14:10.379082+00:00",
+      "summaryAttemptAt": "2026-12-29T20:14:10.935054+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Verstappen ironise sur les courses yo-yo",
+      "summaryFr": "Max Verstappen se moque de la réglementation F1, affirmant qu'il sait parfaitement gérer l'énergie. Le Grand Prix de Las Vegas a enregistré 352 dépassements, comparés par Pierre Gasly à une étape du Tour de France.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-29T20:14:48.886675+00:00"
+    },
+    {
+      "id": "1275b6e10793a7d361a3",
+      "title": "Bilan F1 2026 : Audi a fait une arrivée solide mais discrète",
+      "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-audi-arrivee-solide-mais-discrete/10885175/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-29T13:46:22+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-29T20:14:10.379082+00:00",
+      "summaryAttemptAt": "2026-12-29T20:14:48.886700+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Audi débute en F1 avec une présence discrète et honnête",
+      "summaryFr": "Audi a lancé sa participation en Formule 1 avec un début solide mais discret. La marque allemande a été la première à rouler en janvier, lors d'un shakedown avant les essais privés de Barcelone. Son entrée s'est faite en silence, sans spectaculaire.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-29T20:15:26.877694+00:00"
+    },
+    {
+      "id": "30979aa30486c523974b",
+      "title": "Max Verstappen élu pilote de l'année par les patrons d'écurie",
+      "url": "https://fr.motorsport.com/f1/news/top-10-pilotes-2026-selon-patrons-ecurie/10885428/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-29T12:25:21+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-29T20:14:10.379082+00:00",
+      "summaryAttemptAt": "2026-12-29T20:15:26.877716+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Max Verstappen élu pilote de l'année par les patrons d'écurie",
+      "summaryFr": "Max Verstappen a reçu le titre de pilote de l'année 2026 selon un sondage mené par les directeurs d'écurie. Neuf sur onze dirigeants ont participé à l'élaboration du classement, sans que le titre mondial soit en jeu. Cette reconnaissance reflète l'appréciation du paddock.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-29T20:16:06.098649+00:00"
+    },
+    {
+      "id": "78c6c28284592e39da02",
+      "title": "Pérez a \"sous-estimé\" l'importance d'un bon environnement durant sa carrière",
+      "url": "https://fr.motorsport.com/f1/news/sergio-perez-sous-estime-importance-environnement-carriere/10885318/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-29T10:37:46+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-29T20:14:10.379082+00:00",
+      "summaryAttemptAt": "2026-12-29T20:16:06.098674+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Pérez souligne l'importance d'un bon environnement dans sa carrière",
+      "summaryFr": "Sergio Pérez a déclaré qu'il avait sous-estimé l'impact d'un bon environnement au sein d'une équipe pendant sa carrière. Il a remporté cinq Grands Prix avec Red Bull avant d'être écarté fin 2024 après une saison marquée par des difficultés relationnelles.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-29T20:16:44.774869+00:00"
+    },
+    {
+      "id": "8d7a80ab985f1c6bd2de",
+      "title": "From dream debut to Vegas heartbreak - Lindblad's first F1 season",
+      "url": "https://www.bbc.co.uk/sport/formula1/articles/c9y7rrpyyzlmo",
+      "source": "BBC Sport",
+      "language": "en",
+      "publishedAt": "2026-12-29T08:59:30+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-29T20:14:10.379082+00:00",
+      "summaryAttemptAt": "2026-12-29T20:16:44.774891+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Du rêve de débuts à la déception de Las Vegas - La première saison de Lindblad en F1",
+      "summaryFr": "Arvid Lindblad revient sur son premier saison en Formule 1, marquée par une émotion au premier rendez-vous à Melbourne et par une erreur décisive à Las Vegas. Le parcours a été marqué par des hauts et des bas, sans résultat concluant.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-29T20:17:19.365084+00:00"
+    },
+    {
+      "id": "2e0438e732a5573a6fe7",
+      "title": "Mick Schumacher : Aller en IndyCar était \"la meilleure décision\"",
+      "url": "https://fr.motorsport.com/indycar/news/mick-schumacher-indycar-meilleure-decision/10885340/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-29T08:56:45+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-29T20:14:10.379082+00:00",
+      "summaryAttemptAt": "2026-12-29T20:17:19.365109+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Mick Schumacher : passer en IndyCar était \"la meilleure décision\"",
+      "summaryFr": "Un an après son départ de la Formule 1, Mick Schumacher affirme que son passage en IndyCar, après une expérience au WEC, représente la meilleure décision de sa carrière. Ce choix marque une rupture claire avec la Formule 1, qu'il qualifie de finale de sa voie.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-29T20:17:56.605402+00:00"
+    },
+    {
+      "id": "c5604d0687749f1c24b4",
+      "title": "Notre top 10 des pilotes de Formule 1 en 2026",
+      "url": "https://fr.motorsport.com/f1/news/top-10-pilotes-formule-1-2026/10885080/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-29T07:36:46+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-29T20:14:10.379082+00:00",
+      "summaryAttemptAt": "2026-12-29T20:17:56.605425+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
     {
       "id": "fa6215ca0e55d28840f5",
       "title": "Red Bull verrouille des contrats importants, dont celui de Pierre Waché",
@@ -977,9 +1114,9 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-12-19T12:36:17.769445+00:00",
-      "summaryAttemptAt": "2026-12-23T23:20:55.139744+00:00",
-      "summaryAttempts": 2,
-      "summaryError": "copied_passage"
+      "summaryAttemptAt": "2026-12-29T20:18:24.044313+00:00",
+      "summaryAttempts": 3,
+      "summaryError": "source_unavailable"
     },
     {
       "id": "8de7e290601fdc5c5479",
@@ -9746,8 +9883,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-03T19:40:29.251985+00:00",
-      "summaryAttemptAt": "2026-12-23T23:21:42.355068+00:00",
-      "summaryAttempts": 9,
+      "summaryAttemptAt": "2026-12-29T20:18:24.272533+00:00",
+      "summaryAttempts": 10,
       "summaryError": "source_unavailable"
     },
     {
@@ -9781,8 +9918,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-11-03T19:40:29.251985+00:00",
-      "summaryAttemptAt": "2026-12-24T06:28:30.357692+00:00",
-      "summaryAttempts": 9,
+      "summaryAttemptAt": "2026-12-29T20:18:24.344032+00:00",
+      "summaryAttempts": 10,
       "summaryError": "source_unavailable"
     },
     {
@@ -11060,8 +11197,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-30T22:31:54.659813+00:00",
-      "summaryAttemptAt": "2026-12-23T23:21:42.238988+00:00",
-      "summaryAttempts": 10,
+      "summaryAttemptAt": "2026-12-29T20:18:24.100580+00:00",
+      "summaryAttempts": 11,
       "summaryError": "source_unavailable"
     },
     {
@@ -11988,8 +12125,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-10-25T11:49:49.532622+00:00",
-      "summaryAttemptAt": "2026-12-23T23:21:42.299126+00:00",
-      "summaryAttempts": 14,
+      "summaryAttemptAt": "2026-12-29T20:18:24.176119+00:00",
+      "summaryAttempts": 15,
       "summaryError": "source_unavailable"
     },
     {
@@ -19756,10 +19893,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 136,
-    "checkedAt": "2026-12-29T07:31:15.920029+00:00"
+    "created": 6,
+    "failed": 6,
+    "pending": 137,
+    "checkedAt": "2026-12-29T20:18:24.399180+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
