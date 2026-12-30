@@ -1,24 +1,164 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-30T06:55:07.858336+00:00",
+  "collectedAt": "2026-12-30T19:46:21.669656+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-30T06:55:07.858336+00:00"
+      "checkedAt": "2026-12-30T19:46:21.669656+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-30T06:55:07.858336+00:00"
+      "checkedAt": "2026-12-30T19:46:21.669656+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "cc1fbea94e371c2510ad",
+      "title": "Ben Sulayem songe à plafonner les salaires des pilotes de F1",
+      "url": "https://fr.motorsport.com/f1/news/f1-ben-sulayem-plafonnement-salaires-pilotes/10885628/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-30T16:21:48+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-30T19:46:21.669656+00:00",
+      "summaryAttemptAt": "2026-12-30T19:46:22.530665+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ben Sulayem suggère de plafonner les salaires des pilotes de F1",
+      "summaryFr": "Mohammed Ben Sulayem, président de la FIA, envisage de limiter les salaires des pilotes de Formule 1, une proposition qu'il admet pourrait lui valoir une nouvelle vague d'impopularité. La question a été évoquée lors du World Sports Summit de Dubaï.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-30T19:47:10.733771+00:00"
+    },
+    {
+      "id": "c6ad9f41f4a4dc99931b",
+      "title": "Bilan F1 2026 : Haas progresse malgré une saison agitée",
+      "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-haas-progresse-malgre-saison-agitee/10885336/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-30T16:03:57+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-30T19:46:21.669656+00:00",
+      "summaryAttemptAt": "2026-12-30T19:47:10.733802+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Haas progresse malgré une saison agitée",
+      "summaryFr": "L'écurie américaine affiche une dynamique positive au début de la saison 2026, montrant qu'elle parvient à produire une monoplace compétitive. Cependant, les performances globales restent sujettes à déception.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-30T19:47:51.605466+00:00"
+    },
+    {
+      "id": "5328dcbab2880c1d5443",
+      "title": "De la bourde de Bakou au rebond, Colapinto dresse son bilan 2026",
+      "url": "https://fr.motorsport.com/f1/news/franco-colapinto-bourde-bakou-rebond-bilan-f1-2026/10885545/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-30T14:12:14+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-30T19:46:21.669656+00:00",
+      "summaryAttemptAt": "2026-12-30T19:47:51.605496+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Colapinto revisite son bilan 2026 après une saison hésitante",
+      "summaryFr": "Franco Colapinto, 23 ans, termine douzième du championnat 2026 avec neuf points marqués. Sa saison est marquée par des hauts et des bas, malgré une présence régulière au classement. Le contexte de débats sur le nouveau règlement a influencé les performances.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-30T19:48:38.281922+00:00"
+    },
+    {
+      "id": "a743faf4760195cac6a2",
+      "title": "Sepang dément toute discussion pour ouvrir la saison 2027 de F1",
+      "url": "https://fr.motorsport.com/f1/news/sepang-dement-discussions-ouverture-saison-f1-2027/10885598/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-30T12:53:59+00:00",
+      "topics": [
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-30T19:46:21.669656+00:00",
+      "summaryAttemptAt": "2026-12-30T19:48:38.281951+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "copied_passage"
+    },
+    {
+      "id": "1546c30d68225b69614e",
+      "title": "Le gros coup de pression de Ben Sulayem sur les pilotes pour courir au Moyen-Orient",
+      "url": "https://fr.motorsport.com/f1/news/f1-ben-sulayem-pression-pilotes-qatar-abu-dhabi/10885586/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-30T12:23:43+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-30T19:46:21.669656+00:00",
+      "summaryAttemptAt": "2026-12-30T19:49:26.163199+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Rumeur sur un changement de dates pour le Grand Prix du Qatar en 2027",
+      "summaryFr": "Des détails sur la fin de saison 2026 resurgissent, avec des échanges sur une possible interversion entre le Grand Prix d'Arabie saoudite et celui du Qatar. Ce sujet reste une rumeur, sans confirmation officielle.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-30T19:50:10.149939+00:00"
+    },
+    {
+      "id": "5405a77c2cb6fbc9e9b1",
+      "title": "Red Bull explique le mystérieux problème de Verstappen en 2026",
+      "url": "https://fr.motorsport.com/f1/news/red-bull-mystere-degradation-rb22-verstappen-2026/10885546/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-30T10:00:04+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-30T19:46:21.669656+00:00",
+      "summaryAttemptAt": "2026-12-30T19:50:10.149970+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull précise la dégradation des performances de la RB22",
+      "summaryFr": "Max Verstappen a souligné la dégradation des performances de sa RB22 lors des qualifications à Monza. La red Bull n'a pas encore donné de détail sur la cause de ce phénomène, qui pourrait être lié à la stabilité du groupe propulseur ou à l'efficacité de l'aileron avant et de l'aileron arrière.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-30T19:50:56.593534+00:00"
+    },
+    {
+      "id": "f5d4f03427be51ca87d6",
+      "title": "Les 50 ans de Williams mêleront fierté et culpabilité en 2027",
+      "url": "https://fr.motorsport.com/f1/news/50-ans-williams-meler-fierte-et-culpabilite/10885394/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-30T08:51:19+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-30T19:46:21.669656+00:00",
+      "summaryAttemptAt": "2026-12-30T19:50:56.593565+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Williams fêtera ses 50 ans en 2027 avec W50 Live",
+      "summaryFr": "La saison 2027 marquera le 50e anniversaire de Williams, qui célébrera cet événement à Londres avec un événement pour les fans nommé W50 Live. L'écurie exprime des sentiments mitigés face à ce cap historique.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-30T19:51:40.986707+00:00"
+    },
     {
       "id": "2122d1e2a496d2b75545",
       "title": "\"Alors je suis un peu le Pogacar de la F1 !\" : Verstappen ironise sur les courses yo-yo",
@@ -4818,8 +4958,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-29T07:45:02.884420+00:00",
-      "summaryAttemptAt": "2026-12-24T19:03:42.782890+00:00",
-      "summaryAttempts": 4,
+      "summaryAttemptAt": "2026-12-30T19:52:22.677880+00:00",
+      "summaryAttempts": 5,
       "summaryError": "source_unavailable"
     },
     {
@@ -6262,8 +6402,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-11-22T07:09:56.059368+00:00",
-      "summaryAttemptAt": "2026-12-24T19:03:09.698480+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-30T19:51:40.986743+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -17254,8 +17394,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-09-24T18:37:29.896120+00:00",
-      "summaryAttemptAt": "2026-12-24T19:03:09.764200+00:00",
-      "summaryAttempts": 27,
+      "summaryAttemptAt": "2026-12-30T19:51:41.075872+00:00",
+      "summaryAttempts": 28,
       "summaryError": "unsupported_number"
     },
     {
@@ -17390,8 +17530,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-23T18:37:25.131118+00:00",
-      "summaryAttemptAt": "2026-12-24T19:03:42.702500+00:00",
-      "summaryAttempts": 27,
+      "summaryAttemptAt": "2026-12-30T19:52:22.621615+00:00",
+      "summaryAttempts": 28,
       "summaryError": "source_unavailable"
     },
     {
@@ -17465,8 +17605,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-23T18:37:25.131118+00:00",
-      "summaryAttemptAt": "2026-12-24T19:03:42.905601+00:00",
-      "summaryAttempts": 27,
+      "summaryAttemptAt": "2026-12-30T19:52:22.747938+00:00",
+      "summaryAttempts": 28,
       "summaryError": "source_unavailable"
     },
     {
@@ -19893,10 +20033,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 137,
-    "checkedAt": "2026-12-30T06:56:17.583439+00:00"
+    "created": 6,
+    "failed": 6,
+    "pending": 138,
+    "checkedAt": "2026-12-30T19:52:22.811894+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
