@@ -1,0 +1,75 @@
+/* Season hub. Scoped to preserve the original 2026 atlas and arcade. */
+.s27{--s-ink:#17202d;--s-dim:#566474;--s-line:#dce1e8;--s-accent:#d71935;--s-light:#f5f7fa;color:var(--s-ink)}
+.s27[data-series="academy"]{--s-accent:#6142b8}
+.s27[data-series="fe"]{--s-accent:#007d91}
+.s27 *{box-sizing:border-box}
+.s27 h2,.s27 h3,.s27 p{margin:0}
+.s27 h2{font-size:clamp(1.7rem,3.8vw,3rem);line-height:1.04;letter-spacing:-.04em}
+.s27 h3{font-size:1.14rem;line-height:1.25}
+.s27 p{line-height:1.55}
+.s27 a{color:inherit;text-underline-offset:3px}
+.s27 button,.s27 select,.s27 input{font:inherit}
+.s27 button{cursor:pointer;border:1px solid var(--s-line);border-radius:8px;background:#fff;color:var(--s-ink);padding:10px 14px;font-weight:700}
+.s27 button:hover,.s27 button:focus-visible{border-color:var(--s-accent);color:var(--s-accent)}
+.s27 button[aria-pressed=true],.s27 .s27-primary{background:var(--s-accent);border-color:var(--s-accent);color:#fff}
+.s27 .s27-hero{position:relative;overflow:hidden;padding:clamp(20px,4vw,36px);border-radius:20px;background:linear-gradient(120deg,#10151f,#232d3c);color:#fff;margin-bottom:18px;border-left:6px solid var(--s-accent)}
+.s27 .s27-hero:after{content:"";position:absolute;inset:0 0 0 55%;pointer-events:none;background:repeating-linear-gradient(130deg,transparent 0 14px,#ffffff08 15px 16px,transparent 17px 30px)}
+.s27 .s27-hero>*{position:relative;z-index:1}
+.s27 .s27-hero p{margin-top:12px;max-width:70ch;color:#dce4ef}
+.s27 .s27-eyebrow{font-size:.77rem;letter-spacing:.13em;font-weight:850;text-transform:uppercase;display:block;margin-bottom:9px;color:inherit}
+.s27 .s27-actions,.s27 .s27-filters,.s27 .s27-tags,.s27 .s27-tabs{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.s27 .s27-actions{margin-top:16px}
+.s27 .s27-stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:17px 0}
+.s27 .s27-stat{background:#fff;border:1px solid var(--s-line);border-radius:12px;padding:14px;min-width:0}
+.s27 .s27-stat strong{font-size:1.9rem;display:block;letter-spacing:-.05em;color:var(--s-accent)}
+.s27 .s27-stat span{font-size:.8rem;color:var(--s-dim)}
+.s27 .s27-filters{margin:16px 0}
+.s27 .s27-filters input{flex:1;min-width:min(100%,210px);background:white;border:1px solid var(--s-line);border-radius:8px;padding:11px 13px;color:var(--s-ink)}
+.s27 .s27-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:12px}
+.s27 .s27-card{background:#fff;border:1px solid var(--s-line);border-radius:12px;padding:16px;min-width:0;box-shadow:0 3px 14px #131c2910;overflow:hidden}
+.s27 .s27-card.s27-team{border-top:5px solid var(--team-color,var(--s-accent))}
+.s27 .s27-card.s27-event{display:flex;flex-direction:column;gap:10px}
+.s27 .s27-card p{color:var(--s-dim);font-size:.9rem}
+.s27 .s27-card .s27-date{font-weight:800;color:var(--s-ink);font-variant-numeric:tabular-nums}
+.s27 .s27-month{margin:24px 0 10px;text-transform:capitalize}
+.s27 .s27-kicker{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:.75rem;font-weight:800;color:var(--s-dim);text-transform:uppercase;letter-spacing:.04em}
+.s27 .s27-tag{display:inline-flex;align-items:center;border-radius:4px;padding:4px 7px;font-size:.71rem;font-weight:800;line-height:1.25;background:#edf0f4;color:#344054}
+.s27 .s27-sprint{background:#ffe5c0;color:#7a4000}
+.s27 .s27-warn{background:#fff3cf;color:#765000}
+.s27 .s27-ok{background:#ddf6e8;color:#14603b}
+.s27 .s27-new{background:#e8e4ff;color:#4f319f}
+.s27 .s27-card details{border-top:1px solid var(--s-line);padding-top:10px;margin-top:auto}
+.s27 .s27-card summary{cursor:pointer;font-weight:750;color:var(--s-accent)}
+.s27 .s27-sessions{display:grid;gap:6px;margin:11px 0}
+.s27 .s27-sessions div{display:flex;justify-content:space-between;gap:8px;font-size:.85rem}
+.s27 .s27-sessions strong{white-space:nowrap}
+.s27 .s27-note{margin-top:13px;font-size:.86rem;color:var(--s-dim)}
+.s27 .s27-source{font-size:.79rem;color:var(--s-dim);margin-top:14px}
+.s27 .s27-person{display:flex;gap:12px;align-items:center}
+.s27 .s27-person img{width:78px;height:95px;object-fit:cover;object-position:top;border-radius:8px;background:var(--s-light)}
+.s27 .s27-initials{display:grid;place-items:center;flex:0 0 78px;height:95px;background:#eef0f4;border-radius:8px;font-size:1.45rem;font-weight:850;color:#49586a}
+.s27 .s27-person small{display:block;color:var(--s-dim);margin-top:4px;font-size:.8rem}
+.s27 .s27-teamline{padding:10px 0;border-bottom:1px solid var(--s-line);display:flex;justify-content:space-between;gap:6px;align-items:center;font-size:.94rem}
+.s27 .s27-teamline:last-of-type{border-bottom:0}
+.s27 .s27-next{display:flex;justify-content:space-between;align-items:center;gap:18px;background:#fff;border:1px solid var(--s-line);border-radius:12px;padding:16px;margin:14px 0}
+.s27 .s27-next strong{font-size:clamp(1.35rem,4vw,2.4rem);color:var(--s-accent);white-space:nowrap}
+.s27 .s27-homecards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;margin:14px 0}
+.s27 .s27-homecards .s27-card{border-top:4px solid var(--team-color,var(--s-accent));display:grid;gap:9px}
+.s27 .s27-homecards h3{font-size:1.25rem}
+.s27 .s27-homecards button{text-align:left}
+.s27 .s27-table-wrap{overflow:auto}
+.s27 .s27-table{width:100%;border-collapse:collapse;font-size:.9rem}
+.s27 .s27-table th,.s27 .s27-table td{padding:10px 8px;text-align:left;border-bottom:1px solid var(--s-line)}
+.s27 .s27-table td:last-child,.s27 .s27-table th:last-child{text-align:right}
+.s27 .s27-tabs{margin:15px 0}
+.s27 .s27-empty{padding:24px;background:#fff;border:1px solid var(--s-line);border-radius:12px;color:var(--s-dim)}
+.s27.legacy-bar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-bottom:14px;padding:12px;background:#fff;border:1px solid var(--s-line);border-radius:10px}
+.s27-legacy-home{margin:16px 0;border:1px solid #dce1e8;border-radius:14px;background:#fff;padding:14px}
+.s27-legacy-home>summary{cursor:pointer;font-weight:750;padding:3px}
+.s27-legacy-home>.hero{margin-top:12px}
+#seasonHome{margin-bottom:20px}
+.s27 .s27-card button{margin-top:5px}
+@media(max-width:760px){.s27 .s27-homecards{grid-template-columns:1fr}.s27 .s27-card{padding:13px}.s27 .s27-hero{border-radius:12px}.s27 .s27-next{align-items:flex-start}}
+@media(max-width:380px){.s27 .s27-next{flex-direction:column}.s27 .s27-filters button{flex:1}.s27 .s27-person img,.s27 .s27-initials{width:60px;height:76px;flex-basis:60px}}
+
+#view-home #nextGP[hidden]{display:none!important}

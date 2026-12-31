@@ -1,0 +1,1642 @@
+{
+  "schema": 1,
+  "verified": "2026-12-31",
+  "sources": {
+    "f1Calendar": {
+      "label": "Formula 1 / FIA - calendrier 2027 (16/09/2026)",
+      "url": "https://corp.formula1.com/2027-calendar-announced-with-10-sprint-events/"
+    },
+    "f1Times": {
+      "label": "Formula 1 - horaires officiels 2027",
+      "url": "https://www.formula1.com/fr-FR/latest/article/official-grand-prix-start-times-for-2027-f1-season-confirmed.1rQfmyNMmlfKoSXqRXuP6G.1rQfmyNMmlfKoSXqRXuP6G.1rQfmyNMmlfKoSXqRXuP6G"
+    },
+    "f1Grid": {
+      "label": "Formula 1 - grille complète (26/11/2026)",
+      "url": "https://www.formula1.com/en/latest/article/2027-f1-line-ups-confirmed-in-full-who-is-on-the-grid-for-next-season.4CSw0BzYUotJ459iJ8jEGX"
+    },
+    "f1Numbers": {
+      "label": "Formula 1 - numéros de course (20/12/2026)",
+      "url": "https://www.formula1.com/en/latest/article/why-each-f1-driver-chose-their-racing-number.7msNT4IyCBFVPHE8VnTRj2"
+    },
+    "aston": {
+      "label": "Formula 1 - nomination de Jonathan Wheatley (10/12/2026)",
+      "url": "https://www.formula1.com/en/latest/article/aston-martin-announce-wheatley-as-new-team-principal-in-managerial-reshuffle.6H2o0obz0nexXWW5aSGsZV"
+    },
+    "academyCalendar": {
+      "label": "F1 Academy - calendrier 2027 (09/11/2026)",
+      "url": "https://www.f1academy.com/Latest/20wcZgebNyW8DEsTvASDqz/f1-academy-reveals-2027-calendar"
+    },
+    "academyInfo": {
+      "label": "F1 Academy - présentation de la catégorie",
+      "url": "https://www.f1academy.com/About/5tFG4jMNrPG2LzxYgk5mxU/the-category"
+    },
+    "feCalendar": {
+      "label": "Formula E - calendrier révisé (12/11/2026)",
+      "url": "https://www.fiaformulae.com/en/news/races/season-13-calendar-where-will-formula-e-be-racing-in-202627"
+    },
+    "feGrid": {
+      "label": "Formula E - pilotes 2027",
+      "url": "https://www.fiaformulae.com/en/drivers"
+    },
+    "academyDriver1": {
+      "label": "F1 Academy - annonce Alba Larsen",
+      "url": "https://www.f1academy.com/Latest/iSGDz01GZU5rrs7iQrDg9/larsen-to-return-for-third-f1-academy-campaign-in-2027-with-ferrari"
+    },
+    "academyDriver2": {
+      "label": "F1 Academy - annonce Megan Bruce",
+      "url": "https://www.f1academy.com/Latest/39wMSz6a09g76vSwZcm4lj/bruce-stays-with-tag-heuer-for-second-f1-academy-campaign-in-2027"
+    },
+    "academyDriver3": {
+      "label": "F1 Academy - annonce Emma Felbermayr",
+      "url": "https://www.f1academy.com/Latest/7B44weucxvoRwksMKfVUlL/felbermayr-to-contest-third-f1-academy-campaign-with-audi-in-2027"
+    },
+    "academyDriver4": {
+      "label": "F1 Academy - annonce Jade Jacquet",
+      "url": "https://www.f1academy.com/Latest/5rslrjlRfb9lIcau62fbiK/jacquet-continues-with-williams-for-2027-f1-academy-season"
+    },
+    "academyDriver5": {
+      "label": "F1 Academy - annonce Ella Häkkinen",
+      "url": "https://www.f1academy.com/Latest/2u7iXX8rl7bDUJXchZxGBv/ella-haekkinen-joins-2027-f1-academy-grid-with-mclaren"
+    },
+    "academyDriver6": {
+      "label": "F1 Academy - annonce Esmee Kosterman",
+      "url": "https://www.f1academy.com/Latest/1FvFcOJEMcRSKcZL1jXLLR/kosterman-returns-with-lego-for-the-2027-season"
+    },
+    "academyDriver7": {
+      "label": "F1 Academy - annonce Kokoro Sato",
+      "url": "https://www.f1academy.com/Latest/VfBe0TwHGADJExQZc8HaP/kokoro-sato-lands-2027-f1-academy-seat-with-haas"
+    }
+  },
+  "series": {
+    "f1": {
+      "name": "Formule 1",
+      "season": "2027",
+      "description": "Championnat du monde de Formule 1",
+      "calendarSource": "f1Calendar",
+      "gridSource": "f1Grid",
+      "officialCalendar": "https://www.formula1.com/fr-FR/racing/2027",
+      "officialResults": "https://www.formula1.com/fr-FR/results/2027",
+      "events": [
+        {
+          "id": "bahrain",
+          "round": 1,
+          "name": "Bahreïn",
+          "city": "Sakhir",
+          "circuit": "Bahrain International Circuit",
+          "country": "Bahreïn",
+          "flag": "🇧🇭",
+          "start": "2027-03-12",
+          "end": "2027-03-14",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "15:00",
+            "qualifying": "19:00",
+            "race": "18:00"
+          },
+          "status": "confirmé",
+          "note": "Retour à Sakhir ; premier Sprint sur ce circuit.",
+          "archiveId": null,
+          "source": "f1Calendar"
+        },
+        {
+          "id": "jeddah",
+          "round": 2,
+          "name": "Arabie saoudite",
+          "city": "Djeddah",
+          "circuit": "Jeddah Corniche Circuit",
+          "country": "Arabie saoudite",
+          "flag": "🇸🇦",
+          "start": "2027-03-19",
+          "end": "2027-03-21",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "20:00",
+            "race": "21:00"
+          },
+          "status": "confirmé",
+          "note": "Retour au calendrier.",
+          "archiveId": null,
+          "source": "f1Calendar"
+        },
+        {
+          "id": "melbourne",
+          "round": 3,
+          "name": "Australie",
+          "city": "Melbourne",
+          "circuit": "Albert Park Circuit",
+          "country": "Australie",
+          "flag": "🇦🇺",
+          "start": "2027-04-02",
+          "end": "2027-04-04",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "12:00",
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "Premier Sprint à Melbourne.",
+          "archiveId": "melbourne",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "suzuka",
+          "round": 4,
+          "name": "Japon",
+          "city": "Suzuka",
+          "circuit": "Suzuka International Racing Course",
+          "country": "Japon",
+          "flag": "🇯🇵",
+          "start": "2027-04-09",
+          "end": "2027-04-11",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "11:00",
+            "qualifying": "15:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "Premier Sprint à Suzuka.",
+          "archiveId": "suzuka",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "shanghai",
+          "round": 5,
+          "name": "Chine",
+          "city": "Shanghai",
+          "circuit": "Shanghai International Circuit",
+          "country": "Chine",
+          "flag": "🇨🇳",
+          "start": "2027-04-16",
+          "end": "2027-04-18",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "shanghai",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "miami",
+          "round": 6,
+          "name": "Miami",
+          "city": "Miami",
+          "circuit": "Miami International Autodrome",
+          "country": "États-Unis",
+          "flag": "🇺🇸",
+          "start": "2027-04-30",
+          "end": "2027-05-02",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "16:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "miami",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "montreal",
+          "round": 7,
+          "name": "Canada",
+          "city": "Montréal",
+          "circuit": "Circuit Gilles‑Villeneuve",
+          "country": "Canada",
+          "flag": "🇨🇦",
+          "start": "2027-05-21",
+          "end": "2027-05-23",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "12:00",
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "Sprint de retour après celui de 2026.",
+          "archiveId": "montreal",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "monaco",
+          "round": 8,
+          "name": "Monaco",
+          "city": "Monaco",
+          "circuit": "Circuit de Monaco",
+          "country": "Monaco",
+          "flag": "🇲🇨",
+          "start": "2027-06-04",
+          "end": "2027-06-06",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "12:00",
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "Premier Sprint à Monaco.",
+          "archiveId": "monaco",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "portimao",
+          "round": 9,
+          "name": "Portugal",
+          "city": "Portimão",
+          "circuit": "Autódromo Internacional do Algarve",
+          "country": "Portugal",
+          "flag": "🇵🇹",
+          "start": "2027-06-18",
+          "end": "2027-06-20",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "Retour au calendrier.",
+          "archiveId": null,
+          "source": "f1Calendar"
+        },
+        {
+          "id": "silverstone",
+          "round": 10,
+          "name": "Grande-Bretagne",
+          "city": "Silverstone",
+          "circuit": "Silverstone Circuit",
+          "country": "Royaume-Uni",
+          "flag": "🇬🇧",
+          "start": "2027-07-02",
+          "end": "2027-07-04",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "12:00",
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "silverstone",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "spielberg",
+          "round": 11,
+          "name": "Autriche",
+          "city": "Spielberg",
+          "circuit": "Red Bull Ring",
+          "country": "Autriche",
+          "flag": "🇦🇹",
+          "start": "2027-07-09",
+          "end": "2027-07-11",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "spielberg",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "spa",
+          "round": 12,
+          "name": "Belgique",
+          "city": "Spa‑Francorchamps",
+          "circuit": "Circuit de Spa‑Francorchamps",
+          "country": "Belgique",
+          "flag": "🇧🇪",
+          "start": "2027-07-23",
+          "end": "2027-07-25",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "spa",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "hungaroring",
+          "round": 13,
+          "name": "Hongrie",
+          "city": "Budapest",
+          "circuit": "Hungaroring",
+          "country": "Hongrie",
+          "flag": "🇭🇺",
+          "start": "2027-07-30",
+          "end": "2027-08-01",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "hungaroring",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "monza",
+          "round": 14,
+          "name": "Italie",
+          "city": "Monza",
+          "circuit": "Autodromo Nazionale di Monza",
+          "country": "Italie",
+          "flag": "🇮🇹",
+          "start": "2027-09-03",
+          "end": "2027-09-05",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "12:00",
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "monza",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "madrid",
+          "round": 15,
+          "name": "Espagne",
+          "city": "Madrid",
+          "circuit": "Madring",
+          "country": "Espagne",
+          "flag": "🇪🇸",
+          "start": "2027-09-10",
+          "end": "2027-09-12",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "madrid",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "baku",
+          "round": 16,
+          "name": "Azerbaïdjan",
+          "city": "Bakou",
+          "circuit": "Baku City Circuit",
+          "country": "Azerbaïdjan",
+          "flag": "🇦🇿",
+          "start": "2027-09-24",
+          "end": "2027-09-26",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "baku",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "istanbul",
+          "round": 17,
+          "name": "Turquie",
+          "city": "Istanbul",
+          "circuit": "Istanbul Park",
+          "country": "Turquie",
+          "flag": "🇹🇷",
+          "start": "2027-10-01",
+          "end": "2027-10-03",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "provisoire",
+          "note": "Retour annoncé, sous réserve d’homologation FIA.",
+          "archiveId": null,
+          "source": "f1Calendar"
+        },
+        {
+          "id": "singapore",
+          "round": 18,
+          "name": "Singapour",
+          "city": "Singapour",
+          "circuit": "Marina Bay Street Circuit",
+          "country": "Singapour",
+          "flag": "🇸🇬",
+          "start": "2027-10-08",
+          "end": "2027-10-10",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "21:00",
+            "race": "20:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "singapore",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "austin",
+          "round": 19,
+          "name": "États-Unis",
+          "city": "Austin",
+          "circuit": "Circuit of the Americas",
+          "country": "États-Unis",
+          "flag": "🇺🇸",
+          "start": "2027-10-22",
+          "end": "2027-10-24",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "16:00",
+            "race": "15:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "austin",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "mexico",
+          "round": 20,
+          "name": "Mexico",
+          "city": "Mexico",
+          "circuit": "Autódromo Hermanos Rodríguez",
+          "country": "Mexique",
+          "flag": "🇲🇽",
+          "start": "2027-10-29",
+          "end": "2027-10-31",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "15:00",
+            "race": "14:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "mexico",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "interlagos",
+          "round": 21,
+          "name": "São Paulo",
+          "city": "São Paulo",
+          "circuit": "Autódromo José Carlos Pace",
+          "country": "Brésil",
+          "flag": "🇧🇷",
+          "start": "2027-11-05",
+          "end": "2027-11-07",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "11:00",
+            "qualifying": "15:00",
+            "race": "14:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "interlagos",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "las-vegas",
+          "round": 22,
+          "name": "Las Vegas",
+          "city": "Las Vegas",
+          "circuit": "Las Vegas Street Circuit",
+          "country": "États-Unis",
+          "flag": "🇺🇸",
+          "start": "2027-11-18",
+          "end": "2027-11-20",
+          "sprint": false,
+          "localTimes": {
+            "sprint": null,
+            "qualifying": "20:00",
+            "race": "20:00"
+          },
+          "status": "confirmé",
+          "note": "Course le samedi soir, heure locale.",
+          "archiveId": "las-vegas",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "lusail",
+          "round": 23,
+          "name": "Qatar",
+          "city": "Lusail",
+          "circuit": "Lusail International Circuit",
+          "country": "Qatar",
+          "flag": "🇶🇦",
+          "start": "2027-12-03",
+          "end": "2027-12-05",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "17:00",
+            "qualifying": "21:00",
+            "race": "19:00"
+          },
+          "status": "confirmé",
+          "note": "",
+          "archiveId": "lusail",
+          "source": "f1Calendar"
+        },
+        {
+          "id": "yas-marina",
+          "round": 24,
+          "name": "Abou Dhabi",
+          "city": "Abu Dhabi",
+          "circuit": "Yas Marina Circuit",
+          "country": "Émirats arabes unis",
+          "flag": "🇦🇪",
+          "start": "2027-12-10",
+          "end": "2027-12-12",
+          "sprint": true,
+          "localTimes": {
+            "sprint": "14:00",
+            "qualifying": "18:00",
+            "race": "17:00"
+          },
+          "status": "confirmé",
+          "note": "Premier Sprint à Abou Dhabi.",
+          "archiveId": "yas-marina",
+          "source": "f1Calendar"
+        }
+      ],
+      "teams": [
+        {
+          "id": "mercedes",
+          "name": "Mercedes",
+          "color": "#006F62",
+          "country": "Allemagne",
+          "drivers": [
+            {
+              "id": "antonelli",
+              "name": "Kimi Antonelli",
+              "country": "Italie",
+              "flag": "🇮🇹",
+              "number": "12",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "antonelli",
+              "image": "images/drivers/antonelli.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": "Champion du monde 2026 ; souhaite conserver le n°12."
+            },
+            {
+              "id": "russell",
+              "name": "George Russell",
+              "country": "Royaume-Uni",
+              "flag": "🇬🇧",
+              "number": "63",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "russell",
+              "image": "images/drivers/russell.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "Toto Wolff",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "mercedes",
+          "note": "",
+          "source": "f1Grid"
+        },
+        {
+          "id": "ferrari",
+          "name": "Ferrari",
+          "color": "#6D0018",
+          "country": "Italie",
+          "drivers": [
+            {
+              "id": "hamilton",
+              "name": "Lewis Hamilton",
+              "country": "Royaume-Uni",
+              "flag": "🇬🇧",
+              "number": "44",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "hamilton",
+              "image": "images/drivers/hamilton.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "leclerc",
+              "name": "Charles Leclerc",
+              "country": "Monaco",
+              "flag": "🇲🇨",
+              "number": "16",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "leclerc",
+              "image": "images/drivers/leclerc.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "Frédéric Vasseur",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "ferrari",
+          "note": "",
+          "source": "f1Grid"
+        },
+        {
+          "id": "redbull",
+          "name": "Red Bull Racing",
+          "color": "#071B4B",
+          "country": "Autriche",
+          "drivers": [
+            {
+              "id": "verstappen",
+              "name": "Max Verstappen",
+              "country": "Pays-Bas",
+              "flag": "🇳🇱",
+              "number": "3",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "verstappen",
+              "image": "images/drivers/verstappen.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "hadjar",
+              "name": "Isack Hadjar",
+              "country": "France",
+              "flag": "🇫🇷",
+              "number": "6",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "hadjar",
+              "image": "images/drivers/hadjar.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "Laurent Mekies",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "redbull",
+          "note": "",
+          "source": "f1Grid"
+        },
+        {
+          "id": "mclaren",
+          "name": "McLaren",
+          "color": "#B85600",
+          "country": "Royaume-Uni",
+          "drivers": [
+            {
+              "id": "norris",
+              "name": "Lando Norris",
+              "country": "Royaume-Uni",
+              "flag": "🇬🇧",
+              "number": "4",
+              "numberStatus": "À confirmer sur la liste FIA",
+              "archiveId": "norris",
+              "image": "images/drivers/norris.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "piastri",
+              "name": "Oscar Piastri",
+              "country": "Australie",
+              "flag": "🇦🇺",
+              "number": "81",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "piastri",
+              "image": "images/drivers/piastri.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "Andrea Stella",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "mclaren",
+          "note": "",
+          "source": "f1Grid"
+        },
+        {
+          "id": "racingbulls",
+          "name": "Racing Bulls",
+          "color": "#244FC6",
+          "country": "Italie",
+          "drivers": [
+            {
+              "id": "lawson",
+              "name": "Liam Lawson",
+              "country": "Nouvelle-Zélande",
+              "flag": "🇳🇿",
+              "number": "30",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "lawson",
+              "image": "images/drivers/lawson.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "lindblad",
+              "name": "Arvid Lindblad",
+              "country": "Royaume-Uni",
+              "flag": "🇬🇧",
+              "number": "41",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "lindblad",
+              "image": "images/drivers/lindblad.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "Alan Permane",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "racingbulls",
+          "note": "",
+          "source": "f1Grid"
+        },
+        {
+          "id": "alpine",
+          "name": "Alpine",
+          "color": "#1269A7",
+          "country": "France",
+          "drivers": [
+            {
+              "id": "gasly",
+              "name": "Pierre Gasly",
+              "country": "France",
+              "flag": "🇫🇷",
+              "number": "10",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "gasly",
+              "image": "images/drivers/gasly.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "colapinto",
+              "name": "Franco Colapinto",
+              "country": "Argentine",
+              "flag": "🇦🇷",
+              "number": "43",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "colapinto",
+              "image": "images/drivers/colapinto.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "Flavio Briatore / Steve Nielsen",
+          "managerRole": "Conseiller exécutif / Directeur général",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "alpine",
+          "note": "",
+          "source": "f1Grid"
+        },
+        {
+          "id": "haas",
+          "name": "Haas F1 Team",
+          "color": "#34383F",
+          "country": "États-Unis",
+          "drivers": [
+            {
+              "id": "bearman",
+              "name": "Oliver Bearman",
+              "country": "Royaume-Uni",
+              "flag": "🇬🇧",
+              "number": "87",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "bearman",
+              "image": "images/drivers/bearman.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "camara",
+              "name": "Rafael Câmara",
+              "country": "Brésil",
+              "flag": "🇧🇷",
+              "number": "50",
+              "numberStatus": "À confirmer sur la liste FIA",
+              "note": "Première saison complète chez Haas après quatre Grands Prix en 2026.",
+              "status": "confirmé",
+              "source": "f1Grid"
+            }
+          ],
+          "manager": "Ayao Komatsu",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "haas",
+          "note": "Rafael Câmara remplace Esteban Ocon pour 2027.",
+          "source": "f1Grid"
+        },
+        {
+          "id": "audi",
+          "name": "Audi",
+          "color": "#111111",
+          "country": "Allemagne",
+          "drivers": [
+            {
+              "id": "hulkenberg",
+              "name": "Nico Hulkenberg",
+              "country": "Allemagne",
+              "flag": "🇩🇪",
+              "number": "27",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "hulkenberg",
+              "image": "images/drivers/hulkenberg.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "bortoleto",
+              "name": "Gabriel Bortoleto",
+              "country": "Brésil",
+              "flag": "🇧🇷",
+              "number": "5",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "bortoleto",
+              "image": "images/drivers/bortoleto.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "Mattia Binotto / Allan McNish",
+          "managerRole": "Responsable Audi F1 / Directeur de course",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "audi",
+          "note": "",
+          "source": "f1Grid"
+        },
+        {
+          "id": "williams",
+          "name": "Williams",
+          "color": "#0348A8",
+          "country": "Royaume-Uni",
+          "drivers": [
+            {
+              "id": "sainz",
+              "name": "Carlos Sainz",
+              "country": "Espagne",
+              "flag": "🇪🇸",
+              "number": "55",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "sainz",
+              "image": "images/drivers/sainz.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "albon",
+              "name": "Alexander Albon",
+              "country": "Thaïlande",
+              "flag": "🇹🇭",
+              "number": "23",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "albon",
+              "image": "images/drivers/albon.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "James Vowles",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "williams",
+          "note": "",
+          "source": "f1Grid"
+        },
+        {
+          "id": "astonmartin",
+          "name": "Aston Martin",
+          "color": "#004C45",
+          "country": "Royaume-Uni",
+          "drivers": [
+            {
+              "id": "alonso",
+              "name": "Fernando Alonso",
+              "country": "Espagne",
+              "flag": "🇪🇸",
+              "number": "14",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "alonso",
+              "image": "images/drivers/alonso.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "stroll",
+              "name": "Lance Stroll",
+              "country": "Canada",
+              "flag": "🇨🇦",
+              "number": "18",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "stroll",
+              "image": "images/drivers/stroll.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "Jonathan Wheatley",
+          "managerRole": "Team Principal à compter du 01/01/2027",
+          "managerStatus": "confirmé",
+          "managerSource": "aston",
+          "archiveId": "astonmartin",
+          "note": "Adrian Newey se recentre sur la direction technique.",
+          "source": "f1Grid"
+        },
+        {
+          "id": "cadillac",
+          "name": "Cadillac",
+          "color": "#17191D",
+          "country": "États-Unis",
+          "drivers": [
+            {
+              "id": "perez",
+              "name": "Sergio Perez",
+              "country": "Mexique",
+              "flag": "🇲🇽",
+              "number": "11",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "perez",
+              "image": "images/drivers/perez.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            },
+            {
+              "id": "bottas",
+              "name": "Valtteri Bottas",
+              "country": "Finlande",
+              "flag": "🇫🇮",
+              "number": "77",
+              "numberStatus": "Numéro annoncé / habituel",
+              "archiveId": "bottas",
+              "image": "images/drivers/bottas.jpg",
+              "status": "confirmé",
+              "source": "f1Grid",
+              "note": ""
+            }
+          ],
+          "manager": "Marcin Budkowski",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "managerSource": "f1Grid",
+          "archiveId": "cadillac",
+          "note": "",
+          "source": "f1Grid"
+        }
+      ],
+      "standings": {
+        "drivers": [],
+        "teams": [],
+        "asOf": null,
+        "source": null
+      },
+      "testing": {
+        "start": "2027-02-24",
+        "end": "2027-02-27",
+        "venue": "Sakhir, Bahreïn"
+      }
+    },
+    "academy": {
+      "name": "F1 Academy",
+      "season": "2027",
+      "description": "Championnat réservé aux femmes, de niveau Formule 4, conçu pour développer les talents vers les catégories supérieures.",
+      "calendarSource": "academyCalendar",
+      "gridSource": "academyInfo",
+      "officialCalendar": "https://www.f1academy.com/Latest/20wcZgebNyW8DEsTvASDqz/f1-academy-reveals-2027-calendar",
+      "officialResults": "https://www.f1academy.com/Racing-Series/Standings",
+      "events": [
+        {
+          "id": "jeddah",
+          "round": 1,
+          "name": "Djeddah",
+          "city": "Djeddah",
+          "circuit": "Jeddah Corniche Circuit",
+          "country": "Arabie saoudite",
+          "flag": "🇸🇦",
+          "start": "2027-03-19",
+          "end": "2027-03-21",
+          "status": "confirmé",
+          "source": "academyCalendar",
+          "note": ""
+        },
+        {
+          "id": "shanghai",
+          "round": 2,
+          "name": "Shanghai",
+          "city": "Shanghai",
+          "circuit": "Shanghai International Circuit",
+          "country": "Chine",
+          "flag": "🇨🇳",
+          "start": "2027-04-16",
+          "end": "2027-04-18",
+          "status": "confirmé",
+          "source": "academyCalendar",
+          "note": ""
+        },
+        {
+          "id": "montreal",
+          "round": 3,
+          "name": "Montréal",
+          "city": "Montréal",
+          "circuit": "Circuit Gilles‑Villeneuve",
+          "country": "Canada",
+          "flag": "🇨🇦",
+          "start": "2027-05-21",
+          "end": "2027-05-23",
+          "status": "confirmé",
+          "source": "academyCalendar",
+          "note": ""
+        },
+        {
+          "id": "silverstone",
+          "round": 4,
+          "name": "Silverstone",
+          "city": "Silverstone",
+          "circuit": "Silverstone Circuit",
+          "country": "Royaume-Uni",
+          "flag": "🇬🇧",
+          "start": "2027-07-02",
+          "end": "2027-07-04",
+          "status": "confirmé",
+          "source": "academyCalendar",
+          "note": ""
+        },
+        {
+          "id": "hungaroring",
+          "round": 5,
+          "name": "Budapest",
+          "city": "Budapest",
+          "circuit": "Hungaroring",
+          "country": "Hongrie",
+          "flag": "🇭🇺",
+          "start": "2027-07-30",
+          "end": "2027-08-01",
+          "status": "confirmé",
+          "source": "academyCalendar",
+          "note": "Première visite du championnat au Hungaroring."
+        },
+        {
+          "id": "austin",
+          "round": 6,
+          "name": "Austin",
+          "city": "Austin",
+          "circuit": "Circuit of the Americas",
+          "country": "États-Unis",
+          "flag": "🇺🇸",
+          "start": "2027-10-22",
+          "end": "2027-10-24",
+          "status": "confirmé",
+          "source": "academyCalendar",
+          "note": ""
+        },
+        {
+          "id": "las-vegas",
+          "round": 7,
+          "name": "Las Vegas",
+          "city": "Las Vegas",
+          "circuit": "Las Vegas Street Circuit",
+          "country": "États-Unis",
+          "flag": "🇺🇸",
+          "start": "2027-11-18",
+          "end": "2027-11-20",
+          "status": "confirmé",
+          "source": "academyCalendar",
+          "note": ""
+        }
+      ],
+      "drivers": [
+        {
+          "name": "Alba Larsen",
+          "partner": "Ferrari",
+          "team": null,
+          "flag": "🇩🇰",
+          "status": "confirmé",
+          "source": "academyDriver1"
+        },
+        {
+          "name": "Megan Bruce",
+          "partner": "TAG Heuer",
+          "team": "Campos Racing",
+          "flag": "🇬🇧",
+          "status": "confirmé",
+          "source": "academyDriver2"
+        },
+        {
+          "name": "Emma Felbermayr",
+          "partner": "Audi",
+          "team": "Rodin Motorsport",
+          "flag": "🇦🇹",
+          "status": "confirmé",
+          "source": "academyDriver3"
+        },
+        {
+          "name": "Jade Jacquet",
+          "partner": "Williams",
+          "team": "ART Grand Prix",
+          "flag": "🇫🇷",
+          "status": "confirmé",
+          "source": "academyDriver4"
+        },
+        {
+          "name": "Ella Häkkinen",
+          "partner": "McLaren",
+          "team": "Rodin Motorsport",
+          "flag": "🇫🇮",
+          "status": "confirmé",
+          "source": "academyDriver5"
+        },
+        {
+          "name": "Esmee Kosterman",
+          "partner": "LEGO",
+          "team": "ART Grand Prix",
+          "flag": "🇳🇱",
+          "status": "confirmé",
+          "source": "academyDriver6"
+        },
+        {
+          "name": "Kokoro Sato",
+          "partner": "Haas",
+          "team": "ART Grand Prix",
+          "flag": "🇯🇵",
+          "status": "confirmé",
+          "source": "academyDriver7"
+        }
+      ],
+      "standings": {
+        "drivers": [],
+        "teams": [],
+        "asOf": null,
+        "source": null
+      },
+      "note": "Grille partielle : seules les annonces 2027 vérifiées figurent ici. Les partenaires ne sont pas forcément les écuries qui exploitent les voitures."
+    },
+    "fe": {
+      "name": "Formule E",
+      "season": "2026-2027 · Saison 13",
+      "description": "Championnat du monde de monoplaces 100 % électriques. Nouvelle génération GEN4.",
+      "calendarSource": "feCalendar",
+      "gridSource": "feGrid",
+      "officialCalendar": "https://www.fiaformulae.com/en/calendar?season=13",
+      "officialResults": "https://www.fiaformulae.com/en/results-and-standings?season=13",
+      "events": [
+        {
+          "id": "mexico",
+          "round": 1,
+          "roundEnd": 1,
+          "name": "Mexico",
+          "city": "Mexico",
+          "country": "Mexique",
+          "circuit": "Autódromo Hermanos Rodríguez",
+          "flag": "🇲🇽",
+          "start": "2027-01-16",
+          "end": "2027-01-16",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": ""
+        },
+        {
+          "id": "austin",
+          "round": 2,
+          "roundEnd": 2,
+          "name": "Austin",
+          "city": "Austin",
+          "country": "États-Unis",
+          "circuit": "Circuit of the Americas",
+          "flag": "🇺🇸",
+          "start": "2027-02-06",
+          "end": "2027-02-06",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": ""
+        },
+        {
+          "id": "miami",
+          "round": 3,
+          "roundEnd": 3,
+          "name": "Miami",
+          "city": "Miami",
+          "country": "États-Unis",
+          "circuit": "Miami International Autodrome",
+          "flag": "🇺🇸",
+          "start": "2027-02-20",
+          "end": "2027-02-20",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": ""
+        },
+        {
+          "id": "sao-paulo",
+          "round": 4,
+          "roundEnd": 4,
+          "name": "São Paulo",
+          "city": "São Paulo",
+          "country": "Brésil",
+          "circuit": "Anhembi Sambadrome Circuit",
+          "flag": "🇧🇷",
+          "start": "2027-03-13",
+          "end": "2027-03-13",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": ""
+        },
+        {
+          "id": "sanya",
+          "round": 5,
+          "roundEnd": 5,
+          "name": "Sanya",
+          "city": "Sanya",
+          "country": "Chine",
+          "circuit": "Haitang Bay Circuit",
+          "flag": "🇨🇳",
+          "start": "2027-04-03",
+          "end": "2027-04-03",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": ""
+        },
+        {
+          "id": "jeddah",
+          "round": 6,
+          "roundEnd": 7,
+          "name": "Djeddah",
+          "city": "Djeddah",
+          "country": "Arabie saoudite",
+          "circuit": "Jeddah Corniche Circuit",
+          "flag": "🇸🇦",
+          "start": "2027-04-16",
+          "end": "2027-04-17",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": "Double E-Prix : deux courses distinctes."
+        },
+        {
+          "id": "monaco",
+          "round": 8,
+          "roundEnd": 9,
+          "name": "Monaco",
+          "city": "Monaco",
+          "country": "Monaco",
+          "circuit": "Circuit de Monaco",
+          "flag": "🇲🇨",
+          "start": "2027-05-01",
+          "end": "2027-05-02",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": "Double E-Prix : deux courses distinctes."
+        },
+        {
+          "id": "berlin",
+          "round": 10,
+          "roundEnd": 11,
+          "name": "Berlin",
+          "city": "Berlin",
+          "country": "Allemagne",
+          "circuit": "Tempelhof",
+          "flag": "🇩🇪",
+          "start": "2027-05-08",
+          "end": "2027-05-09",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": "Double E-Prix : deux courses distinctes."
+        },
+        {
+          "id": "london",
+          "round": 12,
+          "roundEnd": 13,
+          "name": "Londres",
+          "city": "Londres",
+          "country": "Royaume-Uni",
+          "circuit": "Brands Hatch",
+          "flag": "🇬🇧",
+          "start": "2027-05-29",
+          "end": "2027-05-30",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": "Double E-Prix : deux courses distinctes."
+        },
+        {
+          "id": "zandvoort",
+          "round": 14,
+          "roundEnd": 15,
+          "name": "Zandvoort",
+          "city": "Zandvoort",
+          "country": "Pays-Bas",
+          "circuit": "Circuit Zandvoort",
+          "flag": "🇳🇱",
+          "start": "2027-06-18",
+          "end": "2027-06-19",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": "Double E-Prix : deux courses distinctes."
+        },
+        {
+          "id": "madrid",
+          "round": 16,
+          "roundEnd": 17,
+          "name": "Madrid",
+          "city": "Madrid",
+          "country": "Espagne",
+          "circuit": "Circuito de Madrid Jarama-RACE",
+          "flag": "🇪🇸",
+          "start": "2027-06-26",
+          "end": "2027-06-27",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": "Double E-Prix : deux courses distinctes."
+        },
+        {
+          "id": "shanghai",
+          "round": 18,
+          "roundEnd": 19,
+          "name": "Shanghai",
+          "city": "Shanghai",
+          "country": "Chine",
+          "circuit": "Shanghai International Circuit",
+          "flag": "🇨🇳",
+          "start": "2027-07-10",
+          "end": "2027-07-11",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": "Double E-Prix : deux courses distinctes."
+        },
+        {
+          "id": "tokyo",
+          "round": 20,
+          "roundEnd": 21,
+          "name": "Tokyo",
+          "city": "Tokyo",
+          "country": "Japon",
+          "circuit": "Tokyo Street Circuit",
+          "flag": "🇯🇵",
+          "start": "2027-07-24",
+          "end": "2027-07-25",
+          "status": "confirmé",
+          "source": "feCalendar",
+          "note": "Double E-Prix : deux courses distinctes."
+        }
+      ],
+      "teams": [
+        {
+          "name": "Porsche",
+          "drivers": [
+            {
+              "name": "Pascal Wehrlein",
+              "number": "1",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "Nico Müller",
+              "number": "51",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Cupra Kiro",
+          "drivers": [
+            {
+              "name": "Josep Maria Martí",
+              "number": "3",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "Jake Hughes",
+              "number": "33",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Opel GSE",
+          "drivers": [
+            {
+              "name": "Mitch Evans",
+              "number": "4",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "Théo Pourchaire",
+              "number": "12",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Jaguar TCS Racing",
+          "drivers": [
+            {
+              "name": "Stoffel Vandoorne",
+              "number": "5",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "António Félix da Costa",
+              "number": "13",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Paysafe Envision",
+          "drivers": [
+            {
+              "name": "Maximilian Günther",
+              "number": "7",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "Zak O’Sullivan",
+              "number": "15",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Lola Formula E Team",
+          "drivers": [
+            {
+              "name": "Enzo Fittipaldi",
+              "number": "11",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "Robert Shwartzman",
+              "number": "35",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Fortescue Zero Racing",
+          "drivers": [
+            {
+              "name": "Dan Ticktum",
+              "number": "20",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Mahindra Racing",
+          "drivers": [
+            {
+              "name": "Nyck de Vries",
+              "number": "21",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "Edoardo Mortara",
+              "number": "48",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Nissan",
+          "drivers": [
+            {
+              "name": "Zane Maloney",
+              "number": "22",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "Oliver Rowland",
+              "number": "23",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Citroën Racing",
+          "drivers": [
+            {
+              "name": "Jean-Éric Vergne",
+              "number": "25",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "Nick Cassidy",
+              "number": "37",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Andretti",
+          "drivers": [
+            {
+              "name": "Jake Dennis",
+              "number": "27",
+              "status": "confirmé",
+              "source": "feGrid"
+            },
+            {
+              "name": "Felipe Drugovich",
+              "number": "28",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        },
+        {
+          "name": "Fusion Formula E Team",
+          "drivers": [
+            {
+              "name": "Ayhancan Güven",
+              "number": "90",
+              "status": "confirmé",
+              "source": "feGrid"
+            }
+          ],
+          "source": "feGrid"
+        }
+      ],
+      "standings": {
+        "drivers": [],
+        "teams": [],
+        "asOf": null,
+        "source": null
+      },
+      "note": "Calendrier révisé : la saison débute à Mexico le 16 janvier 2027 ; Djeddah est reporté en avril. Les effectifs affichés proviennent de la liste officielle des pilotes."
+    }
+  }
+}
