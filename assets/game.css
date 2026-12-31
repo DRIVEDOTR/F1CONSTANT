@@ -161,3 +161,29 @@ body.ar-immersed{overflow:hidden}.ar-game.ar-fullscreen{position:fixed;inset:0;z
  .ar-fullscreen .ar-stage .ar-hud .ar-weather-tile{display:none}
  .ar-fullscreen .ar-camera-tools{display:none}
 }
+/* Le mode course conserve les commandes principales à portée de pouce. */
+.ar-game.ar-fullscreen .ar-pit-comparison,.ar-game.ar-fullscreen .ar-strategy{display:none}
+.ar-game .ar-stage .ar-track-actions #arPit[aria-pressed=true]{color:#10202a!important;background:#ffdd7d!important}
+.ar-game .ar-stage .ar-box-controls select{max-width:100%;text-overflow:ellipsis}
+@media(max-width:700px){
+ .ar-game .ar-stage .ar-track-actions #arPit{width:93px;line-height:1.15}
+ .ar-game .ar-stage .ar-track-actions #arBoostToggle{min-width:62px}
+}
+@media(max-width:365px){
+ .ar-game .ar-stage .ar-box-controls select{max-width:77px;font-size:10px}
+ .ar-game .ar-stage .ar-track-actions #arPit{width:85px}
+ .ar-game .ar-stage .ar-track-actions button{padding:5px}
+ .ar-game .ar-controls .ar-brake small{letter-spacing:0;font-size:6px;white-space:normal}
+}
+@media(orientation:landscape) and (max-height:550px){
+ .ar-game.ar-fullscreen .ar-controls{bottom:calc(7px + env(safe-area-inset-bottom));left:calc(12px + env(safe-area-inset-left));right:calc(12px + env(safe-area-inset-right));z-index:3}
+ .ar-game.ar-fullscreen .ar-controls .ar-direction,.ar-game.ar-fullscreen .ar-controls .ar-pedals{flex:none;gap:6px;display:flex}
+ .ar-game.ar-fullscreen .ar-controls button{flex:none;box-sizing:border-box;width:68px;max-width:68px;min-width:0;height:48px;min-height:0;font-size:12px;padding:3px;line-height:1.1}
+ .ar-game.ar-fullscreen .ar-controls button small{display:none}
+ .ar-game.ar-fullscreen .ar-track-actions{bottom:64px}
+ .ar-game.ar-fullscreen .ar-stage .ar-hud>div.ar-hud-speed,.ar-game.ar-fullscreen .ar-stage .ar-hud>div.ar-hud-clock{width:88px!important}
+ .ar-game.ar-fullscreen .ar-stage .ar-hud #arClock{font-size:12px}
+ .ar-game.ar-fullscreen .ar-stage .ar-hud>div.ar-weather-tile{display:none}
+ .ar-game.ar-fullscreen .ar-racebar{padding:4px 12px}
+ .ar-game.ar-fullscreen .ar-banner-record{display:none}
+}

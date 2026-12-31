@@ -533,7 +533,7 @@ class Renderer{
    const x=you.x+side*(t.carWidth*v.s*.65+5);
    c.save();c.lineCap='round';line(c,x,you.y-9,x,you.y+9,6,'#1a1b22');line(c,x,you.y-9,x,you.y+9,3,'#ff815e');c.restore();
   }
-  const advice=C.cornerAdvice(race,p),pit=p.pitRequested;
+  const advice=C.cornerAdvice(race,p),pit=p.pitRequested&&(p.pitEntry-p.s)*t.metersPerUnit<=450;
   const draft=p.draft>.15&&race.curveCap(p.s)*t.kphPerUnit>348;
   const showTurn=this.guide&&advice.target>0&&advice.target<Math.abs(p.speed)*t.kphPerUnit-12&&(advice.brake||advice.ease);
   const title=pit?'BOX  '+Math.max(0,Math.round((p.pitEntry-p.s)*t.metersPerUnit))+' m':showTurn?(advice.brake?'FREINER':'LEVER')+'  '+advice.target:draft?'ASPIRATION':p.understeer>.62?'SOUS-VIRAGE':'';
