@@ -1,24 +1,166 @@
 {
   "version": 2,
   "startedAt": "2026-09-19T16:27:22.241264+00:00",
-  "collectedAt": "2026-12-31T06:57:26.445736+00:00",
+  "collectedAt": "2026-12-31T20:02:05.464288+00:00",
   "sources": [
     {
       "name": "Motorsport.com France",
       "url": "https://fr.motorsport.com/rss/f1/news/",
       "ok": true,
       "count": 50,
-      "checkedAt": "2026-12-31T06:57:26.445736+00:00"
+      "checkedAt": "2026-12-31T20:02:05.464288+00:00"
     },
     {
       "name": "BBC Sport",
       "url": "https://feeds.bbci.co.uk/sport/formula1/rss.xml",
       "ok": true,
       "count": 36,
-      "checkedAt": "2026-12-31T06:57:26.445736+00:00"
+      "checkedAt": "2026-12-31T20:02:05.464288+00:00"
     }
   ],
   "articles": [
+    {
+      "id": "984fc1a048f866f97d08",
+      "title": "Moteurs F1 2026 : les grands écarts entre motoristes",
+      "url": "https://fr.motorsport.com/f1/news/moteurs-f1-2026-grands-ecarts-motoristes/10885759/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-31T16:23:25+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-31T20:02:05.464288+00:00",
+      "summaryAttemptAt": "2026-12-31T20:02:06.070411+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Grands écarts entre motoristes en 2026",
+      "summaryFr": "Seuls trois pilotes ont terminé la saison 2026 sans dépasser le quota de composants autorisé. Les autres ont dû utiliser au moins un élément supplémentaire. Au total, 118 éléments supplémentaires d'unités de puissance ont été déployés.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-31T20:02:47.237991+00:00"
+    },
+    {
+      "id": "ee360c7418874a544204",
+      "title": "Bilan F1 2026 : Alpine surmonte les turbulences pour entrevoir la lumière",
+      "url": "https://fr.motorsport.com/f1/news/bilan-f1-2026-alpine-surmonte-turbulences-entrevoir-lumiere/10885385/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-31T15:42:35+00:00",
+      "topics": [
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-31T20:02:05.464288+00:00",
+      "summaryAttemptAt": "2026-12-31T20:02:47.238018+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Alpine sixième en constructeurs en 2026, malgré les turbulences",
+      "summaryFr": "Alpine termine sixième du championnat constructeurs en 2026, à 27 points de Racing Bulls. L'écurie française, basée à Enstone, a vécu une saison marquée par des polémiques.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-31T20:03:25.363669+00:00"
+    },
+    {
+      "id": "66e3310342647f2c573f",
+      "title": "Une bonne pioche pour le moteur Ferrari aux dépens de Mercedes ?",
+      "url": "https://fr.motorsport.com/f1/news/bonne-pioche-moteur-ferrari-recrutement-depens-mercedes/10885763/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-31T14:14:56+00:00",
+      "topics": [
+        "ecuries",
+        "voitures",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-31T20:02:05.464288+00:00",
+      "summaryAttemptAt": "2026-12-31T20:03:25.363700+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Ferrari recrute un ingénieur de Mercedes pour son groupe propulseur",
+      "summaryFr": "Ferrari aurait engagé Ettore Musu, ancien ingénieur de Mercedes AMG High Performance Powertrains, après un long congé de préavis. Ce recrutement vise à renforcer son département moteur. L'arrivée est confirmée par des rumeurs, mais aucune décision officielle n'a été rendue.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-31T20:04:07.291838+00:00"
+    },
+    {
+      "id": "944dd540e1933629ef2f",
+      "title": "Comment Red Bull Ford a réussi à faire progresser son moteur sans l'ADUO",
+      "url": "https://fr.motorsport.com/f1/news/comment-red-bull-ford-progression-moteur-sans-aduo/10885679/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-31T13:13:54+00:00",
+      "topics": [
+        "ecuries",
+        "competition"
+      ],
+      "firstSeenAt": "2026-12-31T20:02:05.464288+00:00",
+      "summaryAttemptAt": "2026-12-31T20:04:07.291868+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Red Bull classé premier en ADUO sur le moteur thermique",
+      "summaryFr": "Red Bull se classe meilleur que Mercedes lors de la première période d'ADUO, uniquement sur le moteur thermique. La FIA a évalué ce critère sans inclure l'ensemble du groupe propulseur. Toto Wolff n'a pas commenté ce résultat.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-31T20:04:45.455928+00:00"
+    },
+    {
+      "id": "fd9f2d6b97c4d5326976",
+      "title": "Câmara et Beganovic changent de statut chez Ferrari",
+      "url": "https://fr.motorsport.com/f1/news/camara-beganovic-changent-statut-ferrari-2027/10885733/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-31T12:08:05+00:00",
+      "topics": [
+        "pilotes",
+        "ecuries"
+      ],
+      "firstSeenAt": "2026-12-31T20:02:05.464288+00:00",
+      "summaryAttemptAt": "2026-12-31T20:04:45.455957+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Câmara et Beganovic changent de statut chez Ferrari",
+      "summaryFr": "Un post sur les réseaux sociaux de la Ferrari Driver Academy a été mal interprété, provoquant des rumeurs selon lesquelles les pilotes Rafael Câmara et Dino Beganovic auraient quitté l'organisation. En réalité, le message visait simplement à fermer un chapitre, sans annoncer de départ.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-31T20:05:25.088004+00:00"
+    },
+    {
+      "id": "cd4b39357d215dcbb67e",
+      "title": "Comment Max Verstappen a maîtrisé un règlement qu'il déteste tant",
+      "url": "https://fr.motorsport.com/f1/news/comment-max-verstappen-maitrise-reglement-desteste-tant/10885083/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-31T08:45:20+00:00",
+      "topics": [
+        "pilotes",
+        "voitures"
+      ],
+      "firstSeenAt": "2026-12-31T20:02:05.464288+00:00",
+      "summaryAttemptAt": "2026-12-31T20:05:25.088035+00:00",
+      "summaryAttempts": 1,
+      "summaryError": "invalid_length"
+    },
+    {
+      "id": "bebd59dea58e473b7ce9",
+      "title": "Lando Norris décoré par le roi Charles III",
+      "url": "https://fr.motorsport.com/f1/news/lando-norris-decore-roi-charles-iii/10885675/",
+      "source": "Motorsport.com France",
+      "language": "fr",
+      "publishedAt": "2026-12-31T07:48:45+00:00",
+      "topics": [
+        "pilotes"
+      ],
+      "firstSeenAt": "2026-12-31T20:02:05.464288+00:00",
+      "summaryAttemptAt": "2026-12-31T20:05:52.010769+00:00",
+      "summaryAttempts": 1,
+      "titleFr": "Lando Norris récompensé par le roi Charles III",
+      "summaryFr": "Lando Norris reçoit une distinction MBE dans les New Year Honours 2027 pour son engagement au sport automobile. Cette reconnaissance est liée à son premier titre de Champion du monde de Formule 1 remporté en 2025. Le roi Charles III est nommé dans cette liste.",
+      "summaryMethod": "automatic-local",
+      "summaryModel": "Qwen3-4B-Instruct-2507 / Q4_K_M",
+      "summaryScope": "introduction",
+      "summaryAt": "2026-12-31T20:06:30.062533+00:00"
+    },
     {
       "id": "cc1fbea94e371c2510ad",
       "title": "Ben Sulayem songe à plafonner les salaires des pilotes de F1",
@@ -696,8 +838,8 @@
         "competition"
       ],
       "firstSeenAt": "2026-12-25T18:53:09.586629+00:00",
-      "summaryAttemptAt": "2026-12-25T18:53:09.958126+00:00",
-      "summaryAttempts": 1,
+      "summaryAttemptAt": "2026-12-31T20:06:30.134843+00:00",
+      "summaryAttempts": 2,
       "summaryError": "invalid_length"
     },
     {
@@ -5887,8 +6029,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-25T18:55:01.080989+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-31T20:06:57.118952+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -5923,8 +6065,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-24T00:07:27.407641+00:00",
-      "summaryAttemptAt": "2026-12-25T18:55:01.123734+00:00",
-      "summaryAttempts": 5,
+      "summaryAttemptAt": "2026-12-31T20:06:57.164813+00:00",
+      "summaryAttempts": 6,
       "summaryError": "source_unavailable"
     },
     {
@@ -8128,8 +8270,8 @@
         "ecuries"
       ],
       "firstSeenAt": "2026-11-12T20:11:20.982009+00:00",
-      "summaryAttemptAt": "2026-12-25T06:38:04.087755+00:00",
-      "summaryAttempts": 7,
+      "summaryAttemptAt": "2026-12-31T20:06:30.062570+00:00",
+      "summaryAttempts": 8,
       "summaryError": "source_unavailable"
     },
     {
@@ -17950,8 +18092,8 @@
         "pilotes"
       ],
       "firstSeenAt": "2026-09-21T18:37:54.146234+00:00",
-      "summaryAttemptAt": "2026-12-25T06:38:04.182832+00:00",
-      "summaryAttempts": 27,
+      "summaryAttemptAt": "2026-12-31T20:06:30.099620+00:00",
+      "summaryAttempts": 28,
       "summaryError": "source_unavailable"
     },
     {
@@ -20029,10 +20171,10 @@
   "summaryStatus": {
     "mode": "partial",
     "model": "Qwen3-4B-Instruct-2507 / Q4_K_M",
-    "created": 0,
-    "failed": 12,
-    "pending": 138,
-    "checkedAt": "2026-12-31T07:00:22.369973+00:00"
+    "created": 6,
+    "failed": 6,
+    "pending": 139,
+    "checkedAt": "2026-12-31T20:06:57.198177+00:00"
   },
   "historyCoverage": {
     "from": "2026-01-06",
