@@ -1,4 +1,4 @@
-/* F1 Constant V66. Moteur arcade original, indépendant du DOM et du rendu. */
+/* F1 Constant V66.1. Moteur arcade original, indépendant du DOM et du rendu. */
 (function(scope){'use strict';
 const RACE_PACE=1.232;
 const TAU=Math.PI*2,clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),mod=(v,n)=>(v%n+n)%n,angle=a=>Math.atan2(Math.sin(a),Math.cos(a)),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
@@ -630,7 +630,10 @@ class Race {
  }
  step(raw){
   if(!['racing','countdown'].includes(this.state))return;
-  const dt=clamp(raw,0,.05);
+  // A resize, resume or duplicate animation timestamp can draw another
+  // frame with no elapsed time. Never divide displacement by a zero dt.
+  if(!Number.isFinite(raw)||raw<=0)return;
+  const dt=Math.min(raw,.05);
   if(this.state==='countdown'){this.countdown-=dt;if(this.countdown<=0){this.state='racing';this.events.push({type:'go'});this.notify('À vous de piloter · accélérez !',2);}return;}
   this.time+=dt;this.weather.step(dt,this.time);const t=this.track;
   for(const c of this.cars){
