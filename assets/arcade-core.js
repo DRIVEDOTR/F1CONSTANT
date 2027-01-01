@@ -1,4 +1,4 @@
-/* F1 Constant V65. Moteur arcade original, indépendant du DOM et du rendu. */
+/* F1 Constant V66. Moteur arcade original, indépendant du DOM et du rendu. */
 (function(scope){'use strict';
 const RACE_PACE=1.232;
 const TAU=Math.PI*2,clamp=(v,a,b)=>Math.max(a,Math.min(b,v)),mod=(v,n)=>(v%n+n)%n,angle=a=>Math.atan2(Math.sin(a),Math.cos(a)),dist=(a,b)=>Math.hypot(a.x-b.x,a.y-b.y);
@@ -162,13 +162,7 @@ t.width=24;t.carLength=t.width*.306;t.carWidth=t.carLength*.43;
 Object.assign(t,openCorners(t));
 t.bends=t.points.map((p,i)=>Math.abs(angle(at(t,i*t.step+6).a-at(t,i*t.step-6).a))/12);
 calibrateTrack(t);
- // A smooth outside-apex-outside line derived from the signed bend at three distances.
- const bend=(s,d)=>angle(at(t,s+d).a-at(t,s-d).a);
- t.raceLine=t.points.map((_,i)=>{
-  const s=i*t.step;
-  return Math.tanh(bend(s,14)*1.32-.66*bend(s+36,18)-.52*bend(s-36,18))*t.width*.22;
- });
- for(let n=0;n<6;n++)t.raceLine=t.raceLine.map((v,i,a)=>(a[mod(i-1,a.length)]+2*v+a[(i+1)%a.length])/4);
+ prepareCorners(t);
 let entry=t.length*.92,exit=t.length*.045,side=1;if(pitRaw.length>2){const pr=pitRaw.map(convert),a=near(t,pr[0].x,pr[0].y),b=near(t,pr.at(-1).x,pr.at(-1).y),span=mod(b.s-a.s,t.length);if(span>t.length*.02&&span<t.length*.38){entry=a.s;exit=b.s;}const m=pr[Math.floor(pr.length/2)],q=near(t,m.x,m.y);side=(-Math.sin(q.a)*(m.x-q.x)+Math.cos(q.a)*(m.y-q.y))>=0?1:-1;}
 // Anchor the working lane to the source start/finish straight. Curved access
 // roads may bend, but garages and the teammate waiting slots share a straight
@@ -243,7 +237,7 @@ function tyrePerformance(compound,wear,wetness,temperature=34,rain=0){
  const t=TYRES[compound]||TYRES.medium,w=clamp(wetness||0,0,1),used=clamp(wear||0,0,1),temp=clamp(temperature,10,65);
  let grip=t.grip,top=t.top,rate=t.wear;
  if(compound==='wet'){
-  const water=clamp(w/.65,0,1);grip=.60+.42*water;top=.70+.20*water;
+  const water=clamp(w/.65,0,1);grip=.60+.32*water;top=.70+.20*water;
   rate*=w<.15?4.2:w<.4?2.1:.80;
  }else if(compound==='intermediate'){
   grip=.76+.32*Math.exp(-(((w-.38)/.30)**2))-.34*clamp((w-.60)/.4,0,1);
@@ -330,20 +324,50 @@ function thermalGrip(car,weather,performance,dt,kph){
  performance.grip*=factor;performance.traction*=factor;performance.wear*=1+hot*.36;
  car.grip=performance.grip;
 }
-// Earliest turn constraining the current approach. Distances include the arcade time scale.
-function cornerAdvice(r,c){
- const t=r.track,k=t.kphPerUnit,g=c.grip||1,velocity=Math.max(0,c.speed),m=t.metersPerUnit;
- const decel=34*Math.sqrt(g)/m/RACE_PACE,look=clamp(velocity*2.9+22,48,210);
+// Signed road curvature is independent of the speed profile. The latter already
+// includes acceleration and braking, so it cannot stand in for lateral grip.
+function prepareCorners(t){
+ const n=t.points.length,k=t.kphPerUnit;
+ const blur=(array,passes)=>{for(let p=0;p<passes;p++)array=array.map((x,i,a)=>(a[(i+n-1)%n]+2*x+a[(i+1)%n])*.25);return array;};
+ const K=t.points.map((_,i)=>angle(at(t,i*t.step+6).a-at(t,i*t.step-6).a)/12);
+ t.turns=blur(K,3);
+ // Differences between two radii give a continuous outside / apex / exit
+ // line. Limit both the excursion and its gradient through a short chicane.
+ const curve=blur(K,44),broad=blur(K,195);
+ let line=curve.map((v,i)=>5.4*Math.tanh((v-broad[i]*1.18)*118));
+ for(let pass=0;pass<4;pass++)for(const dir of [-1,1])for(let j=0;j<n;j++){
+  const i=dir===1?j:n-1-j,prev=line[mod(i-dir,n)],limit=.245*t.step;
+  line[i]=clamp(line[i],prev-limit,prev+limit);
+ }
+ t.raceLine=blur(line,16);
+ // Store an apex envelope, not a series of forced speed changes.
+ const local=t.bends.map(b=>{
+  const raw=Math.max(82,k*Math.sqrt(t.lateralAcceleration/t.metersPerUnit/Math.max(.000001,b)))*1.1536;
+  return Math.min(350,raw+33*(1-ease01((raw-145)/205)))/k;
+ });
+ t.apex=blur(local.map((v,i)=>Math.min(v,...[-2,-1,1,2].map(j=>local[mod(i+j,n)]))),4);
+}
+function channel(t,a,s){
+ const f=mod(s,t.length)/t.step,i=Math.floor(f),p=a[i%a.length];
+ return p+(a[(i+1)%a.length]-p)*(f-i);
+}
+// Braking distance comes from the NEXT actual turn. A fast exit from the
+// last one should stay green. Rain, tyres and time scaling are shared by
+// the coloured line, the dashboard and the Club brake assist.
+function cornerAdvice(r,c,from=c.s){
+ const t=r.track,k=t.kphPerUnit,g=Math.sqrt(c.grip||1),v=Math.max(0,c.speed);
+ const decel=41*g/t.metersPerUnit/RACE_PACE,look=clamp(v*3.1+20,52,285);
  let cap=Infinity,atDistance=0,apex=0;
  for(let d=0;d<look;d+=3){
-  const limit=r.gripCap(c.s+d,g);
-  if(limit*k>336)continue;
-  const entry=Math.sqrt(limit*limit+2*decel*Math.max(0,d-velocity*.29));
+  const local=channel(t,t.apex,from+d),limit=local*g;
+  if(local*k>340||limit*k>336||limit>=apex&&apex)continue;
+  const entry=limit*limit+2*decel*Math.max(0,d-v*.13);
   if(entry<cap){cap=entry;atDistance=d;apex=limit;}
  }
- const ratio=velocity/cap;
- return {ratio,distance:atDistance,target:Math.round(apex*k),brake:ratio>1.015,ease:ratio>.925};
+ const ratio=v/(Math.sqrt(cap)*1.043);
+ return {ratio,distance:atDistance,target:Math.round(apex*k*1.04),brake:ratio>1.015,ease:ratio>.90};
 }
+
 class Race {
  constructor(track, options={}) {
   this.track=track;
@@ -465,7 +489,7 @@ class Race {
   return Math.max(0,Math.floor((car.s-t.pit.entry)/t.length)+1)*t.length+t.pit.entry;
  }
  canBox(car=this.player){
-  return !car.finished&&!car.spin&&!car.approach&&!car.rejoining&&car.phase==='track'&&this.options.session!=='qualifying'&&
+  return !this.cornerTrial&&!car.finished&&!car.spin&&!car.approach&&!car.rejoining&&car.phase==='track'&&this.options.session!=='qualifying'&&
    (car.pitRequested||this.nextEntry(car)<(this.options.laps-1)*this.track.length);
  }
  requestPit(car=this.player){
@@ -524,7 +548,7 @@ class Race {
   c.wear=clamp(c.wear+Math.max(0,c.s-before)/t.length*TYRES[c.tyre].wear,0,1);
   c.headingError+=(Math.atan2(overlap?0:delta/dt,Math.max(13,c.speed*RACE_PACE))-c.headingError)*(1-Math.exp(-dt*12));
   c.laneV=0;c.steerInput=0;c.impactV=c.impactYaw=0;c.steer=c.headingError*1.3;
-  c.boosting=false;c.throttle=c.speed>old?.72:0;c.braking=c.speed<old-.001;c.slip=c.understeer=c.draft=0;
+  c.boosting=false;c.throttle=c.speed>old?.72:0;c.braking=c.speed<old-.001;c.pushWide=0;c.assistBraking=false;c.slip=c.understeer=c.draft=0;
   c.kerbFactor=1;c.kerbWheels=c.kerbLoad=c.kerbPenalty=0;
   Object.assign(c,pose(t,c.s,c.lane));c.a+=c.headingError;this.driveTrain(c);
   if(!exit&&c.s>=c.pitEntry){
@@ -638,47 +662,92 @@ class Race {
     c.impactV=(c.impactV||0)*Math.exp(-dt*3.5);c.impactYaw=(c.impactYaw||0)*Math.exp(-dt*2.4);c.bump=(c.bump||0)*Math.exp(-dt*9);c.laneV+=(c.targetLane-c.lane)*28*dt-c.laneV*8.8*dt;c.laneV+=c.impactV*dt*4;c.lane=clamp(c.lane+c.laneV*dt*RACE_PACE,-Math.max(t.carWidth*.55,half-t.carWidth*.55),Math.max(t.carWidth*.55,half-t.carWidth*.55));
     c.s+=c.speed*dt*RACE_PACE;c.headingError=Math.atan2(c.laneV,Math.max(20,c.speed));c.steer=Math.atan(angle(at(t,c.s+6).a-at(t,c.s-6).a)/12*t.carLength*.54)/.24;
    }else{
-    // Stable directional control: short digital presses do not accumulate yaw.
-    const club=this.options.level==='discovery';
+    // Track-relative bicycle model. Wheel angle creates yaw; travel follows
+    // the velocity vector. A small heading damper keeps digital inputs usable.
+    const club=this.options.level==='discovery',axis=clamp(this.input.axis||0,-1,1)*control;
+    const k=channel(t,t.turns,c.s),ahead=channel(t,t.turns,c.s+clamp(c.speed*.17,2,10));
+    const road=channel(t,t.turns,c.s+1),speed=Math.abs(c.speed),v=speed*meters,vKph=v*3.6;
+    const direction=c.speed<0?-1:1,roll=clamp(vKph/26,0,1);
+    // A tap makes a small correction. Unwinding and countersteering must
+    // not wait for the full initial rack travel before taking effect.
+    const release=!axis||axis*c.steerInput<0||Math.abs(axis)<Math.abs(c.steerInput);
+    c.steerInput+=(axis-c.steerInput)*(1-Math.exp(-dt*(release?24:club?7.3:9.6)));
+    const steer=c.steerInput*(.70+.30*c.steerInput*c.steerInput);
+    const gripRoot=Math.sqrt(grip),rubber=gripRoot*kerbFactor;
+    const apex=channel(t,t.apex,c.s)*rubber;
+    const bend=clamp(Math.abs(k)*65,0,1),laneError=Math.abs(c.lane-idealLane(t,c.s));
+    const lineCost=bend*ease01((laneError-1.6)/10);
+    const cornerSpeed=apex*(1.07-.19*lineCost);
+    const load=bend*(speed/Math.max(1,cornerSpeed))**2;
+    const planned=this.gripCap(c.s,grip)*kerbFactor*(1.05-.18*lineCost);
+    // Keep pedal forces continuous. With no braking, Sport can run wide.
+    // In Club the assist anticipates the corner, without stacking two brakes.
     c.recovery=Math.max(0,(c.recovery||0)-dt);
     c.reverseHold=brake&&c.speed<=.1?c.reverseHold+dt:0;
-    if(brake){
-     if(c.speed>0)c.speed=Math.max(0,c.speed-(34+18*clamp(c.speed*kph/290,0,1))*Math.sqrt(grip)*brakeAmount/meters*dt);
-     else if(c.reverseHold>.38)c.speed=Math.max(-20/kph,c.speed-8/meters*dt);
-    }else if(gas){
-     if(c.speed<0)c.speed=Math.min(0,c.speed+20/meters*dt);
-     else{const top=Math.min(380,(boosting?380:350)*(1+.029*tow))/kph*performance.top*kerbFactor,v=Math.abs(c.speed)*meters,drive=(straight?1:clamp((this.gripCap(c.s,grip)*(club?1.01:1)*kerbFactor+4/kph-c.speed)/(8/kph),0,1))*(boosting?38:27)/meters*gas*performance.traction*(1+.13*tow)*(c.recovery>0?.37:1)*(1-.72*(c.speed/top)**4),drag=(.6+.00016*v*v)/meters;c.speed=clamp(c.speed+(drive-drag)*dt,0,top);}
-    }else c.speed=Math.sign(c.speed)*Math.max(0,Math.abs(c.speed)-((club?5.8:6.8)+.00074*(c.speed*meters)**2)/meters*dt);
-    const axis=clamp(this.input.axis||0,-1,1)*control,curvature=angle(at(t,c.s+6).a-at(t,c.s-6).a)/12;
-    c.steerInput+=(axis-c.steerInput)*(1-Math.exp(-dt*(axis?(club?8.8:12.5):19)));
-    const moving=clamp(Math.abs(c.speed)*kph/15,0,1),direction=c.speed<0?-1:1;
-    const vKph=Math.abs(c.speed)*kph,maxHeading=.28+1.12/(1+(vKph/95)**2),safe=this.gripCap(c.s,grip)*kerbFactor,excess=Math.max(0,c.speed/Math.max(1,safe)-1);
-    // A shared grip envelope prevents the player carrying unrestricted speed through corners.
-    const cornerLimit=straight?Infinity:safe*(club?1.01:1);
-    // Brake input takes priority. Never add a second full braking force on top.
-    const assist=Math.max(0,(club?26:23)-brakeAmount*38);
-    if(c.speed>cornerLimit)c.speed-=Math.min(assist/meters*dt,(c.speed-cornerLimit)*(1-Math.exp(-dt*4.4)));
-    // Combined braking and steering consume a shared contact patch. Exceeding it pushes the nose wide.
-    const steer=c.steerInput*(.62+.38*c.steerInput*c.steerInput);
-    const curveLoad=Math.min(1.24,Math.abs(curvature)*Math.max(0,c.speed)*.46);
-    const demand=Math.hypot(curveLoad+.38*Math.abs(steer),brakeAmount*.82);
-    const slide=clamp((demand-Math.sqrt(grip))*.95+excess*.96,0,1);
-    c.understeer=slide;
-    // Energy lost to scrubbing across the track on an overloaded front axle.
-    if(c.speed>0)c.speed*=Math.exp(-dt*slide*slide*(club?.105:.16)*(1-brakeAmount*.8));
-    const cornerPush=clamp(curvature*Math.max(0,c.speed)*(club?.098:.153),-.38,.38);
-    const steeringPower=maxHeading*Math.max(.65,Math.sqrt(grip))*(1-slide*.30);
-    const outside=club&&direction>0?ease01((Math.abs(c.lane)-6.4)/4.3):0;
-    const push=cornerPush*(1+slide*.48);
-    const targetHeading=direction*steer*steeringPower-push-outside*(Math.sign(c.lane)*.065-push);
+    const brakingZone=planned<335/kph&&this.curveCap(c.s+5)<this.curveCap(c.s-3);
+    const allowed=brakingZone?Math.min(planned,cornerSpeed):cornerSpeed;
+    const automatic=straight||direction<0?0:clamp((c.speed-allowed*(club?1:1.09))*meters*7,0,(club?33:9)*gripRoot);
+    const driverBrake=brakeAmount*(34+18*clamp(vKph/290,0,1))*gripRoot;
+    const stopping=Math.max(automatic,driverBrake);
+    c.assistBraking=automatic>3&&automatic>driverBrake;
+    const pressure=clamp(stopping/(49*gripRoot),0,1);
+    // Braking transfers load to the front axle. Heavy simultaneous braking
+    // and cornering exhaust the contact patch. Winding off lock frees drive.
+    const longitudinal=pressure*.70;
+    const reserve=Math.sqrt(1-longitudinal*longitudinal);
+    const demand=load+.11*Math.max(0,steer*Math.sign(k))+.06*steer*steer;
+    const saturation=clamp((demand-reserve)*1.12,0,1);
+    c.understeer=(c.understeer||0)+(saturation-(c.understeer||0))*(1-Math.exp(-dt*10));
+    const slide=c.understeer;
+    // If the fronts have washed out, reapplying full power immediately
+    // prolongs the slide. Unloading the front or opening the wheel recovers grip.
+    const washed=slide*ease01((load-.86)/.50);
+    const recovery=gas>.76?(club?1.38:.96):3.3;
+    c.pushWide=Math.max(washed,(c.pushWide||0)*Math.exp(-dt*recovery));
+    const driveGrip=(1-(club?.70:.90)*c.pushWide)*Math.sqrt(1-Math.min(.94,Math.pow(.66*load+.21*Math.abs(steer),2)));
+    if(brake&&c.speed<=0){
+     if(c.reverseHold>.38)c.speed=Math.max(-20/kph,c.speed-8/meters*dt);
+    }else if(c.speed<0){
+     c.speed=Math.min(0,c.speed+(gas?20:6)/meters*dt);
+    }else{
+     const top=Math.min(380,(boosting?380:350)*(1+.029*tow))/kph*performance.top*kerbFactor;
+     const drive=(boosting?38:28.5)*gas*driveGrip*performance.traction*(1+.13*tow)*(c.recovery>0?.37:1)*clamp(1-.72*(speed/top)**4,0,1);
+     const drag=gas?.6+.00016*v*v:(club?5.8:6.8)+.00074*v*v;
+     const trim=straight?1:clamp((allowed*kph+6-vKph)/11,0,1);
+     const scrub=v*(slide*slide*(club?.36:.52)+.025*steer*steer+.10*lineCost);
+     const acc=Math.min(drive*trim,Math.max(0,(top-speed)*meters*6))-drag;
+     const coast=Math.max(scrub,Math.min(17,(speed-top)*meters*5));
+     c.speed=clamp(c.speed+((stopping>0?-stopping:acc)-coast*(1-pressure*.85))*dt/meters,0,380/kph);
+    }
+    const arcScale=clamp(1-c.lane*road,.67,1.42);
+    const velocity=speed*RACE_PACE,rate=road*velocity/arcScale;
+    const wheelbase=t.carLength*.54;
+    const steerRate=(club?2.72:2.95)*roll/(1+.53*(vKph/240)**2);
+    const response=club?7.6:8.1;
+    const arc=clamp((.69*k+.31*ahead)*velocity,-2.8,2.8);
+    const support=club?.63:.36;
+    const correction=(ahead-k)*velocity*.22;
+    const free=clamp(1-slide*(club?.34:.53)+.06*pressure,.48,1.08);
+    const commanded=steer*steerRate*free+rate-(1-support)*arc+correction;
+    const yawLimit=Math.abs(rate)*Math.min(1.05,(club?.5+.5*reserve:reserve)/Math.max(.7,load))+(1-(club?.40:.70)*slide)*steerRate;
+    const yaw=clamp(commanded,-yawLimit,yawLimit);
+    const side=Math.sign(c.lane);
+    const edge=ease01((Math.abs(c.lane)-7.2)/3.9);
+    const protect=club&&direction>0?edge*Math.max(0,(yaw-rate)*side)*.93:0;
+    const verge=club&&direction>0?ease01((Math.abs(c.lane)-8.8)/2.45):0;
+    const turn=(yaw-rate-side*(protect+verge*.80))*direction;
+    // Progressive loss on the verge, before any contact with the barrier.
+    if(verge)c.speed*=Math.exp(-dt*verge*.76);
     c.impactYaw=(c.impactYaw||0)*Math.exp(-dt*2.4);c.impactV=(c.impactV||0)*Math.exp(-dt*3.5);c.bump=(c.bump||0)*Math.exp(-dt*9);
-    const response=1-Math.exp(-dt*(club?11:14)*moving);
-    const change=angle(targetHeading+c.impactYaw-c.headingError)*response;
+    const yawError=turn-response*angle(c.headingError-c.impactYaw);
+    const change=clamp(yawError,-3.5,3.5)*roll*dt;
     c.headingError=angle(c.headingError+change);
-    c.yawRate=change/Math.max(.001,dt);c.steerAngle=clamp(c.steerInput*(.16+.26/(1+(vKph/145)**2))+curvature*t.carLength*.32,-.46,.46);
-    const desiredV=Math.sin(c.headingError)*c.speed;
-    const previousLateral=(c.laneV||0)-c.impactV;
-    c.laneV=previousLateral+(desiredV-previousLateral)*(1-Math.exp(-dt*(22-12*slide)))+c.impactV;
+    c.yawRate=rate+change/Math.max(.001,dt);
+    const rack=Math.atan2(wheelbase*(commanded-response*c.headingError),Math.max(13,velocity));
+    c.steerAngle=clamp(rack,-.46,.46);
+    const slipAngle=clamp((.015+.092*slide)*arc,-.19,.19)*roll;
+    const desiredV=Math.sin(c.headingError-slipAngle)*c.speed;
+    c.laneV+=(desiredV+c.impactV-c.laneV)*(1-Math.exp(-dt*(29-12*slide)));
     if(Math.abs(c.speed)<.01)c.laneV=0;
     // Club tolerates a held steering button alongside a rival. Keep the
     // wheels apart without braking either car or changing the racing line.
@@ -694,7 +763,9 @@ class Race {
       }
      }
     }
-    c.lane+=c.laneV*dt*RACE_PACE;c.s+=c.speed*Math.cos(c.headingError)*dt*RACE_PACE;
+    const cosSlip=Math.sqrt(1-clamp(c.laneV/Math.max(.01,Math.abs(c.speed)),-.8,.8)**2);
+    c.lane+=c.laneV*dt*RACE_PACE;
+    c.s+=c.speed*cosSlip*dt*RACE_PACE/arcScale;
     const limit=half+1.2;
     if(Math.abs(c.lane)>limit){
      c.lane=Math.sign(c.lane)*limit;
@@ -704,7 +775,7 @@ class Race {
     }
     c.targetLane=c.lane;c.steer=c.steerAngle/.24;
    }
-   c.boost=clamp(c.boost+(boosting?-24:brake?15:4)*dt,0,100);c.boosting=boosting;c.braking=brake||c.trafficBraking||!!c.id&&c.speed>(c.targetSpeed??this.curveCap(c.s))+.1;
+   c.boost=clamp(c.boost+(boosting?-24:brake?15:4)*dt,0,100);c.boosting=boosting;c.braking=brake||c.assistBraking||c.trafficBraking||!!c.id&&c.speed>(c.targetSpeed??this.curveCap(c.s))+.1;
    c.wear=clamp(c.wear+Math.max(0,c.s-before)/t.length*performance.wear*(boosting?1.25:1)*(1+.22*(c.understeer||0)),0,1);c.slip=Math.max(contact.penalty/.5,c.understeer||0);
    Object.assign(c,pose(t,c.s,c.lane));c.a+=c.headingError;this.driveTrain(c);
    this.crossLine(c,before,dt);
@@ -939,10 +1010,19 @@ class Race {
    const lateral=o.phase==='track'?Math.abs(o.lane-c.lane):Math.abs(-(o.x-p.x)*si+(o.y-p.y)*co);
    if(ds>t.carLength&&ds<t.carLength*8&&lateral<t.carWidth&&o.phase==='track'&&o.speed*kph>140&&c.speed*kph>135)
     draft=Math.max(draft,(1-ds/(t.carLength*8))*(1-lateral/t.carWidth));
-   if(ds<=0||ds>t.carLength*4||lateral>t.carWidth*1.06)continue;
-   const free=Math.max(0,ds-t.carLength*1.03-.12),safe=Math.max(0,o.speed)+free*2.5/RACE_PACE;
-   cap=Math.min(cap,safe);
-   if(free<.35)cap=Math.min(cap,Math.max(0,o.speed));
+   if(ds<=0||ds>t.carLength*4||lateral>t.carWidth*1.23)continue;
+   // Compare along-track rates. On the inside line the same road speed
+   // covers more centreline distance. Leave room for both front wings.
+   const onRoad=o.phase==='track',turn=channel(t,t.turns,c.s+ds*.5);
+   const inner=clamp(1-turn*c.lane,.67,1.42);
+   const wing=Math.min(.85,Math.abs(c.headingError||0)+Math.abs(o.headingError||0));
+   const together=onRoad&&(c.approach||o.approach);
+   const margin=t.carLength*(together?1.18:1.10)+wing*1.3;
+   const gap=ds-(onRoad?margin/Math.min(1,inner):t.carLength*1.03);
+   const ourRate=!c.id&&!c.approach&&!c.rejoining?inner:1;
+   const theirRate=onRoad&&!o.id&&!o.approach&&!o.rejoining?clamp(1-turn*o.lane,.67,1.42):1;
+   const safe=ourRate*(Math.max(0,o.speed)/theirRate+Math.max(-1,gap)*2.5/RACE_PACE);
+   cap=Math.min(cap,Math.max(0,safe));
   }
   if(c.speed>cap){c.speed=Math.max(cap,c.speed-65/t.metersPerUnit*dt);c.trafficBraking=true;}
   c.trafficCap=cap;c.draft=(c.draft||0)+(draft-(c.draft||0))*(1-Math.exp(-4*dt));

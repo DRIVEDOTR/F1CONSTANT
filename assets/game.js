@@ -6,13 +6,13 @@ const optionsPanel=document.createElement('section');
 optionsPanel.className='ar-driving';
 optionsPanel.innerHTML=`<h3>Réglages de pilotage</h3>
 <label><input type="checkbox" id="arLine" checked> Trajectoire conseillée</label>
-<p>Vert pour accélérer, jaune pour lever le pied, rouge pour freiner. Le nombre indique la vitesse cible en km/h. Touche L pour afficher ou masquer le tracé.</p>
+<p>Vert pour accélérer, jaune pour lever le pied, rouge pour freiner avant de tourner. Le nombre indique la vitesse cible en km/h. Touche L pour afficher ou masquer le tracé.</p>
 <label><input type="checkbox" id="arFixed"> Garder le circuit orienté dans le même sens</label>
 <p>Zoom constant. Par défaut, la vue suit les courbes. Cochez cette option pour supprimer aussi la rotation. Gauche et droite restent celles du pilote.</p>
 <label><input type="checkbox" id="arAutoBox" checked> Arrêt automatique en Club</label>
 <p>Si l’arrêt obligatoire reste à faire, l’équipe le réserve à l’avant-dernier tour. Vous pouvez l’annuler avant le guidage.</p>
 <label for="arServiceView">Caméra des stands</label>
-<select id="arServiceView"><option value="top">Vue du dessus · 4 roues</option><option value="3d">Vue 3D · trois quarts</option></select>
+<select id="arServiceView"><option value="3d">3D · équipe et gros plan</option><option value="top">Vue du dessus · 4 roues</option></select>
 <p>Écran tactile · glissez sur la piste pour doser la direction. Les flèches restent disponibles.</p>
 <p>Manette standard · stick gauche, gâchettes pour les pédales, A pour le boost et X pour les stands.</p>`;
 $('arRecord').after(optionsPanel);
@@ -23,16 +23,17 @@ const rubberLabel=$('arWear').previousElementSibling;
 const prefsKey='f1-constant-driving-v60';
 try{
  const prefs=JSON.parse(localStorage.getItem(prefsKey));
- if(prefs){$('arLine').checked=prefs.line!==false;$('arFixed').checked=!!prefs.fixed;$('arAutoBox').checked=prefs.autoBox!==false;if(Number.isFinite(prefs.zoom))$('arZoom').value=prefs.zoom;$('arServiceView').value=prefs.view==='3d'?'3d':'top';}
+ if(prefs){$('arLine').checked=prefs.line!==false;$('arFixed').checked=!!prefs.fixed;$('arAutoBox').checked=prefs.autoBox!==false;if(Number.isFinite(prefs.zoom))$('arZoom').value=prefs.zoom;$('arServiceView').value=prefs.serviceCamera==='top'?'top':'3d';}
 }catch(_){}
 function setupDriving(){
  renderer.guide=$('arLine').checked;renderer.fixedBearing=$('arFixed').checked;renderer.zoom=Number($('arZoom').value)/100;
  renderer.pitView=$('arServiceView').value;
+ $('arPractice').querySelector('span').textContent=renderer.pitView==='3d'?'3D · ralenti':'Vue du dessus';
 }
 setupDriving();
 optionsPanel.onchange=()=>{
  setupDriving();
- try{localStorage.setItem(prefsKey,JSON.stringify({line:renderer.guide,fixed:renderer.fixedBearing,autoBox:$('arAutoBox').checked,zoom:Number($('arZoom').value),view:renderer.pitView}));}catch(_){}
+ try{localStorage.setItem(prefsKey,JSON.stringify({line:renderer.guide,fixed:renderer.fixedBearing,autoBox:$('arAutoBox').checked,zoom:Number($('arZoom').value),serviceCamera:renderer.pitView}));}catch(_){}
  schedule();
 };
 let drag=null,padPit=false;
@@ -192,7 +193,7 @@ async function start(session,grid){
 }
 function resetLoop(){if(frame)cancelAnimationFrame(frame);frame=0;last=0;hudAt=0;}
 function resume(){
- if(race?.trialDone){void pitPractice();return;}
+ if(race?.trialDone){if(race.cornerTrial)void cornerPractice(true);else void pitPractice();return;}
  if(!race||race.state==='finished'||document.hidden)return;
  clear();resetLoop();if(race.state==='paused')race.pause();
  if(frameError){renderer.recover?.();frameError='';}
@@ -224,6 +225,52 @@ async function pitPractice(){
  canvas.focus({preventScroll:true});shell.scrollIntoView({block:'start',behavior:'instant'});renderHUD();schedule();await audio.start();
 }
 $('arPractice').onclick=pitPractice;
+// Pick a heavy braking zone, with enough road before and after the apex.
+// Replays keep the same initial speed, tyres, weather, track and position.
+function practiceZone(t){
+ let apex=0,best=-Infinity;
+ const m=t.metersPerUnit,n=t.points.length;
+ for(let i=0;i<n;i++){
+  const delta=d=>t.speedCaps[C.mod(i+Math.round(d/m/t.step),n)]*t.kphPerUnit;
+  const gain=(delta(-190)+delta(-100))*.5-delta(0);
+  const score=gain+.3*(delta(115)-delta(0))+.33*Math.min(36,Math.abs(t.turns[i])*1000);
+  if(score>best&&Math.abs(t.turns[i])>.009){apex=i*t.step;best=score;}
+ }
+ return {start:apex-274/m,apex,end:apex+161/m,side:C.angle(C.at(t,apex+9).a-C.at(t,apex-9).a)<0?'gauche':'droite'};
+}
+async function cornerPractice(replay=false){
+ resetLoop();clear();if(frameError)renderer.recover();frameError='';
+ const t=readTrack($('arCircuit').value),z=practiceZone(t),weatherSeed=replay?race.weather.seed:C.freshSeed();
+ const seed=replay?race.options.seed:C.freshSeed(),prior=replay?race.cornerTrial.best:null;
+ race=new C.Race(t,{...getSettings('race'),seed,weatherSeed,laps:3,autoBox:false});
+ race.trial=true;race.requiredStops=0;race.cornerTrial={...z,best:prior,entry:null,middle:null,maxSlip:0};
+ for(const o of race.cars.slice(1)){o.finished=true;o.onTrack=false;o.finishTime=0;}
+ const p=race.player;
+ p.s=z.start;p.lane=p.targetLane=C.idealLane(t,p.s);p.tyreTemp=C.tyreWindow(p.tyre);
+ p.speed=Math.min(202/t.kphPerUnit,race.gripCap(p.s,1)*.86);
+ Object.assign(p,C.pose(t,p.s,p.lane));race.driveTrain(p);
+ race.start();race.countdown=2;
+ finishedShown=false;resolvingFinish=false;$('arResult').hidden=true;shell.dataset.playing='true';renderer.key=null;
+ $('arLevelName').textContent=level==='challenge'?'SPORT':'CLUB';$('arRaceName').textContent=t.city+' · Virage à '+z.side;
+ canvas.focus({preventScroll:true});shell.scrollIntoView({block:'start',behavior:'instant'});renderHUD();schedule();await audio.start();
+}
+function cornerEnd(){
+ const z=race.cornerTrial,p=race.player,t=race.track,k=t.kphPerUnit;
+ if(!z||race.state!=='racing')return false;
+ const left=(z.apex-p.s)*t.metersPerUnit;
+ if(left<=105&&z.entry==null)z.entry=Math.round(p.speed*k);
+ if(left<=0&&z.middle==null)z.middle=Math.round(p.speed*k);
+ if(left<100&&left> -65)z.maxSlip=Math.max(z.maxSlip,p.understeer||0);
+ if(p.s<z.end&&race.time<22)return false;
+ z.complete=p.s>=z.end;
+ if(z.complete){
+  z.exit=Math.round(p.speed*k);z.previous=z.best;
+  if(!race.contacts)z.best=Math.min(z.best??Infinity,race.time);
+ }
+ return true;
+}
+$('arCornerPractice').onclick=()=>void cornerPractice();
+
 function pit(){if(race?.state!=='racing'||!race.canBox())return;race.requestPit();canvas.focus({preventScroll:true});hudAt=0;schedule();}
 function updateInput(){
  const all=new Set([...keyboard,...pointers.values()]),pad=readPad();
@@ -242,10 +289,12 @@ function frameTick(now){
   const delta=Math.min(.065,last?(now-last)/1000:0);last=now;updateInput();
   if(resolvingFinish&&race.state==='racing'){
    const deadline=performance.now()+5;for(let i=0;i<120&&performance.now()<deadline&&race.state==='racing';i++)race.step(1/60);
-  }else{const n=Math.max(1,Math.ceil(delta/.01));for(let i=0;i<n;i++)race.step(delta/n);}
+  }else{const slow=race.trial&&race.player.phase==='service'&&renderer.pitView==='3d';
+   const elapsed=slow?delta*.4:delta,n=Math.max(1,Math.ceil(elapsed/.01));
+   for(let i=0;i<n;i++)race.step(elapsed/n);}
   const following=race.followFinish();if(following?.ready&&race.state==='racing')resolvingFinish=true;
   try{for(const e of race.drainEvents())if(!resolvingFinish&&e.type!=='message'&&(e.type!=='spin'||!e.id))audio.cue(e.type,e.up);audio.update(race.followFinish()?.car||race.player,race.state==='racing'&&!resolvingFinish,race.track.kphPerUnit);}catch(_){audio.message='Son interrompu · la course continue.';}
-  if(race.trial&&race.player.handover!=null&&race.time-race.player.handover>=7){
+  if(race.trial&&(cornerEnd()||race.player.handover!=null&&race.time-race.player.handover>=7)){
    race.trialDone=true;race.pause();clear();audio.pause();hudAt=0;
   }
   rememberLap();if(race.championshipRound&&race.time-lastAutoSave>=10&&race.state!=='finished'){lastAutoSave=race.time;saveChamp();}
@@ -263,7 +312,7 @@ function frameTick(now){
 function schedule(){if(!frame&&active()&&!document.hidden)frame=requestAnimationFrame(frameTick);}
 function renderHUD(){
  renderBannerRecord();$('arRaceSaveStatus').hidden=!race.championshipRound;const p=race.player,t=race.track,qual=race.options.session==='qualifying';const following=race.followFinish(),after=!!following&&race.state!=='finished';shell.dataset.finishedPlayer=String(p.finished&&!qual);$('arFinishFollow').hidden=!after;$('arFinishAdvance').disabled=resolvingFinish;$('arFinishAdvance').textContent=resolvingFinish?'Calcul du classement…':'Classement et podium →';$('arFinishFollowText').textContent=resolvingFinish?'Simulation des arrivées restantes · '+race.cars.filter(c=>c.finished).length+' / '+race.cars.length+' arrivées calculées':following?.car?'Caméra : '+following.car.name+' · '+following.arrived+' / '+following.total+' arrivées proches':'Dernières arrivées proches terminées.';shell.dataset.qualifying=String(qual);shell.dataset.pit=String(p.phase==='service'||p.lastPitAt!==undefined&&race.time-p.lastPitAt<.49);
- shell.dataset.trial=String(!!race.trial);
+ shell.dataset.trial=String(!!race.trial);shell.dataset.corner=String(!!race.cornerTrial);
  shell.dataset.guided=String(!!p.approach||!!p.pit||!!p.rejoining);
  if(p.approach||p.pit)boostLatched=false;
  const blocked=p.phase==='service'?p.pit.wheels.map((w,i)=>({...C.wheelState(p.pit,i),i})).find(w=>w.blocked):null;
@@ -288,14 +337,14 @@ function renderHUD(){
  $('arStopStatus').textContent=race.requiredStops?'Arrêt obligatoire : '+p.pitStops+' / '+race.requiredStops+(p.pitStops>=race.requiredStops?' · validé':' · à effectuer'):'Arrêt facultatif';
  $('arStopRule').textContent='Grand Prix de 3 tours ou plus : un changement de pneus obligatoire pour être classé. La règle vaut pour toutes les F1.';
  $('arPause').disabled=!['racing','countdown','paused'].includes(race.state);$('arPause').textContent=race.state==='paused'?'▶ Reprendre':'Ⅱ Pause';
- const locked=!!p.pit?.compound||p.phase==='service'||!!p.pit?.done;
+ const locked=!!race.cornerTrial||!!p.pit?.compound||p.phase==='service'||!!p.pit?.done;
  const closed=!qual&&p.phase==='track'&&!p.approach&&!p.rejoining&&!p.spin&&!race.canBox();
  $('arPitTyre').disabled=locked||qual;
  root.querySelectorAll('[data-ar-tyre]').forEach(b=>b.disabled=locked||qual);
  $('arPit').disabled=race.state!=='racing'||!race.canBox();
  $('arPit').setAttribute('aria-pressed',String(p.pitRequested||!!p.pit));
  $('arPit').textContent=p.phase==='service'?'Au box':p.rejoining||p.pit?.done?'Sortie auto':p.approach||p.pit?'Guidage':closed?'Fermé':p.pitRequested?'Annuler · T'+(Math.floor(p.pitEntry/t.length)+1):'Box Box !';
- $('arPitHelp').textContent=qual?'Les arrêts sont disponibles pendant le Grand Prix.':closed?'Dernière entrée dépassée.':p.rejoining?'Reprenez les gaz au signal.':p.pit?.done?'Sortie guidée et réinsertion en piste.':locked?'Gommes confirmées · le feu vert attend les quatre roues et une voie libre.':p.approach||p.pit?'Guidage actif. Vous pouvez encore changer de gomme avant le box.':p.pitRequested?'Arrêt réservé au tour '+(Math.floor(p.pitEntry/t.length)+1)+' · touche P pour annuler avant le guidage.':'Choisissez les pneus puis demandez l’arrêt. L’entrée, le freinage et la sortie sont guidés.';
+ $('arPitHelp').textContent=race.cornerTrial?'Essai de virage en solo.':qual?'Les arrêts sont disponibles pendant le Grand Prix.':closed?'Dernière entrée dépassée.':p.rejoining?'Reprenez les gaz au signal.':p.pit?.done?'Sortie guidée et réinsertion en piste.':locked?'Gommes confirmées · le feu vert attend les quatre roues et une voie libre.':p.approach||p.pit?'Guidage actif. Vous pouvez encore changer de gomme avant le box.':p.pitRequested?'Arrêt réservé au tour '+(Math.floor(p.pitEntry/t.length)+1)+' · touche P pour annuler avant le guidage.':'Choisissez les pneus puis demandez l’arrêt. L’entrée, le freinage et la sortie sont guidés.';
  const msg=race.state==='ready'?'Maintenez GAZ pour démarrer, puis anticipez le premier virage.':race.state==='paused'?'Session en pause.':race.state==='finished'?'Session terminée.':p.finished&&p.disqualified?'Arrivée non validée · arrêt obligatoire manquant. Le classement final reste disponible.':p.finished?(resolvingFinish?'Calcul des arrivées restantes, des temps et du podium…':'Drapeau à damier · suivez les trois F1 derrière vous ou affichez le classement.'):race.messageUntil>race.time?race.message:p.spin?'Perte d’adhérence · freinez puis corrigez la direction.':p.phase==='service'?(p.pit.waitingForTraffic?'Roues prêtes · attente d’une voie libre avant de repartir.':blocked?['Arrière gauche','Arrière droite','Avant gauche','Avant droite'][blocked.i]+' · '+(blocked.phase==='loosen'?'desserrage difficile':'serrage difficile'):'Quatre équipes changent vos roues · le départ attend la dernière validation'):p.phase==='pit'?'Limiteur activé · stands guidés':tyreAdvice.warning&&p.phase==='track'?tyreAdvice.warning+(tyreAdvice.penalty>=10?' Vitesse maxi −'+tyreAdvice.penalty+' %.':'')+(qual?" Adaptez votre choix au garage avant le Grand Prix.":" Choisissez vos pneus puis Box Box !"):p.pitQueue?'File aux stands · attendez votre tour, entrée guidée.':p.speed<-.1?'MARCHE ARRIÈRE · tournez pour vous dégager, puis GAZ pour repartir.':p.speed<1?'GAZ pour avancer · maintenez FREIN à l’arrêt pour reculer.':p.kerbPenalty>.01?'Vibreurs · '+p.kerbWheels+' roue(s) en contact · ralentissement '+Math.round(p.kerbPenalty*100)+' %.':race.weather.wet>.25&&!['intermediate','wet'].includes(p.tyre)?'Piste mouillée · slicks en difficulté, envisagez les intermédiaires ou pluie.':p.braking?'FREIN MANUEL · préparez votre sortie de virage':p.throttle>0?'GAZ MANUELS · anticipez le prochain freinage':'LEVER DE PIED · la F1 ralentit ; FREIN pour ralentir davantage.';
  let tip=msg;
  if(race.state==='racing'&&!p.finished&&p.phase==='track'&&!p.spin&&!p.pitRequested&&race.time>=race.messageUntil&&!tyreAdvice.warning&&p.speed>1){
@@ -317,7 +366,15 @@ function renderHUD(){
  $('arOverlayTitle').textContent=race.state==='paused'?'PAUSE':race.state==='countdown'?String(Math.max(1,Math.ceil(race.countdown))):qual?'OBJECTIF : LA POLE':'LA GRILLE VOUS ATTEND';
  $('arOverlayText').textContent=race.state==='paused'?'La session reprendra exactement ici.':race.state==='countdown'?'Maintenez GAZ pour le départ.':qual?'Deux tours seul en piste. Les chronos adverses sont simulés séparément pour la grille du GP.':'Choisissez votre F1 et vos adversaires, puis lancez la course.';
  $('arResume').textContent=race.trialDone?'REFAIRE UN ESSAI':'REPRENDRE →';
- if(race.trialDone){
+ if(race.cornerTrial&&race.state==='countdown')$('arOverlayText').textContent='Départ lancé · virage à '+race.cornerTrial.side+'. Maintenez GAZ.';
+ if(race.trialDone&&race.cornerTrial){
+  const z=race.cornerTrial;
+  $('arPause').disabled=true;
+  const hint=race.contacts?'Contact. Freinez avant de tourner.':z.maxSlip>.48?'La voiture élargit. Freinez plus tôt.':z.exit<z.middle?'Remettez les gaz en redressant.':'Passage sans contact.';
+  const delta=z.previous!=null&&!race.contacts?' Écart au meilleur essai '+(race.time>z.previous?'+':'')+(race.time-z.previous).toFixed(2)+' s.':'';
+  $('arOverlayTitle').textContent=z.complete?'VIRAGE EN '+race.time.toFixed(2)+' s':'ESSAI TERMINÉ';
+  $('arOverlayText').textContent=z.complete?'Entrée '+z.entry+' · Corde '+z.middle+' · Sortie '+z.exit+' km/h. '+hint+delta:'Maintenez GAZ pour terminer le passage en moins de 22 secondes.';
+ }else if(race.trialDone){
   $('arOverlayTitle').textContent='ARRÊT EN '+p.lastPitTime.toFixed(2)+' s';
   $('arOverlayText').textContent='Passage complet en '+p.transitTime.toFixed(1)+' s · '+C.TYRES[p.tyre].name+'. Garage pour revenir à la course.';
   $('arPause').disabled=true;
@@ -534,7 +591,7 @@ for(let i=0;i<DRIVERS_2026.length;i++){const li=document.createElement('li');li.
 const gp=document.createElement('button');gp.id='arGrandPrix';gp.className='ar-start';gp.textContent='GRAND PRIX →';gp.hidden=true;gp.onclick=()=>void start('race',qualifiedGrid);$('arAgain').before(gp);
 $('arTeam').onchange=updateDrivers;$('arDriver').onchange=()=>{normaliseOpponents();load();};$('arRandom').onclick=()=>{normaliseOpponents(true);load();};
 for(const id of ['arCircuit','arLaps','arTyre','arSession','arWeather','arTemperature'])$(id).addEventListener('change',load);
-root.querySelectorAll('[data-ar-level]').forEach(b=>b.onclick=()=>{level=b.dataset.arLevel;root.querySelectorAll('[data-ar-level]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('arModeHelp').textContent=level==='challenge'?'Direction réactive, adversaires très rapides. Gaz, freins et direction manuels.':'Direction manuelle proche du Sport, avec un filtrage un peu plus doux. Gaz et freins manuels. Maintenez FREIN à l’arrêt pour reculer.';load();});
+root.querySelectorAll('[data-ar-level]').forEach(b=>b.onclick=()=>{level=b.dataset.arLevel;root.querySelectorAll('[data-ar-level]').forEach(x=>x.setAttribute('aria-pressed',String(x===b)));$('arModeHelp').textContent=level==='challenge'?'Freinez en ligne droite, relâchez le frein en braquant puis accélérez en redressant. Assistance réduite.':'Braquez par petites pressions et suivez les flèches. Le freinage assisté et une aide en bord de piste facilitent les premiers tours.';load();});
 root.querySelectorAll('[data-ar-tyre]').forEach(b=>b.onclick=()=>{setTyre(b.dataset.arTyre);if(race.state==='racing')canvas.focus({preventScroll:true});});
 $('arStart').onclick=()=>{$('arSession').value==='championship'&&savedSession?resumeChamp():void start();};$('arAgain').onclick=()=>void start();$('arPause').onclick=pause;$('arResume').onclick=resume;$('arGarageButton').onclick=$('arChoose').onclick=garage;$('arPit').onclick=pit;$('arFullscreen').onclick=()=>setFullscreen(!shell.classList.contains('ar-fullscreen'));
 $('arRaceTyre').onchange=()=>{preRaceAdvice();if(race?.championshipRound&&race.state==='finished')saveChamp();};$('arTyreGuideCondition').onchange=renderTyreGuide;
@@ -563,7 +620,7 @@ window.addEventListener('pagehide',leave);window.addEventListener('pageshow',()=
 canvas.addEventListener('contextlost',e=>{e.preventDefault();frameError='Canvas interrompu';leave();$('arOverlay').hidden=false;$('arResume').hidden=false;});
 canvas.addEventListener('contextrestored',()=>{renderer.recover?.();if(active()){resetLoop();schedule();}});
 new ResizeObserver(()=>{if(active()){preview();schedule();}}).observe(canvas);
-window.F1Arcade=Object.freeze({state:()=>race?{version:65,progress:{savedAt:progressSavedAt,records:Object.values(lapRecords),sessionSaved:!!savedSession,storageError},recovery:{errors:loopErrors,message:frameError},circuit:race.track.id,totalCircuits:CIRCUITS_2026.length,state:race.state,session:race.options.session,level:race.options.level,laps:race.options.laps,time:race.time,position:race.rank(),player:{...race.player,pit:race.player.pit?{...race.player.pit}:null},cars:race.cars.map(c=>({...c})),pitHistory:[...race.pitHistory],camera:renderer.v?{...renderer.v}:null,championship:championship?JSON.parse(JSON.stringify(championship)):null,boostLatched,weather:{rain:race.weather.rain,wet:race.weather.wet,risk:race.weather.risk,phase:race.weather.phase,trackTemp:race.weather.trackTemp,plan:race.weather.plan},calibration:{lengthKm:race.track.lengthKm,kphPerUnit:race.track.kphPerUnit,referenceSeconds:race.track.referenceSeconds,targetLap:race.track.targetLap,profileLap:race.track.profileLap},audio:audio.state()}:null});
+window.F1Arcade=Object.freeze({state:()=>race?{version:66,progress:{savedAt:progressSavedAt,records:Object.values(lapRecords),sessionSaved:!!savedSession,storageError},recovery:{errors:loopErrors,message:frameError},circuit:race.track.id,totalCircuits:CIRCUITS_2026.length,state:race.state,session:race.options.session,level:race.options.level,laps:race.options.laps,time:race.time,position:race.rank(),player:{...race.player,pit:race.player.pit?{...race.player.pit}:null},cars:race.cars.map(c=>({...c})),pitHistory:[...race.pitHistory],camera:renderer.v?{...renderer.v}:null,championship:championship?JSON.parse(JSON.stringify(championship)):null,boostLatched,weather:{rain:race.weather.rain,wet:race.weather.wet,risk:race.weather.risk,phase:race.weather.phase,trackTemp:race.weather.trackTemp,plan:race.weather.plan},calibration:{lengthKm:race.track.lengthKm,kphPerUnit:race.track.kphPerUnit,referenceSeconds:race.track.referenceSeconds,targetLap:race.track.targetLap,profileLap:race.track.profileLap},audio:audio.state()}:null});
 updateDrivers();normaliseOpponents(true);load();
 if(new URLSearchParams(location.search).has('jeu'))window.addEventListener('DOMContentLoaded',()=>{window.showView('game');shell.scrollIntoView({block:'start'});},{once:true});
 })();

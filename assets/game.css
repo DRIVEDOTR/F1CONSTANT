@@ -201,3 +201,10 @@ body.ar-immersed{overflow:hidden}.ar-game.ar-fullscreen{position:fixed;inset:0;z
 .ar-game[data-trial=true] .ar-overlay-card{padding:16px}
 .ar-game[data-guided=true] .ar-stage .ar-track-actions select:disabled{opacity:.82}
 .ar-game[data-pit=true] .ar-stage{border-color:#415668}
+
+.ar-game[data-corner=true] .ar-box-controls,.ar-game[data-corner=true] .ar-pit-comparison,.ar-game[data-corner=true] .ar-strategy{display:none!important}
+.ar-game #arCornerPractice{color:#d1ffec;background:#143a34;border-color:#66cda475}
+.ar-game #arCornerPractice span{color:#90e9c2}
+.ar-game #arCornerPractice:is(:hover,:focus-visible){background:#205146}
+.ar-game[data-corner=true] .ar-overlay-card{width:min(94%,400px)}
+.ar-game[data-corner=true] .ar-overlay-card p{line-height:1.55}
