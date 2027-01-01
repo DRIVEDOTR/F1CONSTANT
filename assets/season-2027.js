@@ -71,21 +71,77 @@
     $('view-season-managers').innerHTML=hero(s,'Les managers 2027','Responsables sportifs et structures de direction annoncés pour la saison.')+'<div class="s27-actions">'+jump('managers','Managers 2026')+'</div><div class="s27-grid" style="margin-top:14px">'+s.teams.map(t=>'<article class="s27-card s27-team" style="--team-color:'+validColor(t.color)+'"><span class="s27-eyebrow">'+esc(t.name)+'</span><h3>'+esc(t.manager||'À confirmer')+'</h3><p>'+esc(t.managerRole||'Fonction à confirmer')+'</p><div class="s27-tags" style="margin-top:12px">'+tag(t.managerStatus==='confirmé'?'Confirmé':'À confirmer',t.managerStatus==='confirmé'?'s27-ok':'s27-warn')+'</div>'+(t.note?'<p class="s27-note">'+esc(t.note)+'</p>':'')+'<p class="s27-source">'+source(t.managerSource)+'</p></article>').join('')+'</div>'+sourceLine('f1Grid','aston');
     $('view-season-results').innerHTML=hero(s,'Saisons et résultats','Suivez la saison actuelle ou consultez les archives du championnat depuis 1950.')+'<div class="s27-actions">'+jump('archives','Archives 1950-2026')+jump('season-circuits','Calendrier 2027')+'</div><h3 class="s27-month">Classement 2027</h3>'+standings(s)+sourceLine('f1Grid');
   }
+  const archiveYear={academy:0,fe:0};
+  const archiveTab={academy:'standings',fe:'standings'};
+  const compactName=v=>norm(v).replace(/[^a-z0-9]/g,'');
+  const mediaURL=v=>typeof v==='string' && /^https:\/\/(contentfulproxy\.stadion\.io|res\.cloudinary\.com)\//i.test(v)?esc(v):'';
+  function seriesPhoto(url,alt,label,profile,kind='driver'){
+    const valid=mediaURL(url);
+    if(!valid)return '<div class="s27-media-fallback">'+esc(kind==='driver'?'Portrait non disponible':'Visuel non disponible')+'</div>';
+    return '<figure class="s27-media s27-media-'+kind+'"><img src="'+valid+'" alt="'+esc(alt)+'" loading="lazy" decoding="async" referrerpolicy="no-referrer"><div class="s27-media-fallback" hidden>Image momentanément indisponible'+(profile?' · '+official(profile,'voir la fiche officielle'):'')+'</div><figcaption>'+esc(label||'Image officielle')+(profile?' · '+official(profile,'Source'):'')+'</figcaption></figure>';
+  }
+  function infoTable(title,rows,cols,empty='Données à compléter après vérification.'){
+    return '<article class="s27-card s27-history-table"><h3>'+esc(title)+'</h3>'+(rows?.length?'<div class="s27-table-wrap"><table class="s27-table"><thead><tr>'+cols.map(c=>'<th scope="col">'+esc(c[0])+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+cols.map(c=>'<td>'+esc(c[1](r)??'Non renseigné')+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>':'<p class="s27-note">'+esc(empty)+'</p>')+'</article>';
+  }
+  const posCols=[['Pos.',r=>r.position],['Nom',r=>r.name],['Pts',r=>r.points]];
+  function career(s,person){
+    const match=(s.archives||[]).flatMap(a=>(a.drivers||[]).filter(r=>compactName(r.name)===compactName(person.name)).map(r=>({year:a.label,position:r.position,points:r.points,team:r.team})));
+    return match.length?'<details><summary>Historique dans le championnat</summary><div class="s27-career">'+match.map(r=>'<div><strong>'+esc(r.year)+'</strong><span>P'+esc(r.position)+' · '+esc(r.points)+' pts'+(r.team?' · '+esc(r.team):'')+'</span></div>').join('')+'</div></details>':'';
+  }
+  function seriesDriverCard(s,d,key){
+    return '<article class="s27-card s27-team s27-profile" style="--team-color:'+validColor(d.color)+'">'+seriesPhoto(d.photo,'Photo de '+d.name,d.photoLabel,d.profile)+'<div class="s27-kicker"><span>'+esc(d.flag||'')+' '+esc(d.country||'')+'</span><span>'+esc(d.number?'N° '+d.number:'')+'</span></div><h3>'+esc(d.name)+'</h3><p>'+esc(d.team||'Écurie à confirmer')+'</p>'+(d.partner?'<p>Partenaire : '+esc(d.partner)+'</p>':'')+'<div class="s27-tags">'+tag(d.status==='confirmé'?'Confirmé':'À confirmer',d.status==='confirmé'?'s27-ok':'s27-warn')+'</div>'+career(s,d)+(d.profile?'<p class="s27-source">'+official(d.profile,'Biographie et fiche officielle')+'</p>':'')+'<p class="s27-source">'+source(d.source)+'</p></article>';
+  }
+  function seriesTeamCard(s,t,key){
+    const car=s.car;
+    return '<article class="s27-card s27-team s27-profile" style="--team-color:'+validColor(t.color)+'">'+seriesPhoto(t.carImage,'Monoplace de '+t.name,t.carImageLabel,t.profile,'car')+'<h3>'+esc(t.name)+'</h3>'+(t.base?'<p>Base : '+esc(t.base)+'</p>':'')+(t.country?'<p>'+esc(t.country)+'</p>':'')+(t.note?'<p>'+esc(t.note)+'</p>':'')+'<p><strong>'+esc(t.carModel||car?.name||'Monoplace à confirmer')+'</strong></p>'+(t.carModelSource?'<p class="s27-source">'+source(t.carModelSource)+'</p>':'')+'<div>'+((t.drivers||[]).length?t.drivers.map(d=>'<div class="s27-teamline"><span>'+esc(d.flag||'')+' '+esc(d.name)+'</span>'+(d.number?tag('N° '+d.number):'')+'</div>').join(''):'<p>Effectif 2027 non confirmé.</p>')+'</div>'+(t.manager?'<p>'+esc(t.managerRole||'Direction')+' : <strong>'+esc(t.manager)+'</strong></p>':'')+(car?'<details><summary>Fiche technique de la monoplace</summary>'+carSpecs(car)+'</details>':'')+'<p class="s27-source">'+source(t.source)+(t.profile?' · '+official(t.profile,'Fiche de l’écurie'):'')+'</p></article>';
+  }
+  function carSpecs(car){
+    return '<dl class="s27-techspec">'+car.specs.map(([k,v])=>'<div><dt>'+esc(k)+'</dt><dd>'+esc(v)+'</dd></div>').join('')+'</dl><p class="s27-note">'+esc(car.year)+'</p><p class="s27-source">'+source(car.source)+(car.modelSource?' · '+source(car.modelSource):'')+'</p>';
+  }
+  function cars(s,key){
+    if(!s.car)return '<p class="s27-empty">Fiche technique en cours de vérification.</p>';
+    let c=s.car;
+    return '<article class="s27-card s27-car-hero"><div><span class="s27-eyebrow">'+esc(key==='fe'?'Électrique':'Monotype')+'</span><h3>'+esc(c.name)+'</h3><p>'+esc(c.intro)+'</p></div>'+carSpecs(c)+'</article>'+(c.generations?infoTable('Les générations de Formule E',c.generations,[['Génération',r=>r[0]],['Saisons',r=>r[1]],['Puissance max.',r=>r[2]],['Vitesse max.',r=>r[3]],['Récupération max.',r=>r[4]]]):'')+'<h3 class="s27-month">Monoplaces et livrées par écurie</h3><div class="s27-grid">'+(s.teams||[]).map(t=>seriesTeamCard(s,t,key)).join('')+'</div>';
+  }
+  function managerCards(s,key){
+    return '<p class="s27-note">'+esc(key==='academy'?'Fonctions sportives des équipes de F1 Academy, identifiées pour 2026. Les reconductions en 2027 ne sont pas présumées.':'Responsables sportifs de la saison 2027. Une fiche ancienne est indiquée comme telle.')+'</p><div class="s27-grid">'+(s.teams||[]).map(t=>'<article class="s27-card s27-team s27-profile" style="--team-color:'+validColor(t.color)+'"><span class="s27-eyebrow">'+esc(t.name)+'</span><h3>'+esc(t.manager||'À confirmer')+'</h3><p>'+esc(t.managerRole||'Fonction à confirmer')+'</p>'+tag(t.managerStatus==='confirmé'?'Confirmé':t.managerStatus==='archive'?'Archive 2026':'À confirmer',t.managerStatus==='confirmé'?'s27-ok':'s27-warn')+'<p class="s27-source">'+source(t.managerSource)+(t.profile?' · '+official(t.profile,'Fiche de l’écurie'):'')+'</p></article>').join('')+'</div>';
+  }
+  function archived(s,key){
+    if(!s.archives?.length)return '<p class="s27-empty">Archives en cours de vérification.</p>';
+    let a=s.archives[Math.min(archiveYear[key],s.archives.length-1)],tab=archiveTab[key];
+    let selector='<div class="s27-tabs" aria-label="Choisir la saison historique">'+s.archives.map((v,i)=>'<button type="button" data-archive-year="'+i+'" data-series="'+key+'" aria-pressed="'+(a===v)+'">'+esc(v.label)+'</button>').join('')+'</div>';
+    if(a.notStarted)return selector+'<p class="s27-empty">'+esc(a.note)+'</p>';
+    const archiveTabs=[['standings','Classements'],['drivers','Pilotes'],['teams','Écuries & voitures'],['managers','Managers']];
+    let titles='<div class="s27-archive-summary">'+stat(a.drivers.length,key==='academy'?'Pilotes classées':'Pilotes classés')+stat(a.teams.length,'Écuries classées')+stat(a.generation,'Génération')+'</div>';
+    let nav='<div class="s27-tabs s27-subtabs" aria-label="Données de la saison">'+archiveTabs.map(([v,l])=>'<button type="button" data-archive-tab="'+v+'" data-series="'+key+'" aria-pressed="'+(v===tab)+'">'+esc(l)+'</button>').join('')+'</div>';
+    let body;
+    if(tab==='drivers')body=infoTable('Pilotes de '+a.label,a.drivers,[['Pos.',r=>r.position],['Pilote',r=>r.name],['Écurie',r=>r.team],['N°',r=>r.number],['Pts',r=>r.points]]);
+    else if(tab==='teams')body=infoTable('Écuries de '+a.label,a.teams,[['Pos.',r=>r.position],['Écurie',r=>r.name],['Monoplace',r=>r.car||a.generation],['Pts',r=>r.points]]);
+    else if(tab==='managers')body='<div class="s27-grid">'+a.teams.map(t=>'<article class="s27-card s27-profile"><span class="s27-eyebrow">'+esc(t.name)+'</span><h3>'+esc(t.manager||'Non documenté')+'</h3><p>'+esc(t.managerRole||'Responsable de cette saison à vérifier')+'</p>'+(t.managerSource?'<p class="s27-source">'+official(t.managerSource,'Source datée')+'</p>':'')+'</article>').join('')+'</div><p class="s27-note">Les fonctions et les titulaires sont propres à cette saison. Une donnée absente n’est jamais déduite d’une saison ultérieure.</p>';
+    else body='<div class="s27-history-columns">'+infoTable('Classement pilotes',a.drivers,posCols)+infoTable('Classement écuries',a.teams,posCols)+'</div>'+(a.manufacturers?.length?infoTable('Classement constructeurs',a.manufacturers,posCols):'');
+    return selector+titles+nav+body+'<p class="s27-source">'+official(a.driverSource,'Classement officiel pilotes')+' · '+official(a.teamSource,'Classement officiel écuries')+(a.rosterSource?' · '+official(a.rosterSource,'Effectifs de la saison'):'')+(a.manufacturerSource?' · '+official(a.manufacturerSource,'Constructeurs'):'')+'</p>';
+  }
   function renderSeries(key){
     const s=db.series[key],root=$('view-'+(key==='fe'?'formula-e':'academy'));root.dataset.series=key;
     const tab=activeSeriesTab[key], ds=fullDrivers(s);
-    const tabs=[['calendar','Calendrier'],['drivers',key==='academy'?'Pilotes femmes':'Pilotes'],['teams','Écuries'],['standings','Classements']];
+    const tabs=[['calendar','Calendrier'],['drivers',key==='academy'?'Pilotes femmes':'Pilotes'],['teams','Écuries'],['cars','Monoplaces'],['managers','Managers'],['standings','Classements'],['archives','Archives']];
     const rounds=key==='fe'?s.events.reduce((n,e)=>n+(e.roundEnd-e.round+1),0):s.events.length;
     let body;
     if(tab==='calendar')body=calendar(s,key);
-    if(tab==='drivers')body='<div class="s27-grid">'+ds.map(d=>driverCard(d,key)).join('')+'</div>';
-    if(tab==='teams') {
-      const ts=s.teams||[...new Set(ds.filter(d=>d.team).map(d=>d.team))].map(name=>({name,drivers:ds.filter(d=>d.team===name),source:s.gridSource}));
-      body='<div class="s27-grid">'+ts.map(t=>teamCard(t,key)).join('')+'</div>';
-    }
+    if(tab==='drivers')body='<div class="s27-grid s27-photo-grid">'+ds.map(d=>seriesDriverCard(s,d,key)).join('')+'</div>';
+    if(tab==='teams')body='<div class="s27-grid">'+(s.teams||[]).map(t=>seriesTeamCard(s,t,key)).join('')+'</div>';
+    if(tab==='cars')body=cars(s,key);
+    if(tab==='managers')body=managerCards(s,key);
     if(tab==='standings')body=standings(s);
+    if(tab==='archives')body=archived(s,key);
     root.innerHTML=hero(s,key==='fe'?'Le championnat électrique':'Les femmes en monoplace',s.description)+'<div class="s27-stats">'+stat(rounds,key==='fe'?'Courses':'Manches')+stat(s.events.length,'Rendez-vous')+stat(ds.length,key==='academy'?'Pilotes annoncées':'Pilotes listés')+'</div>'+nextBox(s)+'<p class="s27-note">'+esc(s.note||'')+'</p><div class="s27-tabs" aria-label="Rubriques du championnat">'+tabs.map(([v,l])=>'<button type="button" data-season-tab="'+v+'" data-series="'+key+'" aria-pressed="'+(tab===v)+'">'+l+'</button>').join('')+'</div>'+body+sourceLine(s.calendarSource,s.gridSource);
   }
+  document.addEventListener('error',ev=>{const img=ev.target;if(img?.matches?.('.s27-media img')){img.hidden=true;const fallback=img.nextElementSibling;if(fallback)fallback.hidden=false;}},true);
+  document.addEventListener('click',ev=>{
+    const y=ev.target.closest('[data-archive-year]'),t=ev.target.closest('[data-archive-tab]');
+    if(y){archiveYear[y.dataset.series]=Number(y.dataset.archiveYear);renderSeries(y.dataset.series);}
+    if(t){archiveTab[t.dataset.series]=t.dataset.archiveTab;renderSeries(t.dataset.series);}
+  });
   function showLegacyHome(){
     const home=$('view-home'),nextGp=$('nextGP'),hero=home.querySelector('.hero'),qual=home.querySelector('.home-qualifying');
     // Keep the original data nodes connected so their existing refresh code continues to work.

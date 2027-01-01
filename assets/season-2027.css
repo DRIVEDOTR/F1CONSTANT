@@ -73,3 +73,32 @@
 @media(max-width:380px){.s27 .s27-next{flex-direction:column}.s27 .s27-filters button{flex:1}.s27 .s27-person img,.s27 .s27-initials{width:60px;height:76px;flex-basis:60px}}
 
 #view-home #nextGP[hidden]{display:none!important}
+
+/* Academy and Formula E dossier views */
+.s27 .s27-profile{display:flex;flex-direction:column;gap:8px}
+.s27 .s27-profile details{margin-top:5px}
+.s27 .s27-photo-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,235px),1fr))}
+.s27 .s27-media{margin:-16px -16px 3px;background:#eef1f5;overflow:hidden}
+.s27 .s27-media img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:center;display:block}
+.s27 .s27-media-car img{aspect-ratio:16/6;object-fit:contain;background:linear-gradient(130deg,#dce2e9,#f7f8fa)}
+.s27 .s27-media figcaption{font-size:.72rem;color:var(--s-dim);padding:7px 12px;background:#f5f7fa}
+.s27 .s27-media-fallback{display:grid;place-items:center;min-height:110px;text-align:center;padding:12px;background:#eef1f5;color:var(--s-dim);font-size:.83rem;border-radius:8px}
+.s27 .s27-media [hidden]{display:none!important}
+.s27 .s27-career{display:grid;gap:4px;padding-top:8px}
+.s27 .s27-career div{display:grid;grid-template-columns:68px 1fr;gap:8px;font-size:.82rem;padding:5px 0;border-bottom:1px solid var(--s-line)}
+.s27 .s27-techspec{display:grid;gap:0;margin:10px 0 0}
+.s27 .s27-techspec div{border-bottom:1px solid var(--s-line);padding:8px 0;display:grid;grid-template-columns:1fr 1fr;gap:8px;font-size:.85rem}
+.s27 .s27-techspec dt{color:var(--s-dim)}
+.s27 .s27-techspec dd{margin:0;text-align:right;font-weight:750;color:var(--s-ink)}
+.s27 .s27-car-hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:18px;border-top:5px solid var(--s-accent);margin:14px 0}
+.s27 .s27-car-hero>div h3{font-size:clamp(1.7rem,4vw,2.7rem);margin-bottom:8px}
+.s27 .s27-car-hero>.s27-note,.s27 .s27-car-hero>.s27-source{grid-column:1/-1;margin:0}
+.s27 .s27-history-columns{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:12px}
+.s27 .s27-history-table{margin-bottom:12px}
+.s27 .s27-history-table h3{margin-bottom:10px}
+.s27 .s27-history-table .s27-table th{color:var(--s-dim);font-size:.78rem}
+.s27 .s27-history-table tbody tr:first-child{background:#edf4f6;font-weight:800}
+.s27 .s27-archive-summary{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:10px}
+.s27 .s27-archive-summary .s27-stat strong{font-size:clamp(1.1rem,3vw,1.7rem)}
+.s27 .s27-subtabs{border-bottom:1px solid var(--s-line);padding-bottom:10px}
+@media(max-width:760px){.s27 .s27-history-columns,.s27 .s27-car-hero{grid-template-columns:minmax(0,1fr)}.s27 .s27-media{margin:-13px -13px 3px}.s27 .s27-photo-grid{grid-template-columns:repeat(auto-fill,minmax(min(100%,210px),1fr))}}

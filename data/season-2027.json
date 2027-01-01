@@ -69,6 +69,230 @@
     "f1EntryList": {
       "label": "FIA - liste officielle des engagés 2027 (18/12/2026)",
       "url": "https://www.fia.com/sites/default/files/2027_f1_entry_list_0.pdf"
+    },
+    "acaCar": {
+      "url": "https://www.f1academy.com/About/6zGmsPscfUgxbgTXODCFVB/the-car-and-engine",
+      "label": "F1 Academy - caractéristiques de la monoplace"
+    },
+    "acaModel": {
+      "url": "https://www.f1academy.com/Latest/6oFS4LRoObj7Bqupqgw9IY/beginners-guide-everything-you-need-to-know-about-the-2026-f1-academy-season-from-drivers-teams-calendar-and-more",
+      "label": "F1 Academy - guide technique 2026"
+    },
+    "feCar": {
+      "url": "https://www.fiaformulae.com/en/news/explainers/fact-sheet-all-you-need-to-know-about-the-gen4-car",
+      "label": "Formule E - fiche technique GEN4, 21 avril 2026"
+    },
+    "aPhotoalbalarsen": {
+      "url": "https://www.f1academy.com/Racing-Series/Drivers/45/Alba-Larsen",
+      "label": "F1 Academy - Alba Larsen"
+    },
+    "aPhotomeganbruce": {
+      "url": "https://www.f1academy.com/Racing-Series/Drivers/56/Megan-Bruce",
+      "label": "F1 Academy - Megan Bruce"
+    },
+    "aPhotoemmafelbermayr": {
+      "url": "https://www.f1academy.com/Racing-Series/Drivers/44/Emma-Felbermayr",
+      "label": "F1 Academy - Emma Felbermayr"
+    },
+    "aPhotojadejacquet": {
+      "url": "https://www.f1academy.com/Racing-Series/Drivers/63/Jade-Jacquet",
+      "label": "F1 Academy - Jade Jacquet"
+    },
+    "aPhotoellahakkinen": {
+      "url": "https://www.f1academy.com/Latest/2u7iXX8rl7bDUJXchZxGBv/ella-haekkinen-joins-2027-f1-academy-grid-with-mclaren",
+      "label": "F1 Academy - Ella Häkkinen"
+    },
+    "aPhotoesmeekosterman": {
+      "url": "https://www.f1academy.com/Racing-Series/Drivers/66/Esmee-Kosterman",
+      "label": "F1 Academy - Esmee Kosterman"
+    },
+    "aPhotokokorosato": {
+      "url": "https://www.f1academy.com/Latest/VfBe0TwHGADJExQZc8HaP/kokoro-sato-lands-2027-f1-academy-seat-with-haas",
+      "label": "F1 Academy - Kokoro Sato"
+    },
+    "acaTeam0": {
+      "url": "https://www.f1academy.com/Racing-Series/Teams/5/PREMA-Racing",
+      "label": "F1 Academy - PREMA Racing (fiche 2026)"
+    },
+    "acaTeam1": {
+      "url": "https://www.f1academy.com/Racing-Series/Teams/3/Campos-Racing",
+      "label": "F1 Academy - Campos Racing (fiche 2026)"
+    },
+    "acaTeam2": {
+      "url": "https://www.f1academy.com/Racing-Series/Teams/4/MP-Motorsport",
+      "label": "F1 Academy - MP Motorsport (fiche 2026)"
+    },
+    "acaTeam3": {
+      "url": "https://www.f1academy.com/Racing-Series/Teams/2/Rodin-Motorsport",
+      "label": "F1 Academy - Rodin Motorsport (fiche 2026)"
+    },
+    "acaTeam4": {
+      "url": "https://www.f1academy.com/Racing-Series/Teams/1/ART-Grand-Prix",
+      "label": "F1 Academy - ART Grand Prix (fiche 2026)"
+    },
+    "acaTeam5": {
+      "url": "https://www.f1academy.com/Racing-Series/Teams/6/Hitech",
+      "label": "F1 Academy - Hitech (fiche 2026)"
+    },
+    "acaManagers": {
+      "url": "https://www.f1academy.com/Latest/1wRtcd5TgEEhWZuAbdje1U/who-are-the-2026-f1-academy-teams-10",
+      "label": "F1 Academy - responsables des écuries 2026"
+    },
+    "feTeamporsche": {
+      "url": "https://www.fiaformulae.com/en/teams/porsche-formula-e-team",
+      "label": "Formule E - PORSCHE FORMULA E TEAM"
+    },
+    "feDriverpascalwehrlein": {
+      "url": "https://www.fiaformulae.com/en/drivers/pascal-wehrlein",
+      "label": "Formule E - Pascal Wehrlein"
+    },
+    "feDrivernicomuller": {
+      "url": "https://www.fiaformulae.com/en/drivers/nico-muller",
+      "label": "Formule E - Nico Müller"
+    },
+    "feTeamcuprakiro": {
+      "url": "https://www.fiaformulae.com/en/teams/cupra-kiro",
+      "label": "Formule E - CUPRA KIRO"
+    },
+    "feDriverjosepmariamarti": {
+      "url": "https://www.fiaformulae.com/en/drivers/josep-maria-marti",
+      "label": "Formule E - Josep Maria Martí"
+    },
+    "feDriverjakehughes": {
+      "url": "https://www.fiaformulae.com/en/drivers/jake-hughes",
+      "label": "Formule E - Jake Hughes"
+    },
+    "feTeamopelgse": {
+      "url": "https://www.fiaformulae.com/en/teams/opel-gse",
+      "label": "Formule E - OPEL GSE FORMULA E TEAM"
+    },
+    "feManageropelgse": {
+      "url": "https://www.fiaformulae.com/en/news/interview/opel-team-principal-schrott-hints-to-very-solid-reliability-with-gen4-so-far",
+      "label": "Formule E - direction Opel GSE"
+    },
+    "feDrivermitchevans": {
+      "url": "https://www.fiaformulae.com/en/drivers/mitch-evans",
+      "label": "Formule E - Mitch Evans"
+    },
+    "feDrivertheopourchaire": {
+      "url": "https://www.fiaformulae.com/en/drivers/theo-pourchaire",
+      "label": "Formule E - Théo Pourchaire"
+    },
+    "feTeamjaguartcsracing": {
+      "url": "https://www.fiaformulae.com/en/teams/jaguar-tcs-racing",
+      "label": "Formule E - JAGUAR TCS RACING"
+    },
+    "feDriverstoffelvandoorne": {
+      "url": "https://www.fiaformulae.com/en/drivers/stoffel-vandoorne",
+      "label": "Formule E - Stoffel Vandoorne"
+    },
+    "feDriverantoniofelixdacosta": {
+      "url": "https://www.fiaformulae.com/en/drivers/antonio-felix-da-costa",
+      "label": "Formule E - António Félix da Costa"
+    },
+    "feTeampaysafeenvision": {
+      "url": "https://www.fiaformulae.com/en/teams/paysafe-envision-formula-e-team",
+      "label": "Formule E - PAYSAFE ENVISION FORMULA E TEAM"
+    },
+    "feManagerpaysafeenvision": {
+      "url": "https://www.fiaformulae.com/en/teams/envision-racing",
+      "label": "Formule E - direction Paysafe Envision"
+    },
+    "feDrivermaximiliangunther": {
+      "url": "https://www.fiaformulae.com/en/drivers/maximilian-gunther",
+      "label": "Formule E - Maximilian Günther"
+    },
+    "feDriverzakosullivan": {
+      "url": "https://www.fiaformulae.com/en/drivers/zak-osullivan",
+      "label": "Formule E - Zak O’Sullivan"
+    },
+    "feTeamlolaformulaeteam": {
+      "url": "https://www.fiaformulae.com/en/teams/lola-formula-e-team",
+      "label": "Formule E - LOLA FORMULA E TEAM"
+    },
+    "feManagerlolaformulaeteam": {
+      "url": "https://www.fiaformulae.com/en/news/teams/robert-shwartzman-joins-lola-formula-e-for-gen4",
+      "label": "Formule E - direction Lola Formula E Team"
+    },
+    "feDriverenzofittipaldi": {
+      "url": "https://www.fiaformulae.com/en/drivers/enzo-fittipaldi",
+      "label": "Formule E - Enzo Fittipaldi"
+    },
+    "feDriverrobertshwartzman": {
+      "url": "https://www.fiaformulae.com/en/drivers/robert-shwartzman",
+      "label": "Formule E - Robert Shwartzman"
+    },
+    "feTeamfortescuezeroracing": {
+      "url": "https://www.fiaformulae.com/en/teams/fortescue-zero-racing",
+      "label": "Formule E - FORTESCUE ZERO RACING"
+    },
+    "feManagerfortescuezeroracing": {
+      "url": "https://www.fiaformulae.com/en/news/teams/jim-wright-named-team-principal-of-fortescue-zero-racing",
+      "label": "Formule E - direction Fortescue Zero Racing"
+    },
+    "feDriverdanticktum": {
+      "url": "https://www.fiaformulae.com/en/drivers/dan-ticktum",
+      "label": "Formule E - Dan Ticktum"
+    },
+    "feTeammahindraracing": {
+      "url": "https://www.fiaformulae.com/en/teams/mahindra-racing",
+      "label": "Formule E - MAHINDRA RACING"
+    },
+    "feDrivernyckdevries": {
+      "url": "https://www.fiaformulae.com/en/drivers/nyck-de-vries",
+      "label": "Formule E - Nyck de Vries"
+    },
+    "feDriveredoardomortara": {
+      "url": "https://www.fiaformulae.com/en/drivers/edoardo-mortara",
+      "label": "Formule E - Edoardo Mortara"
+    },
+    "feTeamnissan": {
+      "url": "https://www.fiaformulae.com/en/teams/nissan-formula-e-team",
+      "label": "Formule E - NISSAN FORMULA E TEAM"
+    },
+    "feDriverzanemaloney": {
+      "url": "https://www.fiaformulae.com/en/drivers/zane-maloney",
+      "label": "Formule E - Zane Maloney"
+    },
+    "feDriveroliverrowland": {
+      "url": "https://www.fiaformulae.com/en/drivers/oliver-rowland",
+      "label": "Formule E - Oliver Rowland"
+    },
+    "feTeamcitroenracing": {
+      "url": "https://www.fiaformulae.com/en/teams/citroen-racing",
+      "label": "Formule E - CITROËN RACING"
+    },
+    "feDriverjeanericvergne": {
+      "url": "https://www.fiaformulae.com/en/drivers/jean-eric-vergne",
+      "label": "Formule E - Jean-Éric Vergne"
+    },
+    "feDrivernickcassidy": {
+      "url": "https://www.fiaformulae.com/en/drivers/nick-cassidy",
+      "label": "Formule E - Nick Cassidy"
+    },
+    "feTeamandretti": {
+      "url": "https://www.fiaformulae.com/en/teams/andretti-formula-e-2",
+      "label": "Formule E - ANDRETTI FORMULA E"
+    },
+    "feDriverjakedennis": {
+      "url": "https://www.fiaformulae.com/en/drivers/jake-dennis",
+      "label": "Formule E - Jake Dennis"
+    },
+    "feDriverfelipedrugovich": {
+      "url": "https://www.fiaformulae.com/en/drivers/felipe-drugovich",
+      "label": "Formule E - Felipe Drugovich"
+    },
+    "feTeamfusionformulaeteam": {
+      "url": "https://www.fiaformulae.com/en/teams/fusion-formula-e-team",
+      "label": "Formule E - FUSION FORMULA E TEAM"
+    },
+    "feManagerfusionformulaeteam": {
+      "url": "https://www.fiaformulae.com/en/news/teams/fusion-enters-the-2027-abb-fia-formula-e-world-championship",
+      "label": "Formule E - direction Fusion Formula E Team"
+    },
+    "feDriverayhancanguven": {
+      "url": "https://www.fiaformulae.com/en/drivers/ayhancan-gueven",
+      "label": "Formule E - Ayhancan Güven"
     }
   },
   "series": {
@@ -1164,7 +1388,11 @@
           "team": null,
           "flag": "🇩🇰",
           "status": "confirmé",
-          "source": "academyDriver1"
+          "source": "academyDriver1",
+          "profile": "https://www.f1academy.com/Racing-Series/Drivers/45/Alba-Larsen",
+          "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Alba_Larsen_Profile",
+          "photoLabel": "Portrait officiel 2026 (archive)",
+          "photoSource": "aPhotoalbalarsen"
         },
         {
           "name": "Megan Bruce",
@@ -1172,7 +1400,11 @@
           "team": "Campos Racing",
           "flag": "🇬🇧",
           "status": "confirmé",
-          "source": "academyDriver2"
+          "source": "academyDriver2",
+          "profile": "https://www.f1academy.com/Racing-Series/Drivers/56/Megan-Bruce",
+          "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Megan_Bruce_Profile",
+          "photoLabel": "Portrait officiel 2026 (archive)",
+          "photoSource": "aPhotomeganbruce"
         },
         {
           "name": "Emma Felbermayr",
@@ -1180,7 +1412,11 @@
           "team": "Rodin Motorsport",
           "flag": "🇦🇹",
           "status": "confirmé",
-          "source": "academyDriver3"
+          "source": "academyDriver3",
+          "profile": "https://www.f1academy.com/Racing-Series/Drivers/44/Emma-Felbermayr",
+          "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Emma_Felbermayr_Profile",
+          "photoLabel": "Portrait officiel 2026 (archive)",
+          "photoSource": "aPhotoemmafelbermayr"
         },
         {
           "name": "Jade Jacquet",
@@ -1188,7 +1424,11 @@
           "team": "ART Grand Prix",
           "flag": "🇫🇷",
           "status": "confirmé",
-          "source": "academyDriver4"
+          "source": "academyDriver4",
+          "profile": "https://www.f1academy.com/Racing-Series/Drivers/63/Jade-Jacquet",
+          "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Jade_Jacquet_Profile",
+          "photoLabel": "Portrait officiel 2026 (archive)",
+          "photoSource": "aPhotojadejacquet"
         },
         {
           "name": "Ella Häkkinen",
@@ -1196,7 +1436,11 @@
           "team": "Rodin Motorsport",
           "flag": "🇫🇮",
           "status": "confirmé",
-          "source": "academyDriver5"
+          "source": "academyDriver5",
+          "profile": "https://www.f1academy.com/Latest/2u7iXX8rl7bDUJXchZxGBv/ella-haekkinen-joins-2027-f1-academy-grid-with-mclaren",
+          "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/articles/2026/11_November/EH_1",
+          "photoLabel": "Photo d’annonce 2027",
+          "photoSource": "aPhotoellahakkinen"
         },
         {
           "name": "Esmee Kosterman",
@@ -1204,7 +1448,11 @@
           "team": "ART Grand Prix",
           "flag": "🇳🇱",
           "status": "confirmé",
-          "source": "academyDriver6"
+          "source": "academyDriver6",
+          "profile": "https://www.f1academy.com/Racing-Series/Drivers/66/Esmee-Kosterman",
+          "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Esmee_Kosterman_Profile",
+          "photoLabel": "Portrait officiel 2026 (archive)",
+          "photoSource": "aPhotoesmeekosterman"
         },
         {
           "name": "Kokoro Sato",
@@ -1212,7 +1460,11 @@
           "team": "ART Grand Prix",
           "flag": "🇯🇵",
           "status": "confirmé",
-          "source": "academyDriver7"
+          "source": "academyDriver7",
+          "profile": "https://www.f1academy.com/Latest/VfBe0TwHGADJExQZc8HaP/kokoro-sato-lands-2027-f1-academy-seat-with-haas",
+          "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/articles/2026/12_December/TGRHF1_iContact_Kokoro_Red_Background_Media_Site",
+          "photoLabel": "Photo d’annonce 2027",
+          "photoSource": "aPhotokokorosato"
         }
       ],
       "standings": {
@@ -1221,7 +1473,1034 @@
         "asOf": null,
         "source": null
       },
-      "note": "Grille partielle : seules les annonces 2027 vérifiées figurent ici. Les partenaires ne sont pas forcément les écuries qui exploitent les voitures."
+      "note": "Grille partielle : seules les annonces 2027 vérifiées figurent ici. Les partenaires ne sont pas forcément les écuries qui exploitent les voitures. Les six écuries affichées sont les structures de 2026 ; les confirmations 2027 sont indiquées pilote par pilote.",
+      "car": {
+        "name": "Tatuus T421-F1A",
+        "intro": "La F1 Academy est une formule monotype : les écuries disposent du même matériel de base. Les réglages, la stratégie et les pilotes font la différence.",
+        "specs": [
+          [
+            "Motorisation",
+            "Autotecnica 4 cylindres turbo, 1,4 L"
+          ],
+          [
+            "Puissance",
+            "174 ch à 5 500 tr/min"
+          ],
+          [
+            "Vitesse maximale annoncée",
+            "240 km/h"
+          ],
+          [
+            "0 à 100 km/h",
+            "3,6 s"
+          ],
+          [
+            "Transmission",
+            "6 rapports séquentiels, palettes"
+          ],
+          [
+            "Châssis",
+            "Monocoque carbone, Halo"
+          ],
+          [
+            "Pneus",
+            "Pirelli 13 pouces"
+          ]
+        ],
+        "source": "acaCar",
+        "modelSource": "acaModel",
+        "year": "Spécifications publiées pour la génération 2026 ; confirmation 2027 à suivre."
+      },
+      "teams": [
+        {
+          "name": "PREMA Racing",
+          "base": "Grisignano di Zocco Vicenza",
+          "profile": "https://www.f1academy.com/Racing-Series/Teams/5/PREMA-Racing",
+          "carImage": "https://res.cloudinary.com/prod-f2f3/c_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_112%2Cq_auto%2Cw_1340/v1/FA/Global/teams/cars/PREMA_2026",
+          "carImageLabel": "Visuel de l’écurie 2026 (archive)",
+          "source": "acaTeam0",
+          "manager": "Goffredo Pirro",
+          "managerRole": "Team Manager (2026)",
+          "managerStatus": "archive",
+          "managerSource": "acaManagers",
+          "drivers": [],
+          "note": "Écurie présente en 2026. La composition complète pour 2027 reste à confirmer.",
+          "carModel": "Tatuus T421-F1A"
+        },
+        {
+          "name": "Campos Racing",
+          "base": "Valencia",
+          "profile": "https://www.f1academy.com/Racing-Series/Teams/3/Campos-Racing",
+          "carImage": "https://res.cloudinary.com/prod-f2f3/c_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_112%2Cq_auto%2Cw_1340/v1/FA/Global/teams/cars/Campos_2026",
+          "carImageLabel": "Visuel de l’écurie 2026 (archive)",
+          "source": "acaTeam1",
+          "manager": "Gabriela Parra",
+          "managerRole": "Team Manager (2026)",
+          "managerStatus": "archive",
+          "managerSource": "acaManagers",
+          "drivers": [
+            {
+              "name": "Megan Bruce",
+              "partner": "TAG Heuer",
+              "team": "Campos Racing",
+              "flag": "🇬🇧",
+              "status": "confirmé",
+              "source": "academyDriver2",
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/56/Megan-Bruce",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Megan_Bruce_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)",
+              "photoSource": "aPhotomeganbruce"
+            }
+          ],
+          "note": "Écurie présente en 2026. La composition complète pour 2027 reste à confirmer.",
+          "carModel": "Tatuus T421-F1A"
+        },
+        {
+          "name": "MP Motorsport",
+          "base": "Westmaas",
+          "profile": "https://www.f1academy.com/Racing-Series/Teams/4/MP-Motorsport",
+          "carImage": "https://res.cloudinary.com/prod-f2f3/c_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_112%2Cq_auto%2Cw_1340/v1/FA/Global/teams/cars/MP_2026",
+          "carImageLabel": "Visuel de l’écurie 2026 (archive)",
+          "source": "acaTeam2",
+          "manager": "Wouter Blokhuis",
+          "managerRole": "Team Manager (2026)",
+          "managerStatus": "archive",
+          "managerSource": "acaManagers",
+          "drivers": [],
+          "note": "Écurie présente en 2026. La composition complète pour 2027 reste à confirmer.",
+          "carModel": "Tatuus T421-F1A"
+        },
+        {
+          "name": "Rodin Motorsport",
+          "base": "Surrey",
+          "profile": "https://www.f1academy.com/Racing-Series/Teams/2/Rodin-Motorsport",
+          "carImage": "https://res.cloudinary.com/prod-f2f3/c_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_112%2Cq_auto%2Cw_1340/v1/FA/Global/teams/cars/Rodin_2026",
+          "carImageLabel": "Visuel de l’écurie 2026 (archive)",
+          "source": "acaTeam3",
+          "manager": "Benn Huntingford",
+          "managerRole": "Team Manager (2026)",
+          "managerStatus": "archive",
+          "managerSource": "acaManagers",
+          "drivers": [
+            {
+              "name": "Emma Felbermayr",
+              "partner": "Audi",
+              "team": "Rodin Motorsport",
+              "flag": "🇦🇹",
+              "status": "confirmé",
+              "source": "academyDriver3",
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/44/Emma-Felbermayr",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Emma_Felbermayr_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)",
+              "photoSource": "aPhotoemmafelbermayr"
+            },
+            {
+              "name": "Ella Häkkinen",
+              "partner": "McLaren",
+              "team": "Rodin Motorsport",
+              "flag": "🇫🇮",
+              "status": "confirmé",
+              "source": "academyDriver5",
+              "profile": "https://www.f1academy.com/Latest/2u7iXX8rl7bDUJXchZxGBv/ella-haekkinen-joins-2027-f1-academy-grid-with-mclaren",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/articles/2026/11_November/EH_1",
+              "photoLabel": "Photo d’annonce 2027",
+              "photoSource": "aPhotoellahakkinen"
+            }
+          ],
+          "note": "Écurie présente en 2026. La composition complète pour 2027 reste à confirmer.",
+          "carModel": "Tatuus T421-F1A"
+        },
+        {
+          "name": "ART Grand Prix",
+          "base": "SAINT PIERRE DU PERRAY",
+          "profile": "https://www.f1academy.com/Racing-Series/Teams/1/ART-Grand-Prix",
+          "carImage": "https://res.cloudinary.com/prod-f2f3/c_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_112%2Cq_auto%2Cw_1340/v1/FA/Global/teams/cars/ART_2026",
+          "carImageLabel": "Visuel de l’écurie 2026 (archive)",
+          "source": "acaTeam4",
+          "manager": "Pierre Soullier",
+          "managerRole": "Team Manager (2026)",
+          "managerStatus": "archive",
+          "managerSource": "acaManagers",
+          "drivers": [
+            {
+              "name": "Jade Jacquet",
+              "partner": "Williams",
+              "team": "ART Grand Prix",
+              "flag": "🇫🇷",
+              "status": "confirmé",
+              "source": "academyDriver4",
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/63/Jade-Jacquet",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Jade_Jacquet_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)",
+              "photoSource": "aPhotojadejacquet"
+            },
+            {
+              "name": "Esmee Kosterman",
+              "partner": "LEGO",
+              "team": "ART Grand Prix",
+              "flag": "🇳🇱",
+              "status": "confirmé",
+              "source": "academyDriver6",
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/66/Esmee-Kosterman",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Esmee_Kosterman_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)",
+              "photoSource": "aPhotoesmeekosterman"
+            },
+            {
+              "name": "Kokoro Sato",
+              "partner": "Haas",
+              "team": "ART Grand Prix",
+              "flag": "🇯🇵",
+              "status": "confirmé",
+              "source": "academyDriver7",
+              "profile": "https://www.f1academy.com/Latest/VfBe0TwHGADJExQZc8HaP/kokoro-sato-lands-2027-f1-academy-seat-with-haas",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/articles/2026/12_December/TGRHF1_iContact_Kokoro_Red_Background_Media_Site",
+              "photoLabel": "Photo d’annonce 2027",
+              "photoSource": "aPhotokokorosato"
+            }
+          ],
+          "note": "Écurie présente en 2026. La composition complète pour 2027 reste à confirmer.",
+          "carModel": "Tatuus T421-F1A"
+        },
+        {
+          "name": "Hitech",
+          "base": "Silverstone",
+          "profile": "https://www.f1academy.com/Racing-Series/Teams/6/Hitech",
+          "carImage": "https://res.cloudinary.com/prod-f2f3/c_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_112%2Cq_auto%2Cw_1340/v1/FA/Global/teams/cars/Hitech_Silverstone_WCD_2026",
+          "carImageLabel": "Visuel de l’écurie 2026 (archive)",
+          "source": "acaTeam5",
+          "manager": "Dan Hodder",
+          "managerRole": "Team Manager (2026)",
+          "managerStatus": "archive",
+          "managerSource": "acaManagers",
+          "drivers": [],
+          "note": "Écurie présente en 2026. La composition complète pour 2027 reste à confirmer.",
+          "carModel": "Tatuus T421-F1A"
+        }
+      ],
+      "archives": [
+        {
+          "label": "2026",
+          "generation": "Tatuus T421-F1A",
+          "drivers": [
+            {
+              "position": 1,
+              "name": "Alisha Palmowski",
+              "points": 209,
+              "number": 21,
+              "team": "Campos Racing",
+              "partner": "Red Bull Racing"
+            },
+            {
+              "position": 2,
+              "name": "Nina Gademan",
+              "points": 134,
+              "number": 3,
+              "team": "MP Motorsport",
+              "partner": "Alpine"
+            },
+            {
+              "position": 3,
+              "name": "Emma Felbermayr",
+              "points": 125,
+              "number": 5,
+              "team": "Rodin Motorsport",
+              "partner": "Audi",
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/44/Emma-Felbermayr",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Emma_Felbermayr_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)"
+            },
+            {
+              "position": 4,
+              "name": "Alba Larsen",
+              "points": 104,
+              "number": 12,
+              "team": "MP Motorsport",
+              "partner": "Ferrari",
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/45/Alba-Larsen",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Alba_Larsen_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)"
+            },
+            {
+              "position": 5,
+              "name": "Payton Westcott",
+              "points": 82,
+              "number": 9,
+              "team": "PREMA Racing",
+              "partner": "Mercedes"
+            },
+            {
+              "position": 6,
+              "name": "Megan Bruce",
+              "points": 59,
+              "number": 4,
+              "team": "Campos Racing",
+              "partner": "TAG Heuer",
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/56/Megan-Bruce",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Megan_Bruce_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)"
+            },
+            {
+              "position": 7,
+              "name": "Natalia Granada",
+              "points": 59,
+              "number": 19,
+              "team": "PREMA Racing",
+              "partner": "SEPHORA"
+            },
+            {
+              "position": 8,
+              "name": "Ella Lloyd",
+              "points": 52,
+              "number": 20,
+              "team": "Rodin Motorsport",
+              "partner": "McLaren"
+            },
+            {
+              "position": 9,
+              "name": "Lisa Billard",
+              "points": 41,
+              "number": 14,
+              "team": "ART Grand Prix",
+              "partner": "Gatorade"
+            },
+            {
+              "position": 10,
+              "name": "Mathilda Paatz",
+              "points": 37,
+              "number": 8,
+              "team": "PREMA Racing",
+              "partner": "Aston Martin"
+            },
+            {
+              "position": 11,
+              "name": "Rafaela Ferreira",
+              "points": 30,
+              "number": 18,
+              "team": "Campos Racing",
+              "partner": "Racing Bulls"
+            },
+            {
+              "position": 12,
+              "name": "Rachel Robertson",
+              "points": 28,
+              "number": 56,
+              "team": "Hitech",
+              "partner": "PUMA"
+            },
+            {
+              "position": 13,
+              "name": "Jade Jacquet",
+              "points": 26,
+              "number": 95,
+              "team": "ART Grand Prix",
+              "partner": "Williams",
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/63/Jade-Jacquet",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Jade_Jacquet_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)"
+            },
+            {
+              "position": 14,
+              "name": "C. Bättig",
+              "points": 22
+            },
+            {
+              "position": 15,
+              "name": "Kaylee Countryman",
+              "points": 14,
+              "number": 91,
+              "team": "ART Grand Prix",
+              "partner": "Haas"
+            },
+            {
+              "position": 16,
+              "name": "Ava Dobson",
+              "points": 14,
+              "number": 55,
+              "team": "Hitech",
+              "partner": "American Express"
+            },
+            {
+              "position": 17,
+              "name": "Esmee Kosterman",
+              "points": 12,
+              "number": 32,
+              "team": "MP Motorsport",
+              "partner": "LEGO",
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/66/Esmee-Kosterman",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Esmee_Kosterman_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)"
+            },
+            {
+              "position": 18,
+              "name": "Luna Fluxa Cross",
+              "points": 10,
+              "number": 10,
+              "team": "Hitech",
+              "partner": "Visit Las Vegas"
+            },
+            {
+              "position": 19,
+              "name": "Ella Stevens",
+              "points": 10,
+              "number": 28,
+              "team": "Rodin Motorsport",
+              "partner": "McLaren Oxagon"
+            },
+            {
+              "position": 20,
+              "name": "A. Fisher",
+              "points": 0
+            },
+            {
+              "position": 21,
+              "name": "Z. Florescu",
+              "points": 0
+            },
+            {
+              "position": 22,
+              "name": "A. Danielsson",
+              "points": 0
+            },
+            {
+              "position": 23,
+              "name": "W. Shi",
+              "points": 0
+            }
+          ],
+          "driverSource": "https://www.f1academy.com/Racing-Series/Standings/Driver?seasonId=4",
+          "teams": [
+            {
+              "position": 1,
+              "name": "Campos Racing",
+              "points": 298,
+              "manager": "Gabriela Parra",
+              "managerSource": "https://www.f1academy.com/Latest/1wRtcd5TgEEhWZuAbdje1U/who-are-the-2026-f1-academy-teams-10",
+              "managerRole": "Team Manager (2026)"
+            },
+            {
+              "position": 2,
+              "name": "MP Motorsport",
+              "points": 250,
+              "manager": "Wouter Blokhuis",
+              "managerSource": "https://www.f1academy.com/Latest/1wRtcd5TgEEhWZuAbdje1U/who-are-the-2026-f1-academy-teams-10",
+              "managerRole": "Team Manager (2026)"
+            },
+            {
+              "position": 3,
+              "name": "Rodin Motorsport",
+              "points": 187,
+              "manager": "Benn Huntingford",
+              "managerSource": "https://www.f1academy.com/Latest/1wRtcd5TgEEhWZuAbdje1U/who-are-the-2026-f1-academy-teams-10",
+              "managerRole": "Team Manager (2026)"
+            },
+            {
+              "position": 4,
+              "name": "PREMA Racing",
+              "points": 178,
+              "manager": "Goffredo Pirro",
+              "managerSource": "https://www.f1academy.com/Latest/1wRtcd5TgEEhWZuAbdje1U/who-are-the-2026-f1-academy-teams-10",
+              "managerRole": "Team Manager (2026)"
+            },
+            {
+              "position": 5,
+              "name": "ART Grand Prix",
+              "points": 81,
+              "manager": "Pierre Soullier",
+              "managerSource": "https://www.f1academy.com/Latest/1wRtcd5TgEEhWZuAbdje1U/who-are-the-2026-f1-academy-teams-10",
+              "managerRole": "Team Manager (2026)"
+            },
+            {
+              "position": 6,
+              "name": "Hitech",
+              "points": 74,
+              "manager": "Dan Hodder",
+              "managerSource": "https://www.f1academy.com/Latest/1wRtcd5TgEEhWZuAbdje1U/who-are-the-2026-f1-academy-teams-10",
+              "managerRole": "Team Manager (2026)"
+            }
+          ],
+          "teamSource": "https://www.f1academy.com/Racing-Series/Standings/Team?seasonId=4",
+          "rosterSource": "https://www.f1academy.com/Racing-Series/Drivers"
+        },
+        {
+          "label": "2025",
+          "generation": "Tatuus T421-F1A",
+          "drivers": [
+            {
+              "position": 1,
+              "name": "Doriane Pin",
+              "points": 172,
+              "team": "PREMA Racing",
+              "number": 28
+            },
+            {
+              "position": 2,
+              "name": "Maya Weug",
+              "points": 157,
+              "team": "MP Motorsport",
+              "number": 64
+            },
+            {
+              "position": 3,
+              "name": "Chloe Chambers",
+              "points": 127,
+              "team": "Campos Racing",
+              "number": 14
+            },
+            {
+              "position": 4,
+              "name": "Ella Lloyd",
+              "points": 109,
+              "team": "Rodin Motorsport",
+              "number": 20
+            },
+            {
+              "position": 5,
+              "name": "Alisha Palmowski",
+              "points": 91,
+              "team": "Campos Racing",
+              "number": 21
+            },
+            {
+              "position": 6,
+              "name": "Nina Gademan",
+              "points": 74,
+              "team": "PREMA Racing",
+              "number": 3
+            },
+            {
+              "position": 7,
+              "name": "Alba Larsen",
+              "points": 70,
+              "team": "MP Motorsport",
+              "number": 12,
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/45/Alba-Larsen",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Alba_Larsen_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)"
+            },
+            {
+              "position": 8,
+              "name": "Tina Hausmann",
+              "points": 50,
+              "team": "PREMA Racing",
+              "number": 78
+            },
+            {
+              "position": 9,
+              "name": "Lia Block",
+              "points": 37,
+              "team": "ART Grand Prix",
+              "number": 57
+            },
+            {
+              "position": 10,
+              "name": "Emma Felbermayr",
+              "points": 37,
+              "team": "Rodin Motorsport",
+              "number": 5,
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/44/Emma-Felbermayr",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Emma_Felbermayr_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)"
+            },
+            {
+              "position": 11,
+              "name": "Chloe Chong",
+              "points": 18,
+              "team": "Rodin Motorsport",
+              "number": 27
+            },
+            {
+              "position": 12,
+              "name": "Rafaela Ferreira",
+              "points": 18,
+              "team": "Campos Racing",
+              "number": 18
+            },
+            {
+              "position": 13,
+              "name": "Aurelia Nobels",
+              "points": 17,
+              "team": "ART Grand Prix",
+              "number": 22
+            },
+            {
+              "position": 14,
+              "name": "Joanne Ciconte",
+              "points": 8,
+              "team": "MP Motorsport",
+              "number": 25
+            },
+            {
+              "position": 15,
+              "name": "Esmee Kosterman",
+              "points": 6,
+              "team": "Hitech",
+              "number": 86,
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/66/Esmee-Kosterman",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Esmee_Kosterman_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)"
+            },
+            {
+              "position": 16,
+              "name": "Rachel Robertson",
+              "points": 5,
+              "team": "Hitech",
+              "number": 56
+            },
+            {
+              "position": 17,
+              "name": "Aiva Anagnostiadis",
+              "points": 5,
+              "team": "Hitech",
+              "number": 11
+            },
+            {
+              "position": 18,
+              "name": "Payton Westcott",
+              "points": 3,
+              "team": "Hitech",
+              "number": 15
+            },
+            {
+              "position": 19,
+              "name": "Courtney Crone",
+              "points": 3,
+              "team": "ART Grand Prix",
+              "number": 7
+            },
+            {
+              "position": 20,
+              "name": "Nicole Havrda",
+              "points": 1,
+              "team": "Hitech",
+              "number": 2
+            },
+            {
+              "position": 21,
+              "name": "Mathilda Paatz",
+              "points": 0,
+              "team": "Hitech",
+              "number": 8
+            },
+            {
+              "position": 22,
+              "name": "Megan Bruce",
+              "points": 0,
+              "team": "Hitech",
+              "number": 9,
+              "profile": "https://www.f1academy.com/Racing-Series/Drivers/56/Megan-Bruce",
+              "photo": "https://res.cloudinary.com/prod-f2f3/ar_16%3A9%2Cc_fill%2Cdpr_1.0%2Cf_auto%2Cg_auto%2Ch_563%2Cq_auto%2Cw_1000/v1/FA/Global/drivers/2026/Megan_Bruce_Profile",
+              "photoLabel": "Portrait officiel 2026 (archive)"
+            },
+            {
+              "position": 23,
+              "name": "Ava Dobson",
+              "points": 0,
+              "team": "Hitech",
+              "number": 90
+            },
+            {
+              "position": 24,
+              "name": "Shi Wei",
+              "points": 0,
+              "team": "Hitech",
+              "number": 24
+            },
+            {
+              "position": 25,
+              "name": "Farah Al Yousef",
+              "points": 0,
+              "team": "Hitech",
+              "number": 4
+            },
+            {
+              "position": 26,
+              "name": "Lisa Billard",
+              "points": 0,
+              "team": "Hitech",
+              "number": 60
+            }
+          ],
+          "driverSource": "https://www.f1academy.com/Racing-Series/Standings/Driver?seasonId=3",
+          "teams": [
+            {
+              "position": 1,
+              "name": "PREMA Racing",
+              "points": 296,
+              "manager": "Goffredo Pirro",
+              "managerSource": "https://www.f1academy.com/Latest/4rcWOYg3tJGnYr0OKm47FB/everyone-put-everything-together-premas-rosin-and-pirro-rejoice-in-pins",
+              "managerRole": "Team Manager"
+            },
+            {
+              "position": 2,
+              "name": "Campos Racing",
+              "points": 236,
+              "manager": "Gabriela Parra",
+              "managerSource": "https://www.f1academy.com/Latest/7uQmtIlnEZIXvYM5sgL8vX/we-are-changing-the-whole-game-campos-racings-gabriela-parra-on-how-she",
+              "managerRole": "Team Manager"
+            },
+            {
+              "position": 3,
+              "name": "MP Motorsport",
+              "points": 235,
+              "manager": "Wouter Blokhuis",
+              "managerSource": "https://www.f1academy.com/Latest/4FVRv1PwZcjgdH9kEsSx0V/maya-did-everything-she-needed-to-do-blokhuis-insists-title-fight-is-back-on",
+              "managerRole": "Team Manager"
+            },
+            {
+              "position": 4,
+              "name": "Rodin Motorsport",
+              "points": 164,
+              "manager": "Benn Huntingford",
+              "managerSource": "https://www.rodinmotorsport.com/news/chloe-chong-completes-rodin-motorsports-f1-academy-lineup-for-2025-season",
+              "managerRole": "Team Manager"
+            },
+            {
+              "position": 5,
+              "name": "ART Grand Prix",
+              "points": 57,
+              "manager": "Pierre Soullier",
+              "managerSource": "https://www.f1academy.com/Latest/6uf3xcqZnVB9dLckUp3Mug/art-searching-for-consistency-after-unlucky-opening-rounds-says-team-manager",
+              "managerRole": "Team Manager"
+            },
+            {
+              "position": 6,
+              "name": "Hitech",
+              "points": 20
+            }
+          ],
+          "teamSource": "https://www.f1academy.com/Racing-Series/Standings/Team?seasonId=3",
+          "rosterSource": "https://en.wikipedia.org/wiki/2025_F1_Academy_season"
+        },
+        {
+          "label": "2024",
+          "generation": "Tatuus T421-F1A",
+          "drivers": [
+            {
+              "position": 1,
+              "name": "Abbi Pulling",
+              "points": 338,
+              "team": "Rodin Motorsport",
+              "number": 9
+            },
+            {
+              "position": 2,
+              "name": "Doriane Pin",
+              "points": 217,
+              "team": "PREMA Racing",
+              "number": 28
+            },
+            {
+              "position": 3,
+              "name": "Maya Weug",
+              "points": 177,
+              "team": "PREMA Racing",
+              "number": 64
+            },
+            {
+              "position": 4,
+              "name": "Nerea Martí",
+              "points": 136,
+              "team": "Campos Racing",
+              "number": 30
+            },
+            {
+              "position": 5,
+              "name": "Hamda Al Qubaisi",
+              "points": 133,
+              "team": "MP Motorsport",
+              "number": 8
+            },
+            {
+              "position": 6,
+              "name": "Chloe Chambers",
+              "points": 122,
+              "team": "Campos Racing",
+              "number": 14
+            },
+            {
+              "position": 7,
+              "name": "Bianca Bustamante",
+              "points": 73,
+              "team": "ART Grand Prix",
+              "number": 16
+            },
+            {
+              "position": 8,
+              "name": "Lia Block",
+              "points": 44,
+              "team": "ART Grand Prix",
+              "number": 57
+            },
+            {
+              "position": 9,
+              "name": "Carrie Schreiner",
+              "points": 34,
+              "team": "Campos Racing",
+              "number": 15
+            },
+            {
+              "position": 10,
+              "name": "Tina Hausmann",
+              "points": 31,
+              "team": "PREMA Racing",
+              "number": 19
+            },
+            {
+              "position": 11,
+              "name": "Emely de Heus",
+              "points": 29,
+              "team": "MP Motorsport",
+              "number": 7
+            },
+            {
+              "position": 12,
+              "name": "Aurelia Nobels",
+              "points": 29,
+              "team": "ART Grand Prix",
+              "number": 22
+            },
+            {
+              "position": 13,
+              "name": "Jessica Edgar",
+              "points": 28,
+              "team": "Rodin Motorsport",
+              "number": 17
+            },
+            {
+              "position": 14,
+              "name": "Lola Lovinfosse",
+              "points": 19,
+              "team": "Rodin Motorsport",
+              "number": 3
+            },
+            {
+              "position": 15,
+              "name": "Amna Al Qubaisi",
+              "points": 16,
+              "team": "MP Motorsport",
+              "number": 88
+            },
+            {
+              "position": 16,
+              "name": "Nina Gademan",
+              "points": 13,
+              "team": "PREMA Racing",
+              "number": 4
+            },
+            {
+              "position": 17,
+              "name": "Alisha Palmowski",
+              "points": 10
+            },
+            {
+              "position": 18,
+              "name": "Ella Lloyd",
+              "points": 8
+            },
+            {
+              "position": 19,
+              "name": "L. Hannah",
+              "points": 1
+            },
+            {
+              "position": 20,
+              "name": "Courtney Crone",
+              "points": 0
+            },
+            {
+              "position": 21,
+              "name": "R. Juffali",
+              "points": 0
+            }
+          ],
+          "driverSource": "https://www.f1academy.com/Racing-Series/Standings/Driver?seasonId=2",
+          "teams": [
+            {
+              "position": 1,
+              "name": "PREMA Racing",
+              "points": 425,
+              "manager": "Camilla Colombo",
+              "managerSource": "https://www.f1academy.com/Latest/1mhPzFUD1E4pwabekpNrz0/look-forward-and-not-in-the-mirror-team-manager-colombo-explains-premas",
+              "managerRole": "Team Manager"
+            },
+            {
+              "position": 2,
+              "name": "Rodin Motorsport",
+              "points": 385
+            },
+            {
+              "position": 3,
+              "name": "Campos Racing",
+              "points": 292,
+              "manager": "Gabriela Parra",
+              "managerSource": "https://www.f1academy.com/Latest/1ISNCa6zpwIY6YTl9lKiPj/parra-credits-campos-unity-for-barcelona-triumph-as-she-hunts-down",
+              "managerRole": "Team Manager"
+            },
+            {
+              "position": 4,
+              "name": "MP Motorsport",
+              "points": 178
+            },
+            {
+              "position": 5,
+              "name": "ART Grand Prix",
+              "points": 146
+            }
+          ],
+          "teamSource": "https://www.f1academy.com/Racing-Series/Standings/Team?seasonId=2",
+          "rosterSource": "https://en.wikipedia.org/wiki/2024_F1_Academy_season"
+        },
+        {
+          "label": "2023",
+          "generation": "Tatuus T421-F1A",
+          "drivers": [
+            {
+              "position": 1,
+              "name": "Marta García",
+              "points": 278,
+              "team": "PREMA Racing",
+              "number": 15
+            },
+            {
+              "position": 2,
+              "name": "Léna Bühler",
+              "points": 222,
+              "team": "ART Grand Prix",
+              "number": 7
+            },
+            {
+              "position": 3,
+              "name": "Hamda Al Qubaisi",
+              "points": 207,
+              "team": "MP Motorsport",
+              "number": 4
+            },
+            {
+              "position": 4,
+              "name": "Nerea Martí",
+              "points": 181,
+              "team": "Campos Racing",
+              "number": 1
+            },
+            {
+              "position": 5,
+              "name": "Abbi Pulling",
+              "points": 175,
+              "team": "Rodin Motorsport",
+              "number": 10
+            },
+            {
+              "position": 6,
+              "name": "Amna Al Qubaisi",
+              "points": 117,
+              "team": "MP Motorsport",
+              "number": 6
+            },
+            {
+              "position": 7,
+              "name": "Bianca Bustamante",
+              "points": 116,
+              "team": "PREMA Racing",
+              "number": 16
+            },
+            {
+              "position": 8,
+              "name": "Jessica Edgar",
+              "points": 114,
+              "team": "Rodin Motorsport",
+              "number": 11
+            },
+            {
+              "position": 9,
+              "name": "Emely de Heus",
+              "points": 87,
+              "team": "MP Motorsport",
+              "number": 5
+            },
+            {
+              "position": 10,
+              "name": "Lola Lovinfosse",
+              "points": 65,
+              "team": "Campos Racing",
+              "number": 2
+            },
+            {
+              "position": 11,
+              "name": "Carrie Schreiner",
+              "points": 56,
+              "team": "ART Grand Prix",
+              "number": 8
+            },
+            {
+              "position": 12,
+              "name": "Chloe Grant",
+              "points": 34,
+              "team": "ART Grand Prix",
+              "number": 9
+            },
+            {
+              "position": 13,
+              "name": "Megan Gilkes",
+              "points": 31,
+              "team": "Rodin Motorsport",
+              "number": 12
+            },
+            {
+              "position": 14,
+              "name": "Chloe Chong",
+              "points": 25,
+              "team": "PREMA Racing",
+              "number": 14
+            },
+            {
+              "position": 15,
+              "name": "Maite Cáceres",
+              "points": 6,
+              "team": "Campos Racing",
+              "number": 3
+            }
+          ],
+          "driverSource": "https://www.f1academy.com/Racing-Series/Standings/Driver?seasonId=1",
+          "teams": [
+            {
+              "position": 1,
+              "name": "PREMA Racing",
+              "points": 419,
+              "manager": "René Rosin",
+              "managerRole": "Team Principal",
+              "managerSource": "https://www.f1academy.com/Latest/3IaAH4TbYLVgoXx7Qzn6N8/prema-racing-confirms-marta-garcia-to-complete-2023-grid"
+            },
+            {
+              "position": 2,
+              "name": "MP Motorsport",
+              "points": 411
+            },
+            {
+              "position": 3,
+              "name": "Rodin Motorsport",
+              "points": 320
+            },
+            {
+              "position": 4,
+              "name": "ART Grand Prix",
+              "points": 312
+            },
+            {
+              "position": 5,
+              "name": "Campos Racing",
+              "points": 252
+            }
+          ],
+          "teamSource": "https://www.f1academy.com/Racing-Series/Standings/Team?seasonId=1",
+          "rosterSource": "https://en.wikipedia.org/wiki/2023_F1_Academy_season"
+        },
+        {
+          "label": "2022",
+          "notStarted": true,
+          "note": "La F1 Academy a commencé en 2023. Aucun championnat en 2022."
+        }
+      ]
     },
     "fe": {
       "name": "Formule E",
@@ -1436,16 +2715,31 @@
               "name": "Pascal Wehrlein",
               "number": "1",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5iiV75IAebZZtBKBjUlbvq/84cbf3e87d8637352ae319828be21711/Pascal_Wehrlein.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/pascal-wehrlein",
+              "photoSource": "feDriverpascalwehrlein"
             },
             {
               "name": "Nico Müller",
               "number": "51",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2HpjzstZpi9RVGciTszemV/2a07b70e9f174e6cb89e1bc011c49c8f/Nico_Muller.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/nico-muller",
+              "photoSource": "feDrivernicomuller"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamporsche",
+          "profile": "https://www.fiaformulae.com/en/teams/porsche-formula-e-team",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2Uug5U17ag5rYZc8tHtFe9/5e1d18597bc16e083960da2f1d581bfb/975_Main_0042.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Florian Modlinger",
+          "managerSource": "feTeamporsche",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé"
         },
         {
           "name": "Cupra Kiro",
@@ -1454,16 +2748,31 @@
               "name": "Josep Maria Martí",
               "number": "3",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4CFNQwgoKj8Rlh25nmvPmI/cc4e47633f36e31c154bbc41629160ae/2305891267.jpg?f=left&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/josep-maria-marti",
+              "photoSource": "feDriverjosepmariamarti"
             },
             {
               "name": "Jake Hughes",
               "number": "33",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7DOqsSIOrjOjwN0K43vGhI/4fdd41bd79c6ee237a7b8a8c0cdd88bd/2305889870.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-hughes",
+              "photoSource": "feDriverjakehughes"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamcuprakiro",
+          "profile": "https://www.fiaformulae.com/en/teams/cupra-kiro",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/37qtrvGO39n3wx5Woqekt9/394e31142d0111ce7fc6ec44aa6dcdfb/2027_Kiro_livery_1644x410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Russell O'Hagan",
+          "managerSource": "feTeamcuprakiro",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé"
         },
         {
           "name": "Opel GSE",
@@ -1472,16 +2781,31 @@
               "name": "Mitch Evans",
               "number": "4",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7jD2aZysD5BRBr1bQxlSme/352a8c4d8c2bdb5de13b9d8116a4900c/260825_Formula_E_Driver_Evans_BK2-5150__1_.webp?f=top_left&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/mitch-evans",
+              "photoSource": "feDrivermitchevans"
             },
             {
               "name": "Théo Pourchaire",
               "number": "12",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5wzE5gs3qqcWOJvwM7C5Kg/a62af6acf72255c59c84e5cd52e1bbbf/OPEL_PARIS_1088.jpg?f=top&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/theo-pourchaire",
+              "photoSource": "feDrivertheopourchaire"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamopelgse",
+          "profile": "https://www.fiaformulae.com/en/teams/opel-gse",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7331S8bAa6g2vnqsp6IVZp/4844a6007adf8ab2b07e69a4c9428d09/2027_Opel_livery_1644x410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Jörg Schrott",
+          "managerSource": "feManageropelgse",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé"
         },
         {
           "name": "Jaguar TCS Racing",
@@ -1490,16 +2814,31 @@
               "name": "Stoffel Vandoorne",
               "number": "5",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2g71ePMcBj05fOZWiQBHYn/7438d2d3b0576d1076b6dac04a41153c/Formula_E_Editorial_Vandoorne.png?f=face&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/stoffel-vandoorne",
+              "photoSource": "feDriverstoffelvandoorne"
             },
             {
               "name": "António Félix da Costa",
               "number": "13",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4okE0tsILUrPONoF3YCb75/aff6de8d2e8427bba113138149b46caa/2305337155.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/antonio-felix-da-costa",
+              "photoSource": "feDriverantoniofelixdacosta"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamjaguartcsracing",
+          "profile": "https://www.fiaformulae.com/en/teams/jaguar-tcs-racing",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1GltjbdjTnC4ngmefUr9sY/913f7fdcb0534c3d3ec3aac4432890d3/2027_jaguar_livery_1644x410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Ian James",
+          "managerSource": "feTeamjaguartcsracing",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé"
         },
         {
           "name": "Paysafe Envision",
@@ -1508,16 +2847,31 @@
               "name": "Maximilian Günther",
               "number": "7",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/72w6bv3qoFGHY0i53tR8H8/649eec83d1b491ea8c6960fbad9b04f6/2305860008.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/maximilian-gunther",
+              "photoSource": "feDrivermaximiliangunther"
             },
             {
               "name": "Zak O’Sullivan",
               "number": "15",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5Dh55R148zihlurwp3qbwP/62bae3cd0765c2f41aaa817441ca054e/2305889142.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/zak-osullivan",
+              "photoSource": "feDriverzakosullivan"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeampaysafeenvision",
+          "profile": "https://www.fiaformulae.com/en/teams/paysafe-envision-formula-e-team",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3DBSP7wrenT7ZYWc5hzIWR/ebb072ac8d67826ac6156dd228a079c1/2027_Envision_livery_1644x410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Sylvain Filippi",
+          "managerSource": "feManagerpaysafeenvision",
+          "managerRole": "Team Principal (fiche Envision S12, à confirmer en S13)",
+          "managerStatus": "archive"
         },
         {
           "name": "Lola Formula E Team",
@@ -1526,16 +2880,33 @@
               "name": "Enzo Fittipaldi",
               "number": "11",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4f9Uoh0aWYtIlp7IRmzwQ6/62adb87f03ad7e4ff1cadc512637fa1a/2305513428.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/enzo-fittipaldi",
+              "photoSource": "feDriverenzofittipaldi"
             },
             {
               "name": "Robert Shwartzman",
               "number": "35",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4B5g2QPnP96a0dZCeIPIj0/b2d8bc4ea1c458c7d2848ea902d01cb3/ROBERTSHWARTZMAN-LOLA-3.JPG?f=top&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/robert-shwartzman",
+              "photoSource": "feDriverrobertshwartzman"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamlolaformulaeteam",
+          "profile": "https://www.fiaformulae.com/en/teams/lola-formula-e-team",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1qWJoYFdOc0RsCv8jBftRK/cd1577bb7beed8519c7f2f43257f1523/2027_Lola_Livery_1644_410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Mark Preston",
+          "managerSource": "feManagerlolaformulaeteam",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "carModel": "Lola T004",
+          "carModelSource": "feManagerlolaformulaeteam"
         },
         {
           "name": "Fortescue Zero Racing",
@@ -1544,10 +2915,21 @@
               "name": "Dan Ticktum",
               "number": "20",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1jnoRdqWggIJSH0Ey5L42e/44523b55eed008c43604f46c1a596a47/2305851585.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/dan-ticktum",
+              "photoSource": "feDriverdanticktum"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamfortescuezeroracing",
+          "profile": "https://www.fiaformulae.com/en/teams/fortescue-zero-racing",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7t2J70Gl4hl3GeyWRy5hCe/9692a435b78a47c70f8d3638986e3c03/2027_fortescue_livery_1644x410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Jim Wright",
+          "managerSource": "feManagerfortescuezeroracing",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé"
         },
         {
           "name": "Mahindra Racing",
@@ -1556,16 +2938,31 @@
               "name": "Nyck de Vries",
               "number": "21",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2cloQhgrJxoGXOSGVQsZ3t/3caf116b0635b3d3588d493754ff1072/Nyck_De_Vries.jpg?f=center&fit=fill&fm=webp&h=1040&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/nyck-de-vries",
+              "photoSource": "feDrivernyckdevries"
             },
             {
               "name": "Edoardo Mortara",
               "number": "48",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1mApxaZYau6Au6m0MTnmi1/5fc22f199f0f7329c5f7ba6be48cc1bf/Edoardo_Mortara.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/edoardo-mortara",
+              "photoSource": "feDriveredoardomortara"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeammahindraracing",
+          "profile": "https://www.fiaformulae.com/en/teams/mahindra-racing",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/cZCobn2ZLHLEuNf9L1xCY/3e816ccf401fc21bb79eaebd9576fa27/2027_Mahindra_livery_1644x410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Frédéric Bertrand",
+          "managerSource": "feTeammahindraracing",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé"
         },
         {
           "name": "Nissan",
@@ -1574,16 +2971,31 @@
               "name": "Zane Maloney",
               "number": "22",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4HUXMtOwuZP2zTuZ4f5Wu8/b51ae3cafff78ac4ecf26dba9512fc05/4-source.jpg?f=face&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/zane-maloney",
+              "photoSource": "feDriverzanemaloney"
             },
             {
               "name": "Oliver Rowland",
               "number": "23",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7vNP6o3faDX7h5GCaLIVP8/cc2aa6a4e807cd04a200dadaf590b4b0/2305867223.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/oliver-rowland",
+              "photoSource": "feDriveroliverrowland"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamnissan",
+          "profile": "https://www.fiaformulae.com/en/teams/nissan-formula-e-team",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/6DrRaoC7PgHhQg1GTalcOM/5795ea52cbd3480b8b2538f1d97af8d6/2027_Nissan_livery_1644x410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Tommaso Volpe",
+          "managerSource": "feTeamnissan",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé"
         },
         {
           "name": "Citroën Racing",
@@ -1592,16 +3004,31 @@
               "name": "Jean-Éric Vergne",
               "number": "25",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3WimLNJSK08lCcuBxbWiAa/0f0660e4b67508e0c891de449e3dce1f/Jean-Eric_Vergne.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/jean-eric-vergne",
+              "photoSource": "feDriverjeanericvergne"
             },
             {
               "name": "Nick Cassidy",
               "number": "37",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3PSUwYP9CuCwlyqTDzc9KS/0fee5f4b0f2135668d33c78ac792b848/2305859524.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/nick-cassidy",
+              "photoSource": "feDrivernickcassidy"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamcitroenracing",
+          "profile": "https://www.fiaformulae.com/en/teams/citroen-racing",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1YZx1jEwkxoMRkRWsMN73d/6665b5a72007a46b2df7aabc41f24f96/2027_Citroen_livery_1644x410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Beth Paretta",
+          "managerSource": "feTeamcitroenracing",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé"
         },
         {
           "name": "Andretti",
@@ -1610,16 +3037,31 @@
               "name": "Jake Dennis",
               "number": "27",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/HEpKHcTRx7qBGbduPyvt7/452123393c2397e68ad9c133e48a5d20/2305380906.jpg?f=left&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-dennis",
+              "photoSource": "feDriverjakedennis"
             },
             {
               "name": "Felipe Drugovich",
               "number": "28",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/Q8r3MeF7vPpAkPpbVjxxL/35b6ed2ca3332e72366a35dcb500dd00/2305360380.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/felipe-drugovich",
+              "photoSource": "feDriverfelipedrugovich"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamandretti",
+          "profile": "https://www.fiaformulae.com/en/teams/andretti-formula-e-2",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7JY5Wmlo1Sp3t9BlepTHg1/d828d086859e5b5e695030af497134b3/2027_andretti_livery_1644x410.png?f=face&fit=fill&fm=webp&h=224&q=75&w=900",
+          "carImageLabel": "Visuel officiel 2027",
+          "manager": "Campbell Hobson",
+          "managerSource": "feTeamandretti",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé"
         },
         {
           "name": "Fusion Formula E Team",
@@ -1628,10 +3070,23 @@
               "name": "Ayhancan Güven",
               "number": "90",
               "status": "confirmé",
-              "source": "feGrid"
+              "source": "feGrid",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5EL6ISLKwpXLHWKHI1bfNW/d13e45c0d826d8551a95b268f3b6efbe/2305866011.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil",
+              "profile": "https://www.fiaformulae.com/en/drivers/ayhancan-gueven",
+              "photoSource": "feDriverayhancanguven"
             }
           ],
-          "source": "feGrid"
+          "source": "feTeamfusionformulaeteam",
+          "profile": "https://www.fiaformulae.com/en/teams/fusion-formula-e-team",
+          "carImage": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3nRG1ZbG7JfTtjL2J2xgGu/125ac5c27cece8445ceac80b6413a29c/2305715938.jpg?f=right&fit=fill&fm=webp&h=787&q=75&w=1400",
+          "carImageLabel": "Visuel officiel de présentation",
+          "manager": "Phil Charles",
+          "managerSource": "feManagerfusionformulaeteam",
+          "managerRole": "Team Principal",
+          "managerStatus": "confirmé",
+          "carModel": "Porsche 975 RSE",
+          "carModelSource": "feManagerfusionformulaeteam"
         }
       ],
       "standings": {
@@ -1640,7 +3095,1728 @@
         "asOf": null,
         "source": null
       },
-      "note": "Calendrier révisé : la saison débute à Mexico le 16 janvier 2027 ; Djeddah est reporté en avril. Les effectifs affichés proviennent de la liste officielle des pilotes."
+      "note": "Calendrier révisé : la saison débute à Mexico le 16 janvier 2027 ; Djeddah est reporté en avril. Les effectifs affichés proviennent de la liste officielle des pilotes.",
+      "car": {
+        "name": "GEN4",
+        "intro": "Le châssis de référence est commun à tous. Les constructeurs développent leurs groupes motopropulseurs et les écuries exploitent les réglages, la stratégie et la gestion énergétique.",
+        "specs": [
+          [
+            "Puissance en course",
+            "450 kW"
+          ],
+          [
+            "ATTACK MODE",
+            "600 kW"
+          ],
+          [
+            "Récupération au freinage",
+            "jusqu’à 700 kW"
+          ],
+          [
+            "Énergie utilisable",
+            "jusqu’à 55 kWh"
+          ],
+          [
+            "Vitesse maximale projetée",
+            "335 km/h"
+          ],
+          [
+            "Transmission",
+            "4 roues motrices actives"
+          ],
+          [
+            "Dimensions",
+            "5 540 × 1 790 × 1 113 mm"
+          ],
+          [
+            "Empattement",
+            "3 080 mm"
+          ]
+        ],
+        "source": "feCar",
+        "year": "GEN4 - saison 2027",
+        "generations": [
+          [
+            "GEN2",
+            "2021/22",
+            "250 kW",
+            "280 km/h",
+            "250 kW"
+          ],
+          [
+            "GEN3",
+            "2022/23 - 2023/24",
+            "350 kW",
+            "320 km/h",
+            "600 kW"
+          ],
+          [
+            "GEN3 Evo",
+            "2024/25 - 2025/26",
+            "350 kW",
+            "320 km/h",
+            "600 kW"
+          ],
+          [
+            "GEN4",
+            "2027",
+            "600 kW",
+            "335 km/h (projection)",
+            "700 kW"
+          ]
+        ]
+      },
+      "archives": [
+        {
+          "label": "2025/26",
+          "generation": "GEN3 Evo",
+          "drivers": [
+            {
+              "position": 1,
+              "name": "Pascal Wehrlein",
+              "points": 169,
+              "team": "PORSCHE FORMULA E TEAM",
+              "profile": "https://www.fiaformulae.com/en/drivers/pascal-wehrlein",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5iiV75IAebZZtBKBjUlbvq/84cbf3e87d8637352ae319828be21711/Pascal_Wehrlein.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 2,
+              "name": "Jake Dennis",
+              "points": 164,
+              "team": "ANDRETTI FORMULA E",
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-dennis",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/HEpKHcTRx7qBGbduPyvt7/452123393c2397e68ad9c133e48a5d20/2305380906.jpg?f=left&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 3,
+              "name": "Mitch Evans",
+              "points": 160,
+              "team": "JAGUAR TCS RACING",
+              "profile": "https://www.fiaformulae.com/en/drivers/mitch-evans",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7jD2aZysD5BRBr1bQxlSme/352a8c4d8c2bdb5de13b9d8116a4900c/260825_Formula_E_Driver_Evans_BK2-5150__1_.webp?f=top_left&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 4,
+              "name": "Oliver Rowland",
+              "points": 137,
+              "team": "NISSAN FORMULA E TEAM",
+              "profile": "https://www.fiaformulae.com/en/drivers/oliver-rowland",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7vNP6o3faDX7h5GCaLIVP8/cc2aa6a4e807cd04a200dadaf590b4b0/2305867223.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 5,
+              "name": "Edoardo Mortara",
+              "points": 137,
+              "team": "MAHINDRA RACING",
+              "profile": "https://www.fiaformulae.com/en/drivers/edoardo-mortara",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1mApxaZYau6Au6m0MTnmi1/5fc22f199f0f7329c5f7ba6be48cc1bf/Edoardo_Mortara.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 6,
+              "name": "António Félix Da Costa",
+              "points": 128,
+              "team": "JAGUAR TCS RACING",
+              "profile": "https://www.fiaformulae.com/en/drivers/antonio-felix-da-costa",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4okE0tsILUrPONoF3YCb75/aff6de8d2e8427bba113138149b46caa/2305337155.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 7,
+              "name": "Nyck De Vries",
+              "points": 115,
+              "team": "MAHINDRA RACING",
+              "profile": "https://www.fiaformulae.com/en/drivers/nyck-de-vries",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2cloQhgrJxoGXOSGVQsZ3t/3caf116b0635b3d3588d493754ff1072/Nyck_De_Vries.jpg?f=center&fit=fill&fm=webp&h=1040&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 8,
+              "name": "Nick Cassidy",
+              "points": 114,
+              "team": "CITROËN RACING",
+              "profile": "https://www.fiaformulae.com/en/drivers/nick-cassidy",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3PSUwYP9CuCwlyqTDzc9KS/0fee5f4b0f2135668d33c78ac792b848/2305859524.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 9,
+              "name": "Nico Müller",
+              "points": 102,
+              "team": "PORSCHE FORMULA E TEAM",
+              "profile": "https://www.fiaformulae.com/en/drivers/nico-muller",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2HpjzstZpi9RVGciTszemV/2a07b70e9f174e6cb89e1bc011c49c8f/Nico_Muller.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 10,
+              "name": "Sébastien Buemi",
+              "points": 97,
+              "team": "ENVISION RACING"
+            },
+            {
+              "position": 11,
+              "name": "Taylor Barnard",
+              "points": 68,
+              "team": "DS PENSKE"
+            },
+            {
+              "position": 12,
+              "name": "Jean-Éric Vergne",
+              "points": 68,
+              "team": "CITROËN RACING",
+              "profile": "https://www.fiaformulae.com/en/drivers/jean-eric-vergne",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3WimLNJSK08lCcuBxbWiAa/0f0660e4b67508e0c891de449e3dce1f/Jean-Eric_Vergne.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 13,
+              "name": "Josep Maria Martí",
+              "points": 66,
+              "team": "CUPRA KIRO",
+              "profile": "https://www.fiaformulae.com/en/drivers/josep-maria-marti",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4CFNQwgoKj8Rlh25nmvPmI/cc4e47633f36e31c154bbc41629160ae/2305891267.jpg?f=left&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 14,
+              "name": "Felipe Drugovich",
+              "points": 65,
+              "team": "ANDRETTI FORMULA E",
+              "profile": "https://www.fiaformulae.com/en/drivers/felipe-drugovich",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/Q8r3MeF7vPpAkPpbVjxxL/35b6ed2ca3332e72366a35dcb500dd00/2305360380.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 15,
+              "name": "Dan Ticktum",
+              "points": 62,
+              "team": "CUPRA KIRO",
+              "profile": "https://www.fiaformulae.com/en/drivers/dan-ticktum",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1jnoRdqWggIJSH0Ey5L42e/44523b55eed008c43604f46c1a596a47/2305851585.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 16,
+              "name": "Joel Eriksson",
+              "points": 55,
+              "team": "ENVISION RACING"
+            },
+            {
+              "position": 17,
+              "name": "Lucas Di Grassi",
+              "points": 32,
+              "team": "LOLA YAMAHA ABT FORMULA E TEAM"
+            },
+            {
+              "position": 18,
+              "name": "Maximilian Günther",
+              "points": 23,
+              "team": "DS PENSKE",
+              "profile": "https://www.fiaformulae.com/en/drivers/maximilian-gunther",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/72w6bv3qoFGHY0i53tR8H8/649eec83d1b491ea8c6960fbad9b04f6/2305860008.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 19,
+              "name": "Norman Nato",
+              "points": 20,
+              "team": "NISSAN FORMULA E TEAM"
+            },
+            {
+              "position": 20,
+              "name": "Zane Maloney",
+              "points": 3,
+              "team": "LOLA YAMAHA ABT FORMULA E TEAM",
+              "profile": "https://www.fiaformulae.com/en/drivers/zane-maloney",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4HUXMtOwuZP2zTuZ4f5Wu8/b51ae3cafff78ac4ecf26dba9512fc05/4-source.jpg?f=face&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            }
+          ],
+          "teams": [
+            {
+              "position": 1,
+              "name": "JAGUAR TCS RACING",
+              "points": 288,
+              "manager": "Ian James",
+              "managerRole": "Team Principal",
+              "managerSource": "https://www.fiaformulae.com/en/news/teams/ian-james-joins-jaguar-tcs-racing-as-team-principal"
+            },
+            {
+              "position": 2,
+              "name": "PORSCHE FORMULA E TEAM",
+              "points": 271,
+              "manager": "Florian Modlinger",
+              "managerSource": "https://newsroom.porsche.com/en_PME/2026/motorsports/pascal-wehrlein-becomes-formula-e-world-champion-with-porsche-again-43066.html",
+              "managerRole": "Directeur Motorsport Formule E"
+            },
+            {
+              "position": 3,
+              "name": "MAHINDRA RACING",
+              "points": 252,
+              "manager": "Frédéric Bertrand",
+              "managerSource": "https://www.blackbookmotorsport.com/commercial-guides/formula-e/teams/mahindra/",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 4,
+              "name": "ANDRETTI FORMULA E",
+              "points": 229,
+              "manager": "Roger Griffiths",
+              "managerSource": "https://www.fiaformulae.com/en/news/interview/roger",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 5,
+              "name": "CITROËN RACING",
+              "points": 182,
+              "manager": "Cyril Blais",
+              "managerRole": "Team Principal (en cours de saison)",
+              "managerSource": "https://www.fiaformulae.com/en/news/teams/citroen-racing-announce-team-principal-beth"
+            },
+            {
+              "position": 6,
+              "name": "NISSAN FORMULA E TEAM",
+              "points": 157,
+              "manager": "Tommaso Volpe",
+              "managerSource": "https://andrettiglobal.com/news/2026/07/andretti-formula-e-to-partner-with-nissan-for-formula-e-gen4-era/",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 7,
+              "name": "ENVISION RACING",
+              "points": 152,
+              "manager": "Sylvain Filippi",
+              "managerSource": "https://www.blackbookmotorsport.com/commercial-guides/formula-e/teams/envision-racing/",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 8,
+              "name": "CUPRA KIRO",
+              "points": 128,
+              "manager": "Russell O’Hagan",
+              "managerSource": "https://www.blackbookmotorsport.com/news/formula-e-lola-yamaha-cupra-kiro-team-principal-october-2025/",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 9,
+              "name": "DS PENSKE",
+              "points": 91,
+              "manager": "Jay Penske",
+              "managerSource": "https://www.fiaformulae.com/en/teams/ds-penske",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 10,
+              "name": "LOLA YAMAHA ABT FORMULA E TEAM",
+              "points": 35,
+              "manager": "Mark Preston",
+              "managerSource": "https://www.blackbookmotorsport.com/news/formula-e-lola-yamaha-cupra-kiro-team-principal-october-2025/",
+              "managerRole": "Team Principal"
+            }
+          ],
+          "driverSource": "https://www.fiaformulae.com/en/results-and-standings?season=12&tab=drivers",
+          "teamSource": "https://www.fiaformulae.com/en/results-and-standings?season=12&tab=teams",
+          "manufacturers": [
+            {
+              "position": 1,
+              "name": "PORSCHE",
+              "points": 498
+            },
+            {
+              "position": 2,
+              "name": "JAGUAR",
+              "points": 400
+            },
+            {
+              "position": 3,
+              "name": "STELLANTIS",
+              "points": 292
+            },
+            {
+              "position": 4,
+              "name": "MAHINDRA RACING",
+              "points": 251
+            },
+            {
+              "position": 5,
+              "name": "NISSAN",
+              "points": 189
+            },
+            {
+              "position": 6,
+              "name": "LOLA",
+              "points": 85
+            }
+          ],
+          "manufacturerSource": "https://www.fiaformulae.com/en/results-and-standings?season=12&tab=manufacturers"
+        },
+        {
+          "label": "2024/25",
+          "generation": "GEN3 Evo",
+          "drivers": [
+            {
+              "position": 1,
+              "name": "Oliver Rowland",
+              "points": 184,
+              "team": "Nissan Formula E Team",
+              "car": "Nissan e-4ORCE 05",
+              "number": 23,
+              "profile": "https://www.fiaformulae.com/en/drivers/oliver-rowland",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7vNP6o3faDX7h5GCaLIVP8/cc2aa6a4e807cd04a200dadaf590b4b0/2305867223.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 2,
+              "name": "Nick Cassidy",
+              "points": 153,
+              "team": "Jaguar TCS Racing",
+              "car": "Jaguar I-Type 7",
+              "number": 37,
+              "profile": "https://www.fiaformulae.com/en/drivers/nick-cassidy",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3PSUwYP9CuCwlyqTDzc9KS/0fee5f4b0f2135668d33c78ac792b848/2305859524.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 3,
+              "name": "Pascal Wehrlein",
+              "points": 145,
+              "team": "TAG Heuer Porsche Formula E Team",
+              "car": "Porsche 99X Electric",
+              "number": 1,
+              "profile": "https://www.fiaformulae.com/en/drivers/pascal-wehrlein",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5iiV75IAebZZtBKBjUlbvq/84cbf3e87d8637352ae319828be21711/Pascal_Wehrlein.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 4,
+              "name": "Taylor Barnard",
+              "points": 112,
+              "team": "Neom McLaren Formula E Team",
+              "car": "Nissan e-4ORCE 05",
+              "number": 5
+            },
+            {
+              "position": 5,
+              "name": "António Félix da Costa",
+              "points": 111,
+              "team": "TAG Heuer Porsche Formula E Team",
+              "car": "Porsche 99X Electric",
+              "number": 13,
+              "profile": "https://www.fiaformulae.com/en/drivers/antonio-felix-da-costa",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4okE0tsILUrPONoF3YCb75/aff6de8d2e8427bba113138149b46caa/2305337155.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 6,
+              "name": "Jean-Éric Vergne",
+              "points": 99,
+              "team": "DS Penske",
+              "car": "DS E-Tense FE25",
+              "number": 25,
+              "profile": "https://www.fiaformulae.com/en/drivers/jean-eric-vergne",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3WimLNJSK08lCcuBxbWiAa/0f0660e4b67508e0c891de449e3dce1f/Jean-Eric_Vergne.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 7,
+              "name": "Jake Dennis",
+              "points": 93,
+              "team": "Andretti Formula E",
+              "car": "Porsche 99X Electric",
+              "number": 27,
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-dennis",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/HEpKHcTRx7qBGbduPyvt7/452123393c2397e68ad9c133e48a5d20/2305380906.jpg?f=left&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 8,
+              "name": "Nyck de Vries",
+              "points": 92,
+              "team": "Mahindra Racing",
+              "car": "Mahindra M11Electro",
+              "number": 21,
+              "profile": "https://www.fiaformulae.com/en/drivers/nyck-de-vries",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2cloQhgrJxoGXOSGVQsZ3t/3caf116b0635b3d3588d493754ff1072/Nyck_De_Vries.jpg?f=center&fit=fill&fm=webp&h=1040&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 9,
+              "name": "Edoardo Mortara",
+              "points": 88,
+              "team": "Mahindra Racing",
+              "car": "Mahindra M11Electro",
+              "number": 48,
+              "profile": "https://www.fiaformulae.com/en/drivers/edoardo-mortara",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1mApxaZYau6Au6m0MTnmi1/5fc22f199f0f7329c5f7ba6be48cc1bf/Edoardo_Mortara.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 10,
+              "name": "Maximilian Günther",
+              "points": 85,
+              "team": "DS Penske",
+              "car": "DS E-Tense FE25",
+              "number": 7,
+              "profile": "https://www.fiaformulae.com/en/drivers/maximilian-gunther",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/72w6bv3qoFGHY0i53tR8H8/649eec83d1b491ea8c6960fbad9b04f6/2305860008.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 11,
+              "name": "Dan Ticktum",
+              "points": 85,
+              "team": "Cupra Kiro",
+              "car": "Porsche 99X Electric WCG3",
+              "number": 33,
+              "profile": "https://www.fiaformulae.com/en/drivers/dan-ticktum",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1jnoRdqWggIJSH0Ey5L42e/44523b55eed008c43604f46c1a596a47/2305851585.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 12,
+              "name": "Sébastien Buemi",
+              "points": 84,
+              "team": "Envision Racing",
+              "car": "Jaguar I-Type 7",
+              "number": 16
+            },
+            {
+              "position": 13,
+              "name": "Mitch Evans",
+              "points": 74,
+              "team": "Jaguar TCS Racing",
+              "car": "Jaguar I-Type 7",
+              "number": 9,
+              "profile": "https://www.fiaformulae.com/en/drivers/mitch-evans",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7jD2aZysD5BRBr1bQxlSme/352a8c4d8c2bdb5de13b9d8116a4900c/260825_Formula_E_Driver_Evans_BK2-5150__1_.webp?f=top_left&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 14,
+              "name": "Stoffel Vandoorne",
+              "points": 62,
+              "team": "Maserati MSG Racing",
+              "car": "Maserati Tipo Folgore",
+              "number": 2,
+              "profile": "https://www.fiaformulae.com/en/drivers/stoffel-vandoorne",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2g71ePMcBj05fOZWiQBHYn/7438d2d3b0576d1076b6dac04a41153c/Formula_E_Editorial_Vandoorne.png?f=face&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 15,
+              "name": "Nico Müller",
+              "points": 48,
+              "team": "Andretti Formula E",
+              "car": "Porsche 99X Electric",
+              "number": 51,
+              "profile": "https://www.fiaformulae.com/en/drivers/nico-muller",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2HpjzstZpi9RVGciTszemV/2a07b70e9f174e6cb89e1bc011c49c8f/Nico_Muller.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 16,
+              "name": "Jake Hughes",
+              "points": 40,
+              "team": "Maserati MSG Racing",
+              "car": "Maserati Tipo Folgore",
+              "number": 55,
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-hughes",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7DOqsSIOrjOjwN0K43vGhI/4fdd41bd79c6ee237a7b8a8c0cdd88bd/2305889870.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 17,
+              "name": "Lucas di Grassi",
+              "points": 32,
+              "team": "Lola Yamaha ABT Formula E Team",
+              "car": "Lola-Yamaha T001",
+              "number": 11
+            },
+            {
+              "position": 18,
+              "name": "Sam Bird",
+              "points": 31,
+              "team": "Neom McLaren Formula E Team",
+              "car": "Nissan e-4ORCE 05",
+              "number": 8
+            },
+            {
+              "position": 19,
+              "name": "Robin Frijns",
+              "points": 23,
+              "team": "Envision Racing",
+              "car": "Jaguar I-Type 7",
+              "number": 4
+            },
+            {
+              "position": 20,
+              "name": "Norman Nato",
+              "points": 21,
+              "team": "Nissan Formula E Team",
+              "car": "Nissan e-4ORCE 05",
+              "number": 17
+            },
+            {
+              "position": 21,
+              "name": "Felipe Drugovich",
+              "points": 6,
+              "team": "Mahindra Racing",
+              "car": "Mahindra M11Electro",
+              "number": 21,
+              "profile": "https://www.fiaformulae.com/en/drivers/felipe-drugovich",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/Q8r3MeF7vPpAkPpbVjxxL/35b6ed2ca3332e72366a35dcb500dd00/2305360380.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 22,
+              "name": "Sérgio Sette Câmara",
+              "points": 2,
+              "team": "Nissan Formula E Team",
+              "car": "Nissan e-4ORCE 05",
+              "number": 17
+            },
+            {
+              "position": 23,
+              "name": "David Beckmann",
+              "points": 1,
+              "team": "Cupra Kiro",
+              "car": "Porsche 99X Electric WCG3",
+              "number": 3
+            },
+            {
+              "position": 24,
+              "name": "Zane Maloney",
+              "points": 0,
+              "team": "Lola Yamaha ABT Formula E Team",
+              "car": "Lola-Yamaha T001",
+              "number": 22,
+              "profile": "https://www.fiaformulae.com/en/drivers/zane-maloney",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4HUXMtOwuZP2zTuZ4f5Wu8/b51ae3cafff78ac4ecf26dba9512fc05/4-source.jpg?f=face&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            }
+          ],
+          "teams": [
+            {
+              "position": 1,
+              "name": "TAG Heuer Porsche Formula E Team",
+              "points": 256,
+              "car": "Porsche 99X Electric",
+              "manager": "Florian Modlinger",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=16",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 2,
+              "name": "Jaguar TCS Racing",
+              "points": 227,
+              "car": "Jaguar I-Type 7",
+              "manager": "James Barclay",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=11",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 3,
+              "name": "Nissan Formula E Team",
+              "points": 207,
+              "car": "Nissan e-4ORCE 05",
+              "manager": "Tommaso Volpe",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=15",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 4,
+              "name": "MAHINDRA RACING",
+              "points": 186,
+              "car": "Mahindra M11Electro",
+              "manager": "Frédéric Bertrand",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=12",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 5,
+              "name": "DS PENSKE",
+              "points": 184,
+              "car": "DS E-Tense FE25",
+              "manager": "Jay Penske",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=8",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 6,
+              "name": "NEOM McLaren Formula E Team",
+              "points": 143,
+              "car": "Nissan e-4ORCE 05",
+              "manager": "Ian James",
+              "managerRole": "Team Principal",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=14"
+            },
+            {
+              "position": 7,
+              "name": "Andretti Formula E",
+              "points": 141,
+              "car": "Porsche 99X Electric",
+              "manager": "Roger Griffiths",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=7",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 8,
+              "name": "Envision Racing",
+              "points": 107,
+              "car": "Jaguar I-Type 7",
+              "manager": "Sylvain Filippi",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=9",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 9,
+              "name": "Maserati MSG Racing",
+              "points": 102,
+              "car": "Maserati Tipo Folgore",
+              "manager": "Cyril Blais",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=13",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 10,
+              "name": "Cupra Kiro",
+              "points": 86,
+              "car": "Porsche 99X Electric WCG3",
+              "manager": "Alex Hui",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=10",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 11,
+              "name": "LOLA YAMAHA ABT Formula E Team",
+              "points": 32,
+              "car": "Lola-Yamaha T001",
+              "manager": "Thomas Biermaier",
+              "managerSource": "https://www.blackbookmotorsport.com/wp-content/uploads/2025/07/SP_Formula_E_24_Business_Report_v12.pdf#page=6",
+              "managerRole": "Team Principal"
+            }
+          ],
+          "manufacturers": [
+            {
+              "position": 1,
+              "name": "PORSCHE",
+              "points": 383
+            },
+            {
+              "position": 2,
+              "name": "JAGUAR",
+              "points": 350
+            },
+            {
+              "position": 3,
+              "name": "NISSAN",
+              "points": 342
+            },
+            {
+              "position": 4,
+              "name": "STELLANTIS",
+              "points": 274
+            },
+            {
+              "position": 5,
+              "name": "MAHINDRA RACING",
+              "points": 213
+            },
+            {
+              "position": 6,
+              "name": "LOLA",
+              "points": 54
+            }
+          ],
+          "driverSource": "https://www.fia.com/events/abb-fia-formula-e-world-championship/season-2024-2025/standings",
+          "teamSource": "https://www.fia.com/events/abb-fia-formula-e-world-championship/season-2024-2025/standings",
+          "rosterSource": "https://en.wikipedia.org/wiki/2024%E2%80%9325_Formula_E_World_Championship",
+          "manufacturerSource": "https://www.fia.com/events/abb-fia-formula-e-world-championship/season-2024-2025/standings"
+        },
+        {
+          "label": "2023/24",
+          "generation": "GEN3",
+          "drivers": [
+            {
+              "position": 1,
+              "name": "Pascal Wehrlein",
+              "points": 198,
+              "team": "TAG Heuer Porsche Formula E Team",
+              "car": "Porsche 99X Electric",
+              "number": 94,
+              "profile": "https://www.fiaformulae.com/en/drivers/pascal-wehrlein",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5iiV75IAebZZtBKBjUlbvq/84cbf3e87d8637352ae319828be21711/Pascal_Wehrlein.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 2,
+              "name": "Mitch Evans",
+              "points": 192,
+              "team": "Jaguar TCS Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 9,
+              "profile": "https://www.fiaformulae.com/en/drivers/mitch-evans",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7jD2aZysD5BRBr1bQxlSme/352a8c4d8c2bdb5de13b9d8116a4900c/260825_Formula_E_Driver_Evans_BK2-5150__1_.webp?f=top_left&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 3,
+              "name": "Nick Cassidy",
+              "points": 176,
+              "team": "Jaguar TCS Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 37,
+              "profile": "https://www.fiaformulae.com/en/drivers/nick-cassidy",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3PSUwYP9CuCwlyqTDzc9KS/0fee5f4b0f2135668d33c78ac792b848/2305859524.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 4,
+              "name": "Oliver Rowland",
+              "points": 156,
+              "team": "Nissan Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 22,
+              "profile": "https://www.fiaformulae.com/en/drivers/oliver-rowland",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7vNP6o3faDX7h5GCaLIVP8/cc2aa6a4e807cd04a200dadaf590b4b0/2305867223.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 5,
+              "name": "Jean-Éric Vergne",
+              "points": 139,
+              "team": "DS Penske",
+              "car": "DS E-Tense FE23",
+              "number": 25,
+              "profile": "https://www.fiaformulae.com/en/drivers/jean-eric-vergne",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3WimLNJSK08lCcuBxbWiAa/0f0660e4b67508e0c891de449e3dce1f/Jean-Eric_Vergne.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 6,
+              "name": "António Félix da Costa",
+              "points": 134,
+              "team": "TAG Heuer Porsche Formula E Team",
+              "car": "Porsche 99X Electric",
+              "number": 13,
+              "profile": "https://www.fiaformulae.com/en/drivers/antonio-felix-da-costa",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4okE0tsILUrPONoF3YCb75/aff6de8d2e8427bba113138149b46caa/2305337155.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 7,
+              "name": "Jake Dennis",
+              "points": 122,
+              "team": "Andretti Formula E",
+              "car": "Porsche 99X Electric",
+              "number": 1,
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-dennis",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/HEpKHcTRx7qBGbduPyvt7/452123393c2397e68ad9c133e48a5d20/2305380906.jpg?f=left&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 8,
+              "name": "Maximilian Günther",
+              "points": 73,
+              "team": "Maserati MSG Racing",
+              "car": "Maserati Tipo Folgore",
+              "number": 7,
+              "profile": "https://www.fiaformulae.com/en/drivers/maximilian-gunther",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/72w6bv3qoFGHY0i53tR8H8/649eec83d1b491ea8c6960fbad9b04f6/2305860008.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 9,
+              "name": "Robin Frijns",
+              "points": 66,
+              "team": "Envision Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 4
+            },
+            {
+              "position": 10,
+              "name": "Stoffel Vandoorne",
+              "points": 61,
+              "team": "DS Penske",
+              "car": "DS E-Tense FE23",
+              "number": 2,
+              "profile": "https://www.fiaformulae.com/en/drivers/stoffel-vandoorne",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2g71ePMcBj05fOZWiQBHYn/7438d2d3b0576d1076b6dac04a41153c/Formula_E_Editorial_Vandoorne.png?f=face&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 11,
+              "name": "Sébastien Buemi",
+              "points": 53,
+              "team": "Envision Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 16
+            },
+            {
+              "position": 12,
+              "name": "Nico Müller",
+              "points": 52,
+              "team": "ABT CUPRA Formula E Team",
+              "car": "Mahindra M10Electro",
+              "number": 51,
+              "profile": "https://www.fiaformulae.com/en/drivers/nico-muller",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2HpjzstZpi9RVGciTszemV/2a07b70e9f174e6cb89e1bc011c49c8f/Nico_Muller.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 13,
+              "name": "Sam Bird",
+              "points": 48,
+              "team": "NEOM McLaren Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 8
+            },
+            {
+              "position": 14,
+              "name": "Jake Hughes",
+              "points": 48,
+              "team": "NEOM McLaren Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 5,
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-hughes",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7DOqsSIOrjOjwN0K43vGhI/4fdd41bd79c6ee237a7b8a8c0cdd88bd/2305889870.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 15,
+              "name": "Norman Nato",
+              "points": 47,
+              "team": "Andretti Formula E",
+              "car": "Porsche 99X Electric",
+              "number": 17
+            },
+            {
+              "position": 16,
+              "name": "Edoardo Mortara",
+              "points": 29,
+              "team": "Mahindra Racing",
+              "car": "Mahindra M10Electro",
+              "number": 48,
+              "profile": "https://www.fiaformulae.com/en/drivers/edoardo-mortara",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1mApxaZYau6Au6m0MTnmi1/5fc22f199f0f7329c5f7ba6be48cc1bf/Edoardo_Mortara.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 17,
+              "name": "Sacha Fenestraz",
+              "points": 26,
+              "team": "Nissan Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 23
+            },
+            {
+              "position": 18,
+              "name": "Nyck de Vries",
+              "points": 18,
+              "team": "Mahindra Racing",
+              "car": "Mahindra M10Electro",
+              "number": 21,
+              "profile": "https://www.fiaformulae.com/en/drivers/nyck-de-vries",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2cloQhgrJxoGXOSGVQsZ3t/3caf116b0635b3d3588d493754ff1072/Nyck_De_Vries.jpg?f=center&fit=fill&fm=webp&h=1040&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 19,
+              "name": "Dan Ticktum",
+              "points": 12,
+              "team": "ERT Formula E Team",
+              "car": "ERT X24",
+              "number": 33,
+              "profile": "https://www.fiaformulae.com/en/drivers/dan-ticktum",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1jnoRdqWggIJSH0Ey5L42e/44523b55eed008c43604f46c1a596a47/2305851585.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 20,
+              "name": "Sérgio Sette Câmara",
+              "points": 11,
+              "team": "ERT Formula E Team",
+              "car": "ERT X24",
+              "number": 3
+            },
+            {
+              "position": 21,
+              "name": "Jehan Daruvala",
+              "points": 8,
+              "team": "Maserati MSG Racing",
+              "car": "Maserati Tipo Folgore",
+              "number": 18
+            },
+            {
+              "position": 22,
+              "name": "Taylor Barnard",
+              "points": 5,
+              "team": "NEOM McLaren Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 8
+            },
+            {
+              "position": 23,
+              "name": "Lucas di Grassi",
+              "points": 4,
+              "team": "ABT CUPRA Formula E Team",
+              "car": "Mahindra M10Electro",
+              "number": 11
+            },
+            {
+              "position": 24,
+              "name": "Joel Eriksson",
+              "points": 2,
+              "team": "Envision Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 4
+            },
+            {
+              "position": 25,
+              "name": "Kelvin van der Linde",
+              "points": 0,
+              "team": "ABT CUPRA Formula E Team",
+              "car": "Mahindra M10Electro",
+              "number": 51
+            },
+            {
+              "position": 26,
+              "name": "Jordan King",
+              "points": 0,
+              "team": "Mahindra Racing",
+              "car": "Mahindra M10Electro",
+              "number": 21
+            },
+            {
+              "position": 27,
+              "name": "Paul Aron",
+              "points": 0,
+              "team": "Envision Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 16
+            },
+            {
+              "position": 28,
+              "name": "Caio Collet",
+              "points": 0,
+              "team": "Nissan Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 22
+            }
+          ],
+          "teams": [
+            {
+              "position": 1,
+              "name": "Jaguar TCS Racing",
+              "points": 368,
+              "car": "Jaguar I-Type 6"
+            },
+            {
+              "position": 2,
+              "name": "TAG Heuer Porsche Formula E Team",
+              "points": 332,
+              "car": "Porsche 99X Electric",
+              "manager": "Florian Modlinger",
+              "managerSource": "https://newsroom.porsche.com/pdf/f292bcdc-90ab-4a96-b34a-9dfcaf43ac8f?print=",
+              "managerRole": "Directeur Motorsport Formule E"
+            },
+            {
+              "position": 3,
+              "name": "DS PENSKE",
+              "points": 200,
+              "car": "DS E-Tense FE23"
+            },
+            {
+              "position": 4,
+              "name": "Nissan Formula E Team",
+              "points": 182,
+              "car": "Nissan e-4ORCE 04"
+            },
+            {
+              "position": 5,
+              "name": "Andretti Formula E",
+              "points": 169,
+              "car": "Porsche 99X Electric"
+            },
+            {
+              "position": 6,
+              "name": "Envision Racing",
+              "points": 121,
+              "car": "Jaguar I-Type 6"
+            },
+            {
+              "position": 7,
+              "name": "NEOM McLaren Formula E Team",
+              "points": 101,
+              "car": "Nissan e-4ORCE 04",
+              "manager": "Ian James",
+              "managerRole": "Team Principal",
+              "managerSource": "https://www.fiaformulae.com/en/news/teams/ian-james-joins-jaguar-tcs-racing-as-team-principal"
+            },
+            {
+              "position": 8,
+              "name": "Maserati MSG Racing",
+              "points": 81,
+              "car": "Maserati Tipo Folgore"
+            },
+            {
+              "position": 9,
+              "name": "ABT CUPRA FORMULA E TEAM",
+              "points": 56,
+              "car": "Mahindra M10Electro"
+            },
+            {
+              "position": 10,
+              "name": "MAHINDRA RACING",
+              "points": 47,
+              "car": "Mahindra M10Electro"
+            },
+            {
+              "position": 11,
+              "name": "ERT Formula E Team",
+              "points": 23,
+              "car": "ERT X24"
+            }
+          ],
+          "manufacturers": [],
+          "driverSource": "https://www.fia.com/events/abb-fia-formula-e-world-championship/season-2023-2024/standings",
+          "teamSource": "https://www.fia.com/events/abb-fia-formula-e-world-championship/season-2023-2024/standings",
+          "rosterSource": "https://en.wikipedia.org/wiki/2023%E2%80%9324_Formula_E_World_Championship"
+        },
+        {
+          "label": "2022/23",
+          "generation": "GEN3",
+          "drivers": [
+            {
+              "position": 1,
+              "name": "Jake Dennis",
+              "points": 229,
+              "team": "Avalanche Andretti Formula E",
+              "car": "Porsche 99X Electric",
+              "number": 27,
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-dennis",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/HEpKHcTRx7qBGbduPyvt7/452123393c2397e68ad9c133e48a5d20/2305380906.jpg?f=left&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 2,
+              "name": "Nick Cassidy",
+              "points": 199,
+              "team": "Envision Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 37,
+              "profile": "https://www.fiaformulae.com/en/drivers/nick-cassidy",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3PSUwYP9CuCwlyqTDzc9KS/0fee5f4b0f2135668d33c78ac792b848/2305859524.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 3,
+              "name": "Mitch Evans",
+              "points": 197,
+              "team": "Jaguar TCS Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 9,
+              "profile": "https://www.fiaformulae.com/en/drivers/mitch-evans",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7jD2aZysD5BRBr1bQxlSme/352a8c4d8c2bdb5de13b9d8116a4900c/260825_Formula_E_Driver_Evans_BK2-5150__1_.webp?f=top_left&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 4,
+              "name": "Pascal Wehrlein",
+              "points": 149,
+              "team": "TAG Heuer Porsche Formula E Team",
+              "car": "Porsche 99X Electric",
+              "number": 94,
+              "profile": "https://www.fiaformulae.com/en/drivers/pascal-wehrlein",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5iiV75IAebZZtBKBjUlbvq/84cbf3e87d8637352ae319828be21711/Pascal_Wehrlein.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 5,
+              "name": "Jean-Éric Vergne",
+              "points": 107,
+              "team": "DS Penske",
+              "car": "DS E-Tense FE23",
+              "number": 25,
+              "profile": "https://www.fiaformulae.com/en/drivers/jean-eric-vergne",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3WimLNJSK08lCcuBxbWiAa/0f0660e4b67508e0c891de449e3dce1f/Jean-Eric_Vergne.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 6,
+              "name": "Sébastien Buemi",
+              "points": 105,
+              "team": "Envision Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 16
+            },
+            {
+              "position": 7,
+              "name": "Maximilian Günther",
+              "points": 101,
+              "team": "Maserati MSG Racing",
+              "car": "Maserati Tipo Folgore",
+              "number": 7,
+              "profile": "https://www.fiaformulae.com/en/drivers/maximilian-gunther",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/72w6bv3qoFGHY0i53tR8H8/649eec83d1b491ea8c6960fbad9b04f6/2305860008.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 8,
+              "name": "Sam Bird",
+              "points": 95,
+              "team": "Jaguar TCS Racing",
+              "car": "Jaguar I-Type 6",
+              "number": 10
+            },
+            {
+              "position": 9,
+              "name": "António Félix da Costa",
+              "points": 93,
+              "team": "TAG Heuer Porsche Formula E Team",
+              "car": "Porsche 99X Electric",
+              "number": 13,
+              "profile": "https://www.fiaformulae.com/en/drivers/antonio-felix-da-costa",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4okE0tsILUrPONoF3YCb75/aff6de8d2e8427bba113138149b46caa/2305337155.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 10,
+              "name": "Norman Nato",
+              "points": 63,
+              "team": "Nissan Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 17
+            },
+            {
+              "position": 11,
+              "name": "Stoffel Vandoorne",
+              "points": 56,
+              "team": "DS Penske",
+              "car": "DS E-Tense FE23",
+              "number": 1,
+              "profile": "https://www.fiaformulae.com/en/drivers/stoffel-vandoorne",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2g71ePMcBj05fOZWiQBHYn/7438d2d3b0576d1076b6dac04a41153c/Formula_E_Editorial_Vandoorne.png?f=face&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 12,
+              "name": "Jake Hughes",
+              "points": 48,
+              "team": "NEOM McLaren Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 5,
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-hughes",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7DOqsSIOrjOjwN0K43vGhI/4fdd41bd79c6ee237a7b8a8c0cdd88bd/2305889870.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 13,
+              "name": "René Rast",
+              "points": 40,
+              "team": "NEOM McLaren Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 58
+            },
+            {
+              "position": 14,
+              "name": "Edoardo Mortara",
+              "points": 39,
+              "team": "Maserati MSG Racing",
+              "car": "Maserati Tipo Folgore",
+              "number": 48,
+              "profile": "https://www.fiaformulae.com/en/drivers/edoardo-mortara",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1mApxaZYau6Au6m0MTnmi1/5fc22f199f0f7329c5f7ba6be48cc1bf/Edoardo_Mortara.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 15,
+              "name": "Lucas di Grassi",
+              "points": 32,
+              "team": "Mahindra Racing",
+              "car": "Mahindra M9Electro",
+              "number": 11
+            },
+            {
+              "position": 16,
+              "name": "Sacha Fenestraz",
+              "points": 32,
+              "team": "Nissan Formula E Team",
+              "car": "Nissan e-4ORCE 04",
+              "number": 23
+            },
+            {
+              "position": 17,
+              "name": "Dan Ticktum",
+              "points": 28,
+              "team": "NIO 333 Racing",
+              "car": "NIO 333 ER9",
+              "number": 33,
+              "profile": "https://www.fiaformulae.com/en/drivers/dan-ticktum",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1jnoRdqWggIJSH0Ey5L42e/44523b55eed008c43604f46c1a596a47/2305851585.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 18,
+              "name": "André Lotterer",
+              "points": 23,
+              "team": "Avalanche Andretti Formula E",
+              "car": "Porsche 99X Electric",
+              "number": 36
+            },
+            {
+              "position": 19,
+              "name": "Nico Müller",
+              "points": 15,
+              "team": "ABT CUPRA Formula E Team",
+              "car": "Mahindra M9Electro",
+              "number": 51,
+              "profile": "https://www.fiaformulae.com/en/drivers/nico-muller",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2HpjzstZpi9RVGciTszemV/2a07b70e9f174e6cb89e1bc011c49c8f/Nico_Muller.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 20,
+              "name": "Sérgio Sette Câmara",
+              "points": 14,
+              "team": "NIO 333 Racing",
+              "car": "NIO 333 ER9",
+              "number": 3
+            },
+            {
+              "position": 21,
+              "name": "Oliver Rowland",
+              "points": 9,
+              "team": "Mahindra Racing",
+              "car": "Mahindra M9Electro",
+              "number": 8,
+              "profile": "https://www.fiaformulae.com/en/drivers/oliver-rowland",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7vNP6o3faDX7h5GCaLIVP8/cc2aa6a4e807cd04a200dadaf590b4b0/2305867223.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 22,
+              "name": "Robin Frijns",
+              "points": 6,
+              "team": "ABT CUPRA Formula E Team",
+              "car": "Mahindra M9Electro",
+              "number": 4
+            },
+            {
+              "position": 23,
+              "name": "Roberto Merhi",
+              "points": 0,
+              "team": "Mahindra Racing",
+              "car": "Mahindra M9Electro",
+              "number": 8
+            },
+            {
+              "position": 24,
+              "name": "Kelvin van der Linde",
+              "points": 0,
+              "team": "ABT CUPRA Formula E Team",
+              "car": "Mahindra M9Electro",
+              "number": 4
+            },
+            {
+              "position": 25,
+              "name": "David Beckmann",
+              "points": 0,
+              "team": "Avalanche Andretti Formula E",
+              "car": "Porsche 99X Electric",
+              "number": 36
+            }
+          ],
+          "teams": [
+            {
+              "position": 1,
+              "name": "Envision Racing",
+              "points": 304,
+              "car": "Jaguar I-Type 6",
+              "manager": "Sylvain Filippi",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 2,
+              "name": "Jaguar TCS Racing",
+              "points": 292,
+              "car": "Jaguar I-Type 6",
+              "manager": "James Barclay",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 3,
+              "name": "Avalanche Andretti Formula E",
+              "points": 252,
+              "car": "Porsche 99X Electric",
+              "manager": "Roger Griffiths",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 4,
+              "name": "TAG Heuer Porsche Formula E Team",
+              "points": 242,
+              "car": "Porsche 99X Electric",
+              "manager": "Florian Modlinger",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 5,
+              "name": "DS PENSKE",
+              "points": 163,
+              "car": "DS E-Tense FE23",
+              "manager": "Jay Penske",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 6,
+              "name": "Maserati MSG Racing",
+              "points": 140,
+              "car": "Maserati Tipo Folgore",
+              "manager": "James Rossiter",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 7,
+              "name": "Nissan Formula E Team",
+              "points": 95,
+              "car": "Nissan e-4ORCE 04",
+              "manager": "Tommaso Volpe",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 8,
+              "name": "NEOM McLaren Formula E Team",
+              "points": 88,
+              "car": "Nissan e-4ORCE 04",
+              "manager": "Ian James",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 9,
+              "name": "NIO 333 Racing FE Team",
+              "points": 42,
+              "manager": "Alex Hui",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 10,
+              "name": "MAHINDRA RACING",
+              "points": 41,
+              "car": "Mahindra M9Electro",
+              "manager": "Frédéric Bertrand",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            },
+            {
+              "position": 11,
+              "name": "ABT CUPRA FORMULA E TEAM",
+              "points": 21,
+              "car": "Mahindra M9Electro",
+              "manager": "Thomas Biermaier",
+              "managerRole": "Team Principal (début de saison)",
+              "managerSource": "https://www.blackbookmotorsport.com/features/formula-e-2023-season-commercial-guide-teams-sponsors-tv-rights-deals/"
+            }
+          ],
+          "manufacturers": [],
+          "driverSource": "https://www.fia.com/events/abb-fia-formula-e-world-championship/season-2022-2023/standings",
+          "teamSource": "https://www.fia.com/events/abb-fia-formula-e-world-championship/season-2022-2023/standings",
+          "rosterSource": "https://en.wikipedia.org/wiki/2022%E2%80%9323_Formula_E_World_Championship"
+        },
+        {
+          "label": "2021/22",
+          "generation": "GEN2",
+          "drivers": [
+            {
+              "position": 1,
+              "name": "Stoffel Vandoorne",
+              "points": 213,
+              "team": "Mercedes-EQ Formula E Team",
+              "number": 5,
+              "profile": "https://www.fiaformulae.com/en/drivers/stoffel-vandoorne",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2g71ePMcBj05fOZWiQBHYn/7438d2d3b0576d1076b6dac04a41153c/Formula_E_Editorial_Vandoorne.png?f=face&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 2,
+              "name": "Mitch Evans",
+              "points": 180,
+              "team": "Jaguar TCS Racing",
+              "number": 9,
+              "profile": "https://www.fiaformulae.com/en/drivers/mitch-evans",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7jD2aZysD5BRBr1bQxlSme/352a8c4d8c2bdb5de13b9d8116a4900c/260825_Formula_E_Driver_Evans_BK2-5150__1_.webp?f=top_left&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 3,
+              "name": "Edoardo Mortara",
+              "points": 169,
+              "team": "ROKiT Venturi Racing",
+              "number": 48,
+              "profile": "https://www.fiaformulae.com/en/drivers/edoardo-mortara",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1mApxaZYau6Au6m0MTnmi1/5fc22f199f0f7329c5f7ba6be48cc1bf/Edoardo_Mortara.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 4,
+              "name": "Jean-Éric Vergne",
+              "points": 144,
+              "team": "DS TECHEETAH",
+              "number": 25,
+              "profile": "https://www.fiaformulae.com/en/drivers/jean-eric-vergne",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3WimLNJSK08lCcuBxbWiAa/0f0660e4b67508e0c891de449e3dce1f/Jean-Eric_Vergne.jpg?f=left&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 5,
+              "name": "Lucas di Grassi",
+              "points": 126,
+              "team": "ROKiT Venturi Racing",
+              "number": 11
+            },
+            {
+              "position": 6,
+              "name": "Jake Dennis",
+              "points": 126,
+              "team": "Avalanche Andretti Formula E",
+              "number": 27,
+              "profile": "https://www.fiaformulae.com/en/drivers/jake-dennis",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/HEpKHcTRx7qBGbduPyvt7/452123393c2397e68ad9c133e48a5d20/2305380906.jpg?f=left&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 7,
+              "name": "Robin Frijns",
+              "points": 126,
+              "team": "Envision Racing",
+              "number": 4
+            },
+            {
+              "position": 8,
+              "name": "Antonio Félix da Costa",
+              "points": 122,
+              "team": "DS TECHEETAH",
+              "number": 13,
+              "profile": "https://www.fiaformulae.com/en/drivers/antonio-felix-da-costa",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/4okE0tsILUrPONoF3YCb75/aff6de8d2e8427bba113138149b46caa/2305337155.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 9,
+              "name": "Nyck de Vries",
+              "points": 106,
+              "team": "Mercedes-EQ Formula E Team",
+              "number": 17,
+              "profile": "https://www.fiaformulae.com/en/drivers/nyck-de-vries",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/2cloQhgrJxoGXOSGVQsZ3t/3caf116b0635b3d3588d493754ff1072/Nyck_De_Vries.jpg?f=center&fit=fill&fm=webp&h=1040&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 10,
+              "name": "Pascal Wehrlein",
+              "points": 71,
+              "team": "TAG Heuer Porsche Formula E Team",
+              "number": 94,
+              "profile": "https://www.fiaformulae.com/en/drivers/pascal-wehrlein",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/5iiV75IAebZZtBKBjUlbvq/84cbf3e87d8637352ae319828be21711/Pascal_Wehrlein.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 11,
+              "name": "Nick Cassidy",
+              "points": 68,
+              "team": "Envision Racing",
+              "number": 37,
+              "profile": "https://www.fiaformulae.com/en/drivers/nick-cassidy",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/3PSUwYP9CuCwlyqTDzc9KS/0fee5f4b0f2135668d33c78ac792b848/2305859524.jpg?f=center&fit=fill&fm=webp&h=787&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 12,
+              "name": "André Lotterer",
+              "points": 63,
+              "team": "TAG Heuer Porsche Formula E Team",
+              "number": 36
+            },
+            {
+              "position": 13,
+              "name": "Sam Bird",
+              "points": 51,
+              "team": "Jaguar TCS Racing",
+              "number": 10
+            },
+            {
+              "position": 14,
+              "name": "Oliver Rowland",
+              "points": 32,
+              "team": "Mahindra Racing",
+              "number": 30,
+              "profile": "https://www.fiaformulae.com/en/drivers/oliver-rowland",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/7vNP6o3faDX7h5GCaLIVP8/cc2aa6a4e807cd04a200dadaf590b4b0/2305867223.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 15,
+              "name": "Sébastien Buemi",
+              "points": 30,
+              "team": "Nissan e.dams",
+              "number": 23
+            },
+            {
+              "position": 16,
+              "name": "Oliver Askew",
+              "points": 24,
+              "team": "Avalanche Andretti Formula E",
+              "number": 28
+            },
+            {
+              "position": 17,
+              "name": "Alexander Sims",
+              "points": 14,
+              "team": "Mahindra Racing",
+              "number": 29
+            },
+            {
+              "position": 18,
+              "name": "Oliver Turvey",
+              "points": 6,
+              "team": "NIO 333 Formula E Team",
+              "number": 3
+            },
+            {
+              "position": 19,
+              "name": "Maximilian Günther",
+              "points": 6,
+              "team": "Nissan e.dams",
+              "number": 22,
+              "profile": "https://www.fiaformulae.com/en/drivers/maximilian-gunther",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/72w6bv3qoFGHY0i53tR8H8/649eec83d1b491ea8c6960fbad9b04f6/2305860008.jpg?f=center&fit=fill&fm=webp&h=788&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 20,
+              "name": "Sérgio Sette Câmara",
+              "points": 2,
+              "team": "DRAGON / PENSKE AUTOSPORT",
+              "number": 7
+            },
+            {
+              "position": 21,
+              "name": "Dan Ticktum",
+              "points": 1,
+              "team": "NIO 333 Formula E Team",
+              "number": 33,
+              "profile": "https://www.fiaformulae.com/en/drivers/dan-ticktum",
+              "photo": "https://contentfulproxy.stadion.io/eag9z2l5md8w/1jnoRdqWggIJSH0Ey5L42e/44523b55eed008c43604f46c1a596a47/2305851585.jpg?f=center&fit=fill&fm=webp&h=933&q=75&w=1400",
+              "photoLabel": "Photo officielle de profil"
+            },
+            {
+              "position": 22,
+              "name": "Norman Nato",
+              "points": 0
+            },
+            {
+              "position": 23,
+              "name": "Antonio Giovinazzi",
+              "points": 0,
+              "team": "DRAGON / PENSKE AUTOSPORT",
+              "number": 99
+            },
+            {
+              "position": 24,
+              "name": "Sacha Fenestraz",
+              "points": 0
+            }
+          ],
+          "teams": [
+            {
+              "position": 1,
+              "name": "Mercedes-EQ Formula E Team",
+              "points": 319,
+              "manager": "Ian James",
+              "managerRole": "Team Principal",
+              "managerSource": "https://www.fiaformulae.com/en/news/teams/ian-james-joins-jaguar-tcs-racing-as-team-principal"
+            },
+            {
+              "position": 2,
+              "name": "ROKiT Venturi Racing",
+              "points": 295
+            },
+            {
+              "position": 3,
+              "name": "DS TECHEETAH",
+              "points": 266
+            },
+            {
+              "position": 4,
+              "name": "Jaguar TCS Racing",
+              "points": 231,
+              "manager": "James Barclay",
+              "managerRole": "Team Principal",
+              "managerSource": "https://www.the-race.com/formula-e/masterstroke-or-misstep-the-formula-e-driver-turned-team-boss/"
+            },
+            {
+              "position": 5,
+              "name": "Envision Racing",
+              "points": 194
+            },
+            {
+              "position": 6,
+              "name": "Avalanche Andretti Formula E",
+              "points": 150,
+              "manager": "Roger Griffiths",
+              "managerSource": "https://www.drivingelectric.com/formula-e",
+              "managerRole": "Team Principal"
+            },
+            {
+              "position": 7,
+              "name": "TAG Heuer Porsche Formula E Team",
+              "points": 134,
+              "manager": "Florian Modlinger",
+              "managerSource": "https://newsroom.porsche.com/pdf/f292bcdc-90ab-4a96-b34a-9dfcaf43ac8f?print=",
+              "managerRole": "Directeur Motorsport Formule E (depuis 2022)"
+            },
+            {
+              "position": 8,
+              "name": "MAHINDRA RACING",
+              "points": 46
+            },
+            {
+              "position": 9,
+              "name": "Nissan e.dams",
+              "points": 36
+            },
+            {
+              "position": 10,
+              "name": "NIO 333 Formula E Team",
+              "points": 7
+            },
+            {
+              "position": 11,
+              "name": "DRAGON / PENSKE AUTOSPORT",
+              "points": 2
+            }
+          ],
+          "manufacturers": [],
+          "driverSource": "https://www.fia.com/events/abb-fia-formula-e-world-championship/season-2021-2022/standings",
+          "teamSource": "https://www.fia.com/events/abb-fia-formula-e-world-championship/season-2021-2022/standings",
+          "rosterSource": "https://www.fiaformulae.com/en/news/races/season-8-grid-all-the-teams-and-drivers-competing-in-202122"
+        }
+      ]
     }
   }
 }
