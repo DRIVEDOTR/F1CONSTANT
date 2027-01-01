@@ -187,3 +187,17 @@ body.ar-immersed{overflow:hidden}.ar-game.ar-fullscreen{position:fixed;inset:0;z
  .ar-game.ar-fullscreen .ar-racebar{padding:4px 12px}
  .ar-game.ar-fullscreen .ar-banner-record{display:none}
 }
+/* V65 */
+.ar-game .ar-practice{display:flex;justify-content:space-between;align-items:center;gap:8px;width:100%;margin-top:10px;border:1px solid #6ad8f780;background:#153647;border-radius:9px;color:#ceeffe;padding:12px 14px;font:800 14px/1.25 system-ui;text-align:left}
+.ar-game .ar-practice:hover,.ar-game .ar-practice:focus-visible{background:#21516a;border-color:#98e6ff}
+.ar-game .ar-practice span{color:#95d8f6;font:700 11px system-ui;white-space:nowrap}
+.ar-game .ar-practice-info{font:500 12px/1.5 system-ui;color:#b9c9d7;margin:8px 0 0}
+.ar-game .ar-stage .ar-track-actions #arPit{font-variant-numeric:tabular-nums}
+.ar-game[data-guided=true] #arPit[disabled]{color:#a7e8ff!important;background:#14364b!important;border-color:#6ad2ff;opacity:1}
+.ar-game[data-guided=true] #arBoostToggle{opacity:.42;pointer-events:none}
+.ar-game[data-trial=true] #arTiming,.ar-game[data-trial=true] #arBannerRecord,.ar-game[data-trial=true] #arSaveRace,.ar-game[data-trial=true] #arChampOpen,.ar-game[data-trial=true] .ar-stage .ar-hud>div:nth-child(-n+2){display:none!important}
+.ar-game[data-trial=true] .ar-stage .ar-hud>div.ar-hud-speed{grid-column:1;grid-row:1}
+.ar-game[data-trial=true] .ar-stage .ar-hud>div.ar-hud-clock{grid-column:1;grid-row:2}
+.ar-game[data-trial=true] .ar-overlay-card{padding:16px}
+.ar-game[data-guided=true] .ar-stage .ar-track-actions select:disabled{opacity:.82}
+.ar-game[data-pit=true] .ar-stage{border-color:#415668}
