@@ -28,7 +28,9 @@
 @media(max-width:650px){#nextGP{flex-wrap:wrap}#nextGP .gp-info{flex-basis:100%}#nextGP .gp-count{display:flex;align-items:center;gap:12px;text-align:left;padding:10px 14px}#nextGP .gp-count strong{font-size:28px}#nextGP .gp-count span{margin:0}}
 @media(max-width:420px){#nextGP .gp-following{grid-template-columns:1fr;gap:8px}}
 </style>
-<link rel="stylesheet" href="assets/game.css?v=66"><link rel="stylesheet" href="assets/lab-scenes.css?v=36">
+<link rel="stylesheet" href="assets/game.css?v=66">
+<link rel="stylesheet" href="assets/garage.css?v=68">
+<link rel="stylesheet" href="assets/lab-scenes.css?v=36">
 <link rel="stylesheet" href="assets/music.css?v=37.1">
 <link rel="stylesheet" href="assets/season-2027.css?v=64">
 <link rel="stylesheet" href="assets/atelier.css?v=67.0">
@@ -929,14 +931,99 @@
     <section class="view" id="view-archives"><div class="s27 legacy-bar"><span>Archives F1 · 2026 et saisons précédentes</span><button type="button" data-jump="season-results">Retour à la saison 2027</button></div><p class="eyebrow">LA MÉMOIRE DU CHAMPIONNAT</p><h2 class="archive-season-title">Saison <span id="archiveSelectedYear">2026</span></h2><p id="archiveStatus" class="archive-status"></p><div class="archives-toolbar"><button id="archivePreviousYear" aria-label="Saison précédente">←</button><label>Choisir une saison<select id="archiveYear"></select></label><button id="archiveNextYear" aria-label="Saison suivante">→</button><div class="archive-tabs" role="tablist"><button role="tab" data-archive-tab="standings">Classements</button><button role="tab" data-archive-tab="races">Grands Prix &amp; podiums</button></div></div><div id="archiveStandingsPanel"><div id="archiveChampions" class="archive-champions"></div><div class="archive-standings-grid"><section class="archive-panel"><div class="archive-panel-head"><h3>Pilotes</h3><span id="archiveDriversCount"></span></div><div class="archive-table-scroll"><table class="archive-table"><thead><tr><th>Position</th><th>Pilote / écurie</th><th>Points</th></tr></thead><tbody id="archiveDriverRows"></tbody></table></div></section><section class="archive-panel"><div class="archive-panel-head"><h3>Constructeurs</h3><span id="archiveTeamsCount"></span></div><p class="archive-empty" id="archiveNoConstructors">Le championnat des constructeurs débute en 1958.</p><div class="archive-table-scroll" id="archiveConstructorTable"><table class="archive-table"><thead><tr><th>Position</th><th>Écurie / moteur</th><th>Points</th></tr></thead><tbody id="archiveConstructorRows"></tbody></table></div></section></div><p class="archive-source">Points retenus au championnat selon le règlement de chaque année. NC : non classé ; DSQ / EX : exclusion. Les associations constructeur–moteur restent distinctes lorsqu’elles étaient classées séparément.</p></div><div id="archiveRacesPanel" hidden><div class="archive-race-toolbar"><input id="archiveRaceSearch" type="search" aria-label="Rechercher un Grand Prix" placeholder="Rechercher un Grand Prix, une ville…"><span id="archiveRaceCount"></span></div><div id="archiveRaceList" class="archive-race-list"></div></div><p class="archive-source">Archives consultables hors connexion. <a data-f1-source href="https://github.com/f1db/f1db/releases" target="_blank" rel="noopener">Source : F1DB</a>. La saison 2026 évolue après publication des résultats. <span data-f1-update="full"></span></p></section>
 <section class="view" id="view-game">
 <div class="ar-game" id="arcadeGame">
-  <header class="ar-header"><div><span class="ar-eyebrow">CAMÉRA EMBARQUÉE · ESPRIT GRAND PRIX</span><h2>WORLD RACING <em>CONSTANT</em></h2><p>Une F1 à piloter. 22 concurrents. Le circuit défile autour de vous.</p></div><span class="ar-edition">START<br><b>YOUR ENGINES</b></span></header>
-  <div class="ar-garage" id="arGarage">
-    <div class="ar-setup"><label for="arCircuit">01 / VOTRE CIRCUIT</label><select id="arCircuit"></select><div class="ar-mode-label">02 / VOTRE DÉFI</div><div class="ar-modes" role="group" aria-label="Difficulté"><button type="button" data-ar-level="discovery" aria-pressed="true"><strong>Club</strong><small>Freinage assisté · direction douce</small></button><button type="button" data-ar-level="challenge" aria-pressed="false"><strong>Sport</strong><small>Pilotage précis · aides réduites</small></button></div><p class="ar-mode-help" id="arModeHelp">Braquez par petites pressions et suivez les flèches. Le freinage assisté et une aide en bord de piste facilitent les premiers tours.</p><p id="arTyreAdvice" class="ar-tyre-advice" role="status"></p><label class="ar-session">Format<select id="arSession"><option value="qualifying">Qualifications → Grand Prix</option><option value="race">Course directe</option><option value="championship">Championnat du monde</option></select></label><div class="ar-settings-row"><label>Longueur<select id="arLaps"><option value="2">2 tours · Sprint</option><option value="3" selected>3 tours · Course</option><option value="5">5 tours · Grand Prix</option></select></label><label>Météo du jeu<select id="arWeather"><option value="variable">Variable · sec le plus souvent</option><option value="dry">Sec stable · entraînement</option><option value="rain">Pluie · défi humide</option></select></label><label>Température de piste<select id="arTemperature"><option value="auto">Variable · selon la météo</option><option value="cool">Fraîche · 24 °C</option><option value="mild">Tempérée · 34 °C</option><option value="hot">Chaude · 46 °C</option><option value="veryhot">Très chaude · 54 °C</option></select></label><label>Pneus au départ<select id="arTyre"><option value="soft">Tendres · adhérence</option><option value="medium" selected>Médiums · équilibre</option><option value="hard">Durs · endurance</option><option value="intermediate">Intermédiaires · piste humide</option><option value="wet">Pluie · piste détrempée</option></select></label></div><p id="arStopRule" class="ar-tyre-advice">Grand Prix de 3 tours ou plus : au moins un changement de pneus obligatoire pour être classé.</p><div id="arGarageCompare" class="ar-tyre-compare"></div><details class="ar-tyre-guide"><summary>Tableau pneus · météo et température</summary><label>Conditions du tableau<select id="arTyreGuideCondition"><option value="cool">Sec · frais · 24 °C</option><option value="mild" selected>Sec · tempéré · 34 °C</option><option value="hot">Sec · chaud · 46 °C</option><option value="veryhot">Sec · très chaud · 54 °C</option><option value="drizzle">Bruine · 24 °C</option><option value="humid">Humide · 26 °C</option><option value="rain">Pluie · 20 °C</option><option value="deluge">Déluge · 20 °C</option></select></label><div id="arTyreGuideTable"></div><p>Réglages du jeu, pneus neufs et sans boost. L’usure indiquée est la perte estimée de vie par tour. La température est celle de la piste.</p></details></div>
-    <div class="ar-car-card"><span class="ar-eyebrow">03 / VOTRE MONOPLACE</span><img id="arTeamPhoto" class="ar-team-photo" alt=""><canvas id="arCarPreview" aria-label="Votre monoplace vue du dessus"></canvas><div class="ar-team-select"><label>Écurie<select id="arTeam"></select></label><label>Votre pilote<select id="arDriver"></select></label></div><div id="arTeamLivery" class="ar-livery"></div><button class="ar-start" id="arStart">SUR LA GRILLE <span>→</span></button><button type="button" class="ar-practice" id="arPractice">Essayer les stands <span>3D · ralenti</span></button><p class="ar-practice-info">Choisissez vos pneus. En 3D, observez le changement au ralenti pendant cet essai. En course, le temps reste normal.</p><button type="button" class="ar-practice" id="arCornerPractice">Travailler un virage <span>Départ lancé</span></button><p class="ar-practice-info">Refaites le même passage et comparez vos vitesses à l’entrée, au point de corde et en sortie.</p><p id="arRecord" class="ar-record">22 F1. Le meilleur temps décide de la grille.</p></div>
-  </div>
-  <details class="ar-opponents"><summary>Le plateau complet · 22 pilotes</summary><div class="ar-opponent-head"><p>Les pilotes et les écuries sont repris de la rubrique Écuries.</p><button id="arRandom">↻ Tirage aléatoire</button></div><div id="arOpponentGrid" class="ar-opponent-grid"></div></details>
-  <section class="ar-champ" id="arChampSetup" hidden><h3>Votre championnat du monde</h3><p>Calendrier dans l’ordre du site · points : 25, 18, 15, 12, 10, 8, 6, 4, 2, 1.</p><div><button id="arChampAll">Tous les circuits</button> <button id="arChampNone">Décocher</button></div><div id="arChampTracks"></div><label><input type="checkbox" id="arChampQual" checked> Qualifications en solo avant chaque Grand Prix</label></section>
-  <section class="ar-memory" aria-label="Vos records et sauvegardes"><h3>Sauvegarde · Mac et iPhone</h3><p id="arSaveStatus" role="status" aria-live="polite"></p><p>Vos records et votre championnat sont enregistrés sur cet appareil, dans ce navigateur. Sauvegarde automatique du championnat toutes les 10 secondes et à la mise en pause de la page. Exportez vos records et votre championnat, ou touchez « Partager · AirDrop » sur l’iPhone puis choisissez AirDrop ou « Enregistrer dans Fichiers ». Sur l’autre appareil, importez le fichier reçu. Le championnat importé remplace celui de cet appareil ; vos meilleurs records sont conservés.</p><div class="ar-memory-actions"><button id="arExportSave">Exporter la sauvegarde</button><button id="arShareSave" type="button">Partager · AirDrop</button><label class="ar-import">Importer une sauvegarde<input id="arImportFile" type="file" accept="application/json,.json"></label></div><details id="arRecords"><summary>Mes records du tour · Club et Sport</summary><p id="arRecordsEmpty">Terminez un premier tour chronométré pour inscrire votre record.</p><ol id="arLapRecords"></ol></details></section><dialog id="arChampDialog" class="ar-champ-dialog" aria-labelledby="arChampDialogTitle"><header><h3 id="arChampDialogTitle">Championnat · classement</h3><button id="arChampClose" type="button" aria-label="Fermer le classement du championnat">Fermer ✕</button></header><p class="ar-champ-pause-note">La course reste en pause pendant la consultation du classement.</p><div class="ar-champ-panel"><p id="arChampStatus"></p><button id="arChampResume" hidden>Reprendre le championnat</button> <button id="arChampSave" disabled>Enregistrer maintenant</button> <button id="arChampReset">Nouveau championnat · effacer les résultats</button><ol id="arChampStandings"></ol></div></dialog>
+
+  <section id="arGarage" class="rg" aria-label="Préparation de la course">
+    <header class="rg-head">
+      <div class="rg-brand"><i></i>WORLD RACING <em>CONSTANT</em></div>
+      <div class="rg-tools">
+        <button data-panel="Practice">Essais libres</button>
+        <button data-panel="Options">Options</button>
+        <button data-panel="Saves">Sauvegardes</button>
+      </div>
+    </header>
+    <div class="rg-resume" id="rgResume" hidden><button id="rgContinue" hidden></button><button id="rgChamp" hidden></button></div>
+    <nav id="rgSteps" aria-label="Étapes de préparation"></nav>
+    <div class="rg-page">
+      <div class="rg-title"><small id="rgCount"></small><h2 tabindex="-1" id="rgTitle"></h2></div>
+      <section class="rg-step" aria-labelledby="rgTitle" hidden>
+        <div class="rg-show" id="rgShow">
+          <div class="rg-watermark" aria-hidden="true"></div>
+          <div class="rg-car"><canvas id="arCarPreview" aria-label="Monoplace du jeu vue du dessus"></canvas><img id="arTeamPhoto" alt="" hidden></div>
+          <button data-shift="-1" aria-label="Écurie précédente">‹</button>
+          <button data-shift="1" aria-label="Écurie suivante">›</button>
+        </div>
+        <div class="rg-select"><span id="rgTeamName" aria-hidden="true"></span><select aria-label="Toutes les écuries" id="arTeam"></select></div>
+        <p id="rgTeamInfo" class="rg-note"></p>
+      </section>
+      <section class="rg-step" aria-labelledby="rgTitle" hidden>
+        <div class="rg-drivers" id="rgDrivers"></div><p id="rgTeam" class="rg-note"></p>
+      </section>
+      <section class="rg-step" aria-labelledby="rgTitle" hidden>
+        <div class="rg-tabs" role="group" aria-label="Épreuve"><button data-event="single">Grand Prix</button><button data-event="season">Championnat</button></div>
+        <div id="rgSingle">
+          <div class="rg-show rg-map">
+            <svg id="rgTrack" role="img"></svg>
+            <button data-shift="-1" aria-label="Circuit précédent">‹</button><button data-shift="1" aria-label="Circuit suivant">›</button>
+          </div>
+          <div class="rg-select"><span id="rgCity" aria-hidden="true"></span><select aria-label="Tous les circuits" id="arCircuit"></select></div>
+          <p id="rgLocation" class="rg-note"></p>
+        </div>
+        <div id="arChampSetup" hidden>
+          <div class="rg-calendar"><strong id="rgRounds" role="status"></strong><button id="arChampAll">Tout cocher</button><button id="arChampNone">Tout décocher</button></div>
+          <div id="arChampTracks"></div>
+        </div>
+      </section>
+      <section class="rg-step rg-format" aria-labelledby="rgTitle" hidden>
+        <div class="rg-row"><strong>Qualifications</strong><div id="rgQual" role="group" aria-label="Tours de qualifications"></div></div>
+        <div class="rg-row"><strong>Course</strong><div id="rgLaps" role="group" aria-label="Tours de course"></div></div>
+        <p id="arStopRule" class="rg-note"></p>
+        <div class="ar-modes" role="group" aria-label="Difficulté"><button type="button" data-ar-level="discovery" aria-pressed="true"><strong>Club</strong><small>Freinage assisté · direction douce</small></button><button type="button" data-ar-level="challenge" aria-pressed="false"><strong>Sport</strong><small>Pilotage précis · aides réduites</small></button></div>
+      </section>
+      <section class="rg-step" aria-labelledby="rgTitle" hidden>
+        <div class="rg-weather" id="rgWeather" role="group" aria-label="Météo"></div>
+        <label class="rg-temp">Température de piste<select id="arTemperature"><option value="auto">Variable · selon la météo</option><option value="cool">Fraîche · 24 °C</option><option value="mild">Tempérée · 34 °C</option><option value="hot">Chaude · 46 °C</option><option value="veryhot">Très chaude · 54 °C</option></select></label>
+      </section>
+      <section class="rg-step" aria-labelledby="rgTitle" hidden>
+        <p class="rg-forecast" id="rgForecast"></p>
+        <div class="rg-tyres" id="rgTyres" role="group" aria-label="Pneus de départ"></div>
+        <p class="rg-note" role="status" id="arTyreAdvice"></p>
+        <button class="rg-link" data-panel="Compare">Comparer les performances</button>
+        <div class="rg-summary" id="rgSummary" aria-label="Récapitulatif"></div>
+      </section>
+    </div>
+    <footer class="rg-foot">
+      <button id="rgBack">← Retour</button>
+      <span id="rgPosition"></span>
+      <button id="rgNext" class="rg-go"></button>
+      <button id="arStart" class="rg-go" hidden></button>
+    </footer>
+    <div hidden>
+      <select id="arDriver"></select><select id="arSession"><option value="qualifying">Qualifications → Grand Prix</option><option value="race">Course directe</option><option value="championship">Championnat du monde</option></select><select id="arLaps"><option value="2">2 tours · Sprint</option><option value="3" selected>3 tours · Course</option><option value="5">5 tours · Grand Prix</option></select><select id="arWeather"><option value="variable">Variable · sec le plus souvent</option><option value="dry">Sec stable · entraînement</option><option value="rain">Pluie · défi humide</option></select><select id="arTyre"><option value="soft">Tendres · adhérence</option><option value="medium" selected>Médiums · équilibre</option><option value="hard">Durs · endurance</option><option value="intermediate">Intermédiaires · piste humide</option><option value="wet">Pluie · piste détrempée</option></select>
+      <input type="checkbox" id="arChampQual" checked><input type="number" id="rgQualLaps" min="1" max="3" value="2">
+    </div>
+  </section>
+  <dialog class="rg-dialog" id="rgDialog" aria-labelledby="rgDialogTitle">
+    <header><h3 id="rgDialogTitle"></h3><button id="rgClose" aria-label="Fermer">✕</button></header>
+    <div id="rgPractice" hidden>
+      <label class="rg-temp">Circuit<select id="rgPracticeTrack"></select></label>
+      <p id="rgTrialInfo"></p>
+      <button type="button" class="ar-practice" id="arPractice">Essayer les stands <span>3D · ralenti</span></button><p class="ar-practice-info">Choisissez vos pneus. En 3D, observez le changement au ralenti pendant cet essai. En course, le temps reste normal.</p><button type="button" class="ar-practice" id="arCornerPractice">Travailler un virage <span>Départ lancé</span></button><p class="ar-practice-info">Refaites le même passage et comparez vos vitesses à l’entrée, au point de corde et en sortie.</p>
+    </div>
+    <div id="rgOptions" hidden>
+      <details open><summary>Aides au pilotage et caméra</summary><p id="arModeHelp"></p><div id="rgDriving"></div></details>
+      <div id="rgSound"></div>
+      <details class="ar-opponents"><summary>Le plateau complet · 22 pilotes</summary><div class="ar-opponent-head"><p>Les pilotes et les écuries sont repris de la rubrique Écuries.</p><button id="arRandom">↻ Tirage aléatoire</button></div><div id="arOpponentGrid" class="ar-opponent-grid"></div></details>
+    </div>
+    <div id="rgSaves" hidden>
+      <button id="rgStandings">Classement du championnat →</button>
+      <p id="arRecord" hidden></p>
+      <section class="ar-memory" aria-label="Vos records et sauvegardes"><h3>Sauvegarde · Mac et iPhone</h3><p id="arSaveStatus" role="status" aria-live="polite"></p><p>Vos records et votre championnat sont enregistrés sur cet appareil, dans ce navigateur. Sauvegarde automatique du championnat toutes les 10 secondes et à la mise en pause de la page. Exportez vos records et votre championnat, ou touchez « Partager · AirDrop » sur l’iPhone puis choisissez AirDrop ou « Enregistrer dans Fichiers ». Sur l’autre appareil, importez le fichier reçu. Le championnat importé remplace celui de cet appareil ; vos meilleurs records sont conservés.</p><div class="ar-memory-actions"><button id="arExportSave">Exporter la sauvegarde</button><button id="arShareSave" type="button">Partager · AirDrop</button><label class="ar-import">Importer une sauvegarde<input id="arImportFile" type="file" accept="application/json,.json"></label></div><details id="arRecords"><summary>Mes records du tour · Club et Sport</summary><p id="arRecordsEmpty">Terminez un premier tour chronométré pour inscrire votre record.</p><ol id="arLapRecords"></ol></details></section>
+    </div>
+    <div id="rgCompare" hidden><div id="arGarageCompare" class="ar-tyre-compare"></div>
+      <details class="ar-tyre-guide"><summary>Tableau pneus · météo et température</summary><label>Conditions du tableau<select id="arTyreGuideCondition"><option value="cool">Sec · frais · 24 °C</option><option value="mild" selected>Sec · tempéré · 34 °C</option><option value="hot">Sec · chaud · 46 °C</option><option value="veryhot">Sec · très chaud · 54 °C</option><option value="drizzle">Bruine · 24 °C</option><option value="humid">Humide · 26 °C</option><option value="rain">Pluie · 20 °C</option><option value="deluge">Déluge · 20 °C</option></select></label><div id="arTyreGuideTable"></div><p>Réglages du jeu, pneus neufs et sans boost. L’usure indiquée est la perte estimée de vie par tour. La température est celle de la piste.</p></details>
+    </div>
+  </dialog>
+  <dialog id="arChampDialog" class="ar-champ-dialog" aria-labelledby="arChampDialogTitle"><header><h3 id="arChampDialogTitle">Championnat · classement</h3><button id="arChampClose" type="button" aria-label="Fermer le classement du championnat">Fermer ✕</button></header><p class="ar-champ-pause-note">La course reste en pause pendant la consultation du classement.</p><div class="ar-champ-panel"><p id="arChampStatus"></p><button id="arChampResume" hidden>Reprendre le championnat</button> <button id="arChampSave" disabled>Enregistrer maintenant</button> <button id="arChampReset">Nouveau championnat · effacer les résultats</button><ol id="arChampStandings"></ol></div></dialog>
   <div class="ar-guide" id="arGuide"><span><b>DIRECTION</b>← → · anticipez les virages</span><span><b>PÉDALES</b>↑ accélérer · ↓ frein / recul</span><span><b>GRAND PRIX</b>Qualifs, gommes et arrêts</span></div>
   <div class="ar-racebar"><div class="ar-race-info"><span class="ar-eyebrow" id="arLevelName">DÉCOUVERTE</span><strong id="arRaceName"></strong><div id="arBannerRecord" class="ar-banner-record" role="status" aria-live="polite"><span id="arBannerRecordLabel">record:</span> <b id="arBannerRecordTime">—</b></div><small id="arRaceSaveStatus" hidden></small></div><div class="ar-race-actions"><button id="arPause" aria-label="Mettre la course en pause" disabled>Ⅱ Pause</button><button id="arFullscreen" aria-pressed="false">Agrandir</button><button id="arSaveRace" disabled>Enregistrer</button><button id="arGarageButton">Garage</button><button id="arChampOpen" type="button" aria-haspopup="dialog" aria-controls="arChampDialog">Championnat · classement</button></div></div>
   <div class="ar-stage" id="arStage">  <div class="ar-hud ar-hud-left"><div><span>POSITION</span><strong id="arPosition">22 <small>/ 22</small></strong></div><div><span>TOUR</span><strong id="arLap">1 <small>/ 3</small></strong></div><div class="ar-hud-speed"><span>VITESSE</span><strong id="arSpeed">0 <small>km/h</small></strong></div><div><span>PNEUS</span><strong id="arWear">100 <small>%</small></strong><i id="arTyreBar"></i></div><div><span>BOOST</span><strong id="arBoost">100 <small>%</small></strong><i id="arBoostBar"></i></div><div id="arWeatherRiskTile" class="ar-weather-tile"><span>RISQUE PLUIE</span><strong id="arRainRisk">0 <small>%</small></strong><small id="arWeatherPhase">Sec</small><small id="arTrackTemp">Piste · — °C</small></div><div class="ar-hud-clock"><span>CHRONO</span><strong id="arClock">0:00.0</strong></div></div>
@@ -971,11 +1058,12 @@
   <script src="assets/site.js?v=58"></script>
 <script src="assets/data-updates.js?v=58"></script>
 <script src="assets/f1-paint.js?v=36"></script><script src="assets/lab-scenes.js?v=61.1"></script><script src="assets/racing-audio.js?v=36"></script><script src="assets/studio-motion.js?v=67.0"></script><script src="assets/mecanique.js?v=67.0"></script><script src="assets/atelier.js?v=67.0"></script><script src="assets/loupe.js?v=67.0"></script><script src="assets/news.js?v=29"></script>
-<script src="assets/arcade-core.js?v=66.1"></script>
+<script src="assets/arcade-core.js?v=68"></script>
 <script src="assets/pit-3d.js?v=66"></script>
 <script src="assets/arcade-render.js?v=66"></script>
 <script src="assets/arcade-audio.js?v=60"></script>
 <script src="assets/game-podium.js?v=41"></script>
-<script src="assets/game.js?v=66.1"></script>
+<script src="assets/garage.js?v=68"></script>
+<script src="assets/game.js?v=68"></script>
 <script src="assets/music.js?v=37.1"></script><script src="assets/season-2027.js?v=64"></script></body>
 </html>

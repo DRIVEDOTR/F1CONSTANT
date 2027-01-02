@@ -372,7 +372,7 @@ class Race {
  constructor(track, options={}) {
   this.track=track;
   this.options={level:'discovery',laps:3,color:'#ec3448',tyre:'medium',session:'race',...options};
-  if(this.options.session==='qualifying')this.options.laps=2;
+  if(this.options.session==='qualifying')this.options.laps=[1,2,3].includes(options.qualifyingLaps)?options.qualifyingLaps:2;
   this.requiredStops=this.options.session==='qualifying'||this.options.laps<3?0:1;
   this.random=random(seedOf(track.id)+(Number.isInteger(options.seed)?options.seed:freshSeed()));
   this.pitRandom=random(Number.isInteger(options.pitSeed)?options.pitSeed:freshSeed());
@@ -420,14 +420,14 @@ class Race {
   if(value.pitLayout!==undefined&&![2,4].includes(value.pitLayout)&&!(value.pitLayout===3&&track.id==='silverstone'))fail();
   const migrate=value.pitLayout!==4,incomingPit=!migrate?track.pit:value.pitLayout===undefined?legacyPit(track,track.pit.sourceEntry,track.pit.sourceExit,track.pit.sourceSide):value.pitLayout===2?(track.pitV2||track.previousPit):track.previousPit;
   const s=value.state,o=s.options,w=value.weather;
-  if(!o||!['qualifying','race'].includes(o.session)||!['discovery','challenge'].includes(o.level)||![2,3,5].includes(o.laps)||!TYRES[o.tyre]||!TYRES[s.nextTyre]||!['racing','countdown','paused','finished'].includes(s.state)||!finite(s.time)||s.time<0||s.time>86400||!finite(s.countdown))fail();
+  if(!o||!['qualifying','race'].includes(o.session)||!['discovery','challenge'].includes(o.level)||!(o.session==='qualifying'?[1,2,3]:[2,3,5]).includes(o.laps)||!TYRES[o.tyre]||!TYRES[s.nextTyre]||!['racing','countdown','paused','finished'].includes(s.state)||!finite(s.time)||s.time<0||s.time>86400||!finite(s.countdown))fail();
   const field=drivers||o.drivers;
   if(!Array.isArray(field)||field.length<2||field.length>22||!Array.isArray(s.cars)||s.cars.length!==field.length)fail();
   if(o.grid&&(!Array.isArray(o.grid)||o.grid.length!==field.length||new Set(o.grid).size!==field.length||o.grid.some(i=>!Number.isInteger(i)||i<0||i>=field.length)))fail();
   if(!['variable','dry','rain'].includes(w.mode)||!Array.isArray(w.plan)||w.plan.length>20||w.plan.some(p=>!p||!finite(p.at)||!finite(p.rain)||p.at<0||p.rain<0||p.rain>1))fail();
   for(const key of ['seed','rain','wet','risk','dryTemp','trackTemp'])if(!finite(w[key]))fail();
   if(w.rain<0||w.rain>1||w.wet<0||w.wet>1||w.trackTemp<0||w.trackTemp>80||!Array.isArray(s.pitHistory)||s.pitHistory.length>1000||s.pitHistory.some(p=>!p||typeof p.name!=='string'||!finite(p.time)||p.time<0||!TYRES[p.compound]||p.trafficWait!==undefined&&!finite(p.trafficWait)))fail();
-  const settings={autoBox:o.autoBox!==false,level:o.level,laps:o.laps,tyre:o.tyre,session:o.session,grid:o.grid,weather:w.mode,temperature:o.temperature,drivers:field,seed:0,pitSeed:0,contactSeed:0,weatherSeed:w.seed,_reference:true};
+  const settings={autoBox:o.autoBox!==false,level:o.level,laps:o.laps,qualifyingLaps:o.session==='qualifying'?o.laps:undefined,tyre:o.tyre,session:o.session,grid:o.grid,weather:w.mode,temperature:o.temperature,drivers:field,seed:0,pitSeed:0,contactSeed:0,weatherSeed:w.seed,_reference:true};
   const r=new Race(track,settings);delete r.options._reference;for(const key of ['seed','pitSeed','contactSeed','weatherSeed'])if(Number.isInteger(o[key]))r.options[key]=o[key];if(/^#[a-f0-9]{6}$/i.test(o.color||''))r.options.color=o.color;
   for(const key of ['time','countdown','contacts','passes','rankBefore','messageUntil'])if(s[key]!==undefined&&!finite(s[key]))fail();
   for(const key of ['time','countdown','nextTyre','contacts','passes','rankBefore','state','beforePause','message','messageUntil','warned','pitReminder','position','championshipRound','pitHistory','finishSequence'])if(s[key]!==undefined)r[key]=s[key];
@@ -481,7 +481,7 @@ class Race {
   if(r.state!=='finished'){r.beforePause=['racing','countdown'].includes(s.state)?s.state:['racing','countdown'].includes(s.beforePause)?s.beforePause:'racing';r.state='paused';}
   return r;
  }
- start(){this.state='countdown';this.countdown=3;this.notify(this.options.session==='qualifying'?'Deux tours pour signer votre meilleur chrono':'Préparez-vous : les gaz sont manuels',3);}
+ start(){this.state='countdown';this.countdown=3;this.notify(this.options.session==='qualifying'?this.options.laps+(this.options.laps===1?' tour':' tours')+' pour signer votre meilleur chrono':'Préparez-vous : les gaz sont manuels',3);}
  notify(text,duration=2){this.message=text;this.messageUntil=this.time+duration;this.events.push({type:'message',text});}
  pause(){if(['racing','countdown'].includes(this.state)){this.beforePause=this.state;this.state='paused';this.input={axis:0,throttle:false,brake:false,boost:false};}else if(this.state==='paused')this.state=['racing','countdown'].includes(this.beforePause)?this.beforePause:'racing';}
  nextEntry(car=this.player){
