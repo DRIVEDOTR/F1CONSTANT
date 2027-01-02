@@ -177,3 +177,104 @@
  .rg .rg-foot{min-height:0}
 }
 @media (prefers-reduced-motion:reduce){.rg button{transition:none}}
+
+/* Le menu du site et le lecteur restent disponibles dans le bandeau du garage. */
+.main-content:has(#view-game.active #arcadeGame:not([data-playing=true])){padding-block:clamp(10px,3svh,32px)}
+.main-content:has(#view-game.active #arcadeGame:not([data-playing=true])) .topbar{
+ position:relative;z-index:3;max-width:1380px;min-height:0;height:66px;margin:0 auto -66px;padding:0 12px;
+ pointer-events:none;background:none;backdrop-filter:none;border:0
+}
+.main-content:has(#view-game.active #arcadeGame:not([data-playing=true])) .topbar>div:first-of-type{position:absolute;clip-path:inset(50%);width:1px;height:1px;overflow:hidden}
+.main-content:has(#view-game.active #arcadeGame:not([data-playing=true])) .topbar .season-chip{display:none}
+.main-content:has(#view-game.active #arcadeGame:not([data-playing=true])) .topbar button{pointer-events:auto;color:#edf2f9;background:#ffffff0a;border-color:#ffffff21}
+.rg .rg-head{padding-right:65px}
+.rg #arChampTracks{max-height:clamp(184px,calc(100svh - 440px),390px);overflow-y:auto;scrollbar-color:#8498b7 #202c41;scrollbar-width:thin}
+.rg .rg-drivers img:not([data-local]){width:auto;max-width:none;height:100%;object-position:center top;transform-origin:center top;transform:scale(1.68);pointer-events:none}
+.rg .rg-drivers i{z-index:0}
+.rg .rg-drivers span{z-index:1}
+.rg .rg-drivers button:after{z-index:2}
+.rg .rg-drivers img[data-local]{position:relative;object-position:center 16%}
+.rg #rgShow:before{mask-image:linear-gradient(transparent,#000 38%,#000 73%,transparent)}
+.rg #rgShow:after{background-position:50% 87%}
+.rg .rg-car:before{inset:85% 3% 3%}
+.rg #arStart[aria-busy=true]{background:#263b50;border-color:#758aa0;box-shadow:none}
+@media (max-width:820px){
+ .main-content:has(#view-game.active #arcadeGame:not([data-playing=true])){padding-inline:clamp(8px,2.2vw,18px)}
+ .rg .rg-head{padding-left:65px}
+}
+@container(max-width:665px){
+ .rg .rg-head{flex-direction:column;justify-content:center;gap:3px;padding:0 4px 3px}
+ .rg .rg-brand{line-height:60px;font-size:clamp(13px,4cqw,20px);transform:none}
+ .rg .rg-tools{width:100%;justify-content:space-evenly}
+ .rg .rg-tools button{min-height:38px}
+ .rg #arChampTracks{max-height:clamp(144px,calc(100svh - 478px),328px)}
+}
+@container(max-width:560px){
+ .rg .rg-drivers img:not([data-local]){transform:scale(1.5)}
+ .rg #rgShow:after{background-position:50% 68%}
+ .rg .rg-car:before{inset:63% 3% 17%}
+ .rg .rg-car img{top:12%}
+ .rg .rg-show{min-height:145px}
+ .rg #rgShow{max-height:234px}
+ .rg .rg-watermark{top:4%}
+ .rg .rg-tyres strong{overflow-wrap:anywhere}
+}
+@container(max-width:355px){
+ .rg .rg-brand{font-size:clamp(12px,4.1cqw,14px)}
+ .rg .rg-drivers img:not([data-local]){transform:scale(1.3)}
+ .rg .rg-drivers i{font-size:25px}
+ .rg .rg-drivers [aria-pressed=true]:after{width:18px;line-height:18px;font-size:12px;top:6px;right:6px}
+ .rg .rg-go{font-size:13px;padding:8px}
+ .rg .rg-row button{font-size:12px}
+ .rg .rg-select span{font-size:19px}
+}
+@media(max-height:520px) and (orientation:landscape){
+ .main-content:has(#view-game.active #arcadeGame:not([data-playing=true])){padding:5px 10px}
+ .main-content:has(#view-game.active #arcadeGame:not([data-playing=true])) .topbar{height:46px;margin-bottom:-46px;padding:0 8px}
+ .main-content:has(#view-game.active #arcadeGame:not([data-playing=true])) .topbar button{height:36px;width:36px;padding:5px}
+ .rg .rg-head{flex-direction:row;padding:0 46px;min-height:46px;justify-content:space-between}
+ .rg .rg-brand{font-size:13px;line-height:1;transform:none}
+ .rg .rg-tools{width:auto}
+ .rg .rg-tools button{font-size:11px;padding:4px 6px}
+ .rg #rgSteps button{min-height:32px;padding:0}
+ .rg .rg-page{padding:8px 14px}
+ .rg #rgTitle{font-size:20px}
+ .rg #rgCount,.rg #rgPosition{display:none}
+ .rg .rg-step{margin-top:5px;gap:5px}
+ .rg .rg-step:first-of-type{margin:0;gap:1px}
+ .rg #rgShow{min-height:clamp(105px,calc(100svh - 254px),202px)}
+ .rg #rgShow [data-shift]{top:50%;transform:translateY(-50%)}
+ .rg .rg-car{height:100%;width:80%}
+ .rg .rg-car img{top:9%}
+ .rg .rg-select{min-height:32px}
+ .rg .rg-select span{font-size:22px}
+ .rg .rg-note{font-size:12px}
+ .rg .rg-drivers button{height:clamp(122px,calc(100svh - 232px),245px)}
+ .rg .rg-drivers span{font-size:11px;padding:25px 6% 6px}
+ .rg .rg-drivers strong{font-size:18px}
+ .rg .rg-drivers{max-width:530px}
+ .rg .rg-map{margin:0;min-height:0}
+ .rg .rg-map svg{height:clamp(80px,calc(100svh - 294px),180px)}
+ .rg .rg-tabs{width:auto}
+ .rg .rg-tabs button{min-width:132px;padding:5px;min-height:34px}
+ .rg .rg-calendar strong{width:auto}
+ .rg .rg-calendar button{font-size:12px;padding:6px;min-height:34px}
+ .rg #arChampTracks{grid-template-columns:repeat(4,minmax(0,1fr));max-height:clamp(100px,calc(100svh - 284px),218px)}
+ .rg .rg-row{display:grid;text-align:left}
+ .rg .rg-row button,.rg .ar-modes button{min-height:36px;padding-block:6px}
+ .rg .rg-temp{flex-direction:row;margin:5px auto;width:auto}
+ .rg .rg-weather button{padding:10px 4px;gap:3px}
+ .rg .rg-weather svg{width:41px;margin:0}
+ .rg .rg-weather strong{font-size:15px}
+ .rg .rg-tyres{display:flex;gap:5px}
+ .rg .rg-tyres button{flex:1;padding:5px 0}
+ .rg .rg-tyres button:nth-child(4){flex:1.35}
+ .rg .rg-tyres i{width:42px;font-size:14px;border-width:5px;margin:0}
+ .rg .rg-tyres strong{font-size:11px}
+ .rg .rg-tyres small{display:none}
+ .rg .rg-tyres button:after,.rg .rg-weather button:after{right:4px;top:4px;width:17px;font-size:11px;line-height:17px}
+ .rg .rg-link{font-size:12px;min-height:32px;margin:-4px 0}
+ .rg .rg-summary{padding-top:2px}
+ .rg .rg-summary button{min-height:26px;font-size:11px;padding:5px}
+ .rg #rgBack,.rg .rg-go{min-height:40px;padding:6px 26px}
+}
